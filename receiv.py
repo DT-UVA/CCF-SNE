@@ -15,81 +15,238 @@ network (direct cable, static IPs).
   python3 pi_receiver.py /mnt/evidence --host 10.0.0.1 --port 9000
 """
 import argparse, datetime, hashlib, json, os, socket, sys
- 
+import struct
+
 CHUNK = 4 * 1024 * 1024
  
  
 def utc():
     return datetime.datetime.now(datetime.timezone.utc).isoformat()
  
- 
+def read_exact(f, length):
+    """Read exactly length bytes or raise EOFError."""
+    chunks = []
+    remaining = length
+
+    while remaining:
+        data = f.read(remaining)
+
+        if not data:
+            raise EOFError(
+                f"Connection ended with {remaining} bytes still expected"
+            )
+
+        chunks.append(data)
+        remaining -= len(data)
+
+    return b"".join(chunks)
+
 def handle(conn, addr, args):
+
     f = conn.makefile("rb")
+
     header_line = f.readline()
+
     if not header_line:
-        print(f"[{addr}] empty connection, ignoring", file=sys.stderr)
+        print(f"[{addr}] Empty connection", file=sys.stderr)
         return
+
     hdr = json.loads(header_line)
-    size = hdr.get("size")
-    src_name = os.path.basename(hdr.get("source", "image"))
+
+    source_type = hdr.get("source_type")
+    transport = hdr.get("transport")
+
+    src_name = os.path.basename(
+        hdr.get("source", "image").rstrip("/")
+    ) or "image"
+
     tag = (args.case + "_") if args.case else ""
-    out_path = os.path.join(args.outdir, f"{tag}{src_name}.img")
+
+    if source_type == "ramfs_log_archive":
+        extension = ".tar"
+    else:
+        extension = ".img"
+
+    out_path = os.path.join(
+        args.outdir,
+        f"{tag}{src_name}{extension}"
+    )
+
     if os.path.exists(out_path):
-        print(f"[{addr}] REFUSING to overwrite {out_path}; skipping", file=sys.stderr)
+        print(
+            f"[{addr}] REFUSING to overwrite {out_path}",
+            file=sys.stderr
+        )
         return
- 
-    print(f"[{addr}] receiving {hdr.get('source')} -> {out_path} "
-          f"({size if size else '?'} bytes)", file=sys.stderr)
-    sha, md5, received = hashlib.sha256(), hashlib.md5(), 0
-    recv_start = utc()
-    with open(out_path, "xb") as dst:
-        remaining = size if size else None
-        while remaining is None or remaining > 0:
-            want = CHUNK if remaining is None else min(CHUNK, remaining)
-            buf = f.read(want)
-            if not buf:
-                break
-            dst.write(buf); sha.update(buf); md5.update(buf); received += len(buf)
-            if remaining is not None:
-                remaining -= len(buf)
-                print(f"\r  {received*100//size:3d}%  {received}/{size}", end="", file=sys.stderr)
-            else:
-                print(f"\r  {received} bytes", end="", file=sys.stderr)
-        dst.flush(); os.fsync(dst.fileno())
-    print(file=sys.stderr)
- 
+
+    print(
+        f"[{addr}] Receiving {hdr.get('source')} -> {out_path}",
+        file=sys.stderr
+    )
+
+    sha = hashlib.sha256()
+    md5 = hashlib.md5()
+    received = 0
     trailer = {}
-    tline = f.readline()
-    if tline:
-        try:
-            trailer = json.loads(tline)
-        except json.JSONDecodeError:
-            trailer = {"parse_error": tline.decode(errors="replace")[:200]}
- 
+
+    recv_start = utc()
+
+    with open(out_path, "xb") as dst:
+
+        if transport == "chunked_v1":
+
+            # New framed streaming protocol, used for TAR.
+            while True:
+
+                frame_header = read_exact(f, 4)
+                frame_length = struct.unpack("!I", frame_header)[0]
+
+                # Zero-length frame marks the end of the TAR.
+                if frame_length == 0:
+                    break
+
+                if frame_length > 16 * 1024 * 1024:
+                    raise ValueError(
+                        f"Unreasonable frame size: {frame_length}"
+                    )
+
+                buf = read_exact(f, frame_length)
+
+                dst.write(buf)
+                sha.update(buf)
+                md5.update(buf)
+                received += len(buf)
+
+                print(
+                    f"\r  Received {received} bytes",
+                    end="",
+                    file=sys.stderr
+                )
+
+            # Read length-prefixed JSON trailer.
+            trailer_length = struct.unpack(
+                "!I", read_exact(f, 4)
+            )[0]
+
+            if trailer_length > 1024 * 1024:
+                raise ValueError("Trailer is unexpectedly large")
+
+            trailer_bytes = read_exact(f, trailer_length)
+            trailer = json.loads(trailer_bytes)
+
+        else:
+
+            # Original protocol: fixed-size RAM and disk transfers.
+            size = hdr.get("size")
+
+            if not isinstance(size, int) or size < 0:
+                raise ValueError(
+                    "Legacy transfer requires a valid non-negative size"
+                )
+
+            remaining = size
+
+            while remaining > 0:
+
+                want = min(CHUNK, remaining)
+                buf = read_exact(f, want)
+
+                dst.write(buf)
+                sha.update(buf)
+                md5.update(buf)
+
+                received += len(buf)
+                remaining -= len(buf)
+
+                if size:
+                    progress = received * 100 // size
+                    print(
+                        f"\r  {progress:3d}% "
+                        f"{received}/{size}",
+                        end="",
+                        file=sys.stderr
+                    )
+
+            # Original newline-terminated JSON trailer.
+            tline = f.readline()
+
+            if tline:
+                trailer = json.loads(tline)
+
+        dst.flush()
+        os.fsync(dst.fileno())
+
+    print(file=sys.stderr)
+
     recv_sha = sha.hexdigest()
+    recv_md5 = md5.hexdigest()
+
     src_sha = trailer.get("source_sha256")
+
+    expected_size = hdr.get("size")
+
+    size_match = (
+        expected_size is None or expected_size == received
+    )
+
+    source_hash_matches = (
+        src_sha == recv_sha if src_sha else None
+    )
+
     log = {
-        "case": args.case, "examiner": args.examiner, "peer": f"{addr[0]}:{addr[1]}",
-        "recv_start_utc": recv_start, "recv_end_utc": utc(),
-        "output": out_path, "expected_bytes": size, "received_bytes": received,
-        "size_match": (size in (None, received)),
-        "received_sha256": recv_sha, "received_md5": md5.hexdigest(),
-        "tv_header": hdr, "tv_trailer": trailer,
-        "source_hash_matches_received": (src_sha == recv_sha) if src_sha else None,
+        "case": args.case,
+        "examiner": args.examiner,
+        "peer": f"{addr[0]}:{addr[1]}",
+        "recv_start_utc": recv_start,
+        "recv_end_utc": utc(),
+        "output": out_path,
+        "source": hdr.get("source"),
+        "source_type": source_type,
+        "transport": transport,
+        "expected_bytes": expected_size,
+        "received_bytes": received,
+        "trailer_bytes_sent": trailer.get("bytes_sent"),
+        "size_match": size_match,
+        "received_sha256": recv_sha,
+        "received_md5": recv_md5,
+        "tv_header": hdr,
+        "tv_trailer": trailer,
+        "source_hash_matches_received": source_hash_matches
     }
+
     log_path = out_path + ".receive.json"
+
     with open(log_path, "w") as lf:
         json.dump(log, lf, indent=2)
-    with open(os.path.join(args.outdir, f"{tag}session_manifest.jsonl"), "a") as mf:
-        mf.write(json.dumps({k: log[k] for k in
-                 ("output", "received_bytes", "size_match",
-                  "received_sha256", "source_hash_matches_received")}) + "\n")
- 
-    ok = log["size_match"] and (log["source_hash_matches_received"] is not False)
-    print(f"[{addr}] {'OK' if ok else 'CHECK FAILED'}  sha256={recv_sha}", file=sys.stderr)
-    if log["source_hash_matches_received"] is None:
-        print("  (no source hash from TV to cross-check)", file=sys.stderr)
-    print(f"  log: {log_path}", file=sys.stderr)
+
+    manifest_path = os.path.join(
+        args.outdir,
+        f"{tag}session_manifest.jsonl"
+    )
+
+    with open(manifest_path, "a") as mf:
+        mf.write(json.dumps({
+            "output": out_path,
+            "source": hdr.get("source"),
+            "received_bytes": received,
+            "size_match": size_match,
+            "received_sha256": recv_sha,
+            "source_hash_matches_received": source_hash_matches
+        }) + "\n")
+
+    ok = (
+        size_match
+        and trailer.get("bytes_sent") == received
+        and source_hash_matches is True
+    )
+
+    print(
+        f"[{addr}] {'OK' if ok else 'CHECK FAILED'} "
+        f"sha256={recv_sha}",
+        file=sys.stderr
+    )
+
+    print(f"  Log: {log_path}", file=sys.stderr)
  
  
 def main():

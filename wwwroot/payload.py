@@ -6,6 +6,8 @@ import datetime
 import hashlib
 import socket
 import sys
+import tarfile
+import struct
 
 SCRIPT_NAME='ddTV'
 REMOTE_HOST="10.0.0.10"
@@ -163,6 +165,103 @@ def dump(recv_host, recv_port, source, examiner, progress_callback=None, metadat
 
     return trailer
 
+def dump_ramfs_logs(recv_host, recv_port, examiner,
+                    progress_callback=None, metadata=None):
+
+    source = "/tmp/var/log"
+
+    if not os.path.isdir(source):
+        raise RuntimeError(f"RAMFS directory not found: {source}")
+
+    header = {
+        "source": source,
+        "source_type": "ramfs_log_archive",
+        "archive_format": "tar",
+        "transport": "chunked_v1",
+        "size": None,
+        "examiner": examiner,
+        "start_utc": utc(),
+        "chunk": CHUNK,
+        "tv_metadata": metadata or {}
+    }
+
+    sha = hashlib.sha256()
+    md5 = hashlib.md5()
+    sent = 0
+
+    class HashingSocketWriter:
+        def __init__(self, sock):
+            self.sock = sock
+
+        def write(self, data):
+            nonlocal sent
+
+            if not data:
+                return 0
+
+            # Each TAR write is sent as:
+            # 4-byte network-order length + data
+            self.sock.sendall(struct.pack("!I", len(data)))
+            self.sock.sendall(data)
+
+            sha.update(data)
+            md5.update(data)
+            sent += len(data)
+
+            if progress_callback and sent % (10 * CHUNK) < len(data):
+                progress_callback(None, sent, 0)
+
+            return len(data)
+
+        def flush(self):
+            pass
+
+    with socket.create_connection((recv_host, recv_port)) as s:
+
+        s.sendall(
+            (json.dumps(header) + "\n").encode("utf-8")
+        )
+
+        writer = HashingSocketWriter(s)
+
+        # Stream TAR directly over TCP; no temporary TAR file.
+        with tarfile.open(
+            fileobj=writer,
+            mode="w|",
+            bufsize=CHUNK
+        ) as archive:
+
+            archive.add(
+                source,
+                arcname="tmp/var/log",
+                recursive=True
+            )
+
+        # Zero-length frame signals end of TAR data.
+        s.sendall(struct.pack("!I", 0))
+
+        trailer = {
+            "source_sha256": sha.hexdigest(),
+            "source_md5": md5.hexdigest(),
+            "bytes_sent": sent,
+            "end_utc": utc()
+        }
+
+        # Length-prefixed JSON trailer.
+        trailer_bytes = json.dumps(trailer).encode("utf-8")
+        s.sendall(struct.pack("!I", len(trailer_bytes)))
+        s.sendall(trailer_bytes)
+
+        s.shutdown(socket.SHUT_WR)
+
+    print(
+        "RAMFS TAR extraction completed:",
+        json.dumps(trailer, indent=2),
+        file=sys.stderr
+    )
+
+    return trailer
+
 def dump_worker():
     try:
         toast("Starting forensic extraction...")
@@ -175,6 +274,10 @@ def dump_worker():
 
         metadata = collect_metadata()
 
+        toast("Starting ramfs extraction...")
+        result = dump_ramfs_logs(REMOTE_HOST, REMOTE_PORT, "Examiner1", progress_callback=report_progress, metadata=metadata)
+        toast(f"Ramfs extraction completed! {result['bytes_sent']} bytes transferred.")
+        return
         toast("Starting memory extraction...")
         result = dump(REMOTE_HOST, REMOTE_PORT, "/dev/mem", "Examiner1", progress_callback=report_progress, metadata=metadata)
         toast(f"Memory extraction completed! {result['bytes_sent']} bytes transferred.")
