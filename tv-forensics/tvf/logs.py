@@ -143,9 +143,12 @@ def parse_nl(root, cfg):
                   after_ssg_pairing=bool(remote))
                 ev = events[-1]
                 ev["level"] = "notable"
-                ev["actor"] = "examiner" if cfg.get("examiner_exploit") else "unknown"
-                if cfg.get("examiner_exploit"):
-                    ev["category"] = "acquisition"
+                if app == "com.webos.app.voiceweb":  # SlopBro exploit entry point
+                    ev["actor"] = "examiner" if cfg.get("examiner_exploit") else "unknown"
+                    if cfg.get("examiner_exploit"):
+                        ev["category"] = "acquisition"
+                else:  # any other app started from a phone / second-screen client is normal use
+                    ev["actor"] = "user"
             elif "surfacemanager" in caller or "bootManager" in caller:
                 continue
             else:

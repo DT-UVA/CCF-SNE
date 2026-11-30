@@ -16,7 +16,7 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
-from tvf import logs, mem, flash, report  # noqa: E402
+from tvf import logs, mem, flash, report, apps  # noqa: E402
 from tvf.common import get_tz, log  # noqa: E402
 
 
@@ -59,6 +59,7 @@ def main():
     ap.add_argument("--ioc", action="append", default=[], help="extra indicator string to search RAM for")
     ap.add_argument("--no-replay", action="store_true", help="read ext4 in place (no journal replay, less complete)")
     ap.add_argument("--partitions", default="db8,data,apps", help="ext4 partitions to analyse")
+    ap.add_argument("--no-apps", action="store_true", help="skip per-app storage parsing and per-app timelines")
     a = ap.parse_args()
     if not (a.logs or a.mem or a.flash):
         ap.error("give at least one of --logs / --mem / --flash")
@@ -71,7 +72,8 @@ def main():
     tz = get_tz(tzname)
     cfg = {"tz": tz, "year": year, "examiner_hosts": a.examiner_host, "examiner_exploit": a.examiner_exploit,
            "replay": not a.no_replay, "partitions": tuple(a.partitions.split(",")),
-           "cobalt_tz": get_tz(a.cobalt_tz) if a.cobalt_tz else tz, "iocs": list(a.ioc)}
+           "cobalt_tz": get_tz(a.cobalt_tz) if a.cobalt_tz else tz, "iocs": list(a.ioc), "apps": not a.no_apps,
+           "mem_path": a.mem}
     log(f"time zone {tzname}, year {year}")
     events, flash_art, mem_art = [], None, None
     if a.flash:
@@ -96,6 +98,8 @@ def main():
     log(f"wrote {len(events)} events to {out}/timeline.csv, timeline.jsonl, report.html")
     for f in F:
         log(f"FINDING [{f['severity']}] {f['title']}")
+    if not a.no_apps:
+        apps.export(out)
 
 
 if __name__ == "__main__":

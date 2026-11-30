@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Crow Portal</title>
+    <link rel="stylesheet" href="./css/portal.css" />
+    <link rel="stylesheet" href="./css/weather.css" />
+    <link rel="stylesheet" href="./css/server_content.css" />
+    <script type="text/javascript" src="./js/device_api.js"></script>
+    <script type="module" src="./js/portal.js"></script>
+  </head>
+  <body ondragstart="return false;" ondrop="return false;">
+    <div class="ad-weather-container">
+      <div id="weather-icon" class="weather-container" tabindex="1">
+        <div class="weather-connected">
+          <div class="weather-connected-top">
+            <div class="weather-location-time-text"></div>
+            <button tabindex="1" class="weather-settings-btn">
+              <img src="./res/img/settings_normal.png">
+            </button>
+          </div>
+          <div class="weather-connected-middle weather-headline-container">
+            <span class="weather-headline-normal-text"></span>
+            <marquee class="weather-headline-marquee"></marquee>
+          </div>
+          <div class="weather-connected-bottom">
+            <img class="weather-current-icon"></img>
+            <div class="weahter-temperature">
+              <div class="weather-current-temp-text"></div>
+              <div class="weather-high-low-temp-text"></div>
+            </div>
+          </div>
+          <button class="weather-view-more-btn voice-hint" tabindex="1"></button>
+        </div>
+        <div class="weather-disconnected" style="display: none;">
+          <button class="weather-refresh-btn">
+            <img src="./res/img/refresh.png">
+          </button>
+          <div class="weather-refresh-text"></div>
+        </div>
+        <img class="weather-accuweather-img" src="./res/img/accuweather.png">
+      </div>
+      <div class="ad-banner" id="ad-bigbanner" tabindex="1">
+        <div id="inset-border"></div>
+        <div id="loading-img"></div>
+        <video id="video_ad"></video>
+        <button type="button" id="ad-banner-arrow-button" hidden>
+        </button>
+        <div class="ad-text ad-sponsored"></div>
+        <div class="ad-text ad-overlaytext"></div>
+      </div>
+    </div>
+
+    <div class="header sticky" id="myHeader">
+      <div class="search-layer">
+        <div class="search-bar" id="quick-search-bar">
+          <img class="search-engine-icon" src="https://www.google.com/favicon.ico"/>
+          <input tabindex="0" class="search-textfield" type="text" placeholder="검색">
+          <img class="search-icon" src="./res/img/ic_search_f.png"/>
+        </div>
+        <ul class='keyword-container'>
+        </ul>
+      </div>
+    </div>
+
+    <div class="content">
+      <div class="device-content">
+        <div class="recommend virtual-layout">
+          <span class="device-content-title"></span>
+          <div class="device-content-holder horizontal-layout"></div>
+        </div>
+        <div class="mostvisit virtual-layout">
+          <span class="device-content-title"></span> 
+          <div class="device-content-holder horizontal-layout"></div>
+        </div>
+        <template id="recommend-item-template">
+          <div class="device-content-container" tabindex="0">
+            <a class="device-content-img-holder" href="#" tabindex="-1">
+              <img class="device-content-img">
+            </a>
+            <a class="device-content-item-title" href="#" tabindex="-1" dir="auto"></a>
+          </div>
+        </template>
+        <template id="most-visit-item-template">
+          <div class="device-content-container" tabindex="0">
+            <a class="device-content-img-holder" href="#" tabindex="-1">
+              <img class="device-content-img">
+            </a>
+            <a class="device-content-item-title" href="#" tabindex="-1" dir="auto"></a>
+            <button class="device-content-delete-btn" tabindex="-1">
+              <img src="./res/img/x_icon.png">
+            </button>
+          </div>
+        </template>
+      </div>
+      <div class="server-content">
+        <template id="go-to-top-template">
+          <div class="go-to-top-container content-go-to-top">
+            <button class="go-to-top-btn control-btn"></button>
+          </div>
+        </template>
+        <div class="tab-container">
+          <div class="tab-nav">
+              <button class="tab-btn disable voice-hint" data-tab="news">News</button>
+              <button class="tab-btn disable voice-hint" data-tab="obs">LGE.COM</button>
+              <button class="tab-btn disable voice-hint" data-tab="vod">Movies & TV</button>
+          </div>
+          <div class="tab-content-container">
+            <div id="news" class="tab-content"></div>
+            <div id="obs" class="tab-content"></div>
+            <div id="vod" class="tab-content"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="ad-banner" id="ad-inline" tabindex=0>
+      <div class="ad-text ad-sponsored"></div>
+    </div>
+    <div class="copyright-container">
+      <!-- WebUI {0.webui_submission.webui_version}-->
+      <span>&copy; LG Electronics (WebUI 0.47.67)</span>
+    </div>
+    <div class="toast-container">
+      <div id="toast"></div>
+    </div>
+  </body>
+</html>

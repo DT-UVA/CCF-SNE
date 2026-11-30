@@ -44,6 +44,22 @@ python3 -I tvf.py --logs log.tar --mem mem.img --flash mmcblk0.img --out out/ \
 | `mem_artifacts.json` | RAM carvings: cast status, YouTube routes/thumbnails, LG home tiles, Twitch, Cobalt log, IOC hits |
 | `flash_artifacts.json` | partitions, power-off history, network profiles, download history, suspects, webosbrew state |
 | `partitions.json` | decoded LG `partinfo` table |
+| `sessions.html`, `sessions.csv`, `sessions.json` | when the TV was on and what was done per period: apps used/installed, searches, sites, playback; how each start/end is known (power-off record, standby resume, power loss, still on at acquisition) |
+| `extracted/data/webbrowser/` | the LG browser profile (cookie *values* are never read or reported) |
+| `suspects/SHA256SUMS` | hashes of the exported samples; check later with `cd suspects && sha256sum -c SHA256SUMS` |
+| `apps/index.csv`, `apps/index.html` | one row per app: installed, first/last user activity, time on screen, launches, playback events |
+| `apps/<app_id>/` | per-app `timeline.csv`, `timeline.jsonl`, `summary.json` and `report.html` (only that app's events; file-system events only from the app's own directories) |
+
+The per-app exports are written at the end of every run (skip with `--no-apps`). To redo
+them from an existing case without re-parsing the evidence:
+
+```sh
+python3 -I tvf_apps.py case-2026-11-30/
+```
+
+If you open the case folder as (part of) a VS Code workspace, keep the `.code-workspace`
+file outside `--out`: deleting the output folder then deletes the workspace file, and VS Code
+restarts all extensions (including any Claude Code session running in that window).
 
 ### Event fields
 
@@ -74,6 +90,17 @@ default `alpine` password, update blocking); implant hunt (unknown dot-dirs, 077
 marker files, executables on writable storage, C2 URLs/IPs, Go agent log → events);
 `/media/internal/downloads` classification (SlopBro, ddTV); package registration times
 (sideloaded dev-mode apps flagged); DB8 contentminer + notification history.
+LG browser: sites contacted (first cookie set / last sent, per domain), origins with site
+storage, the browser search-box history, open tabs at last exit, browser starts, locale.
+LG universal search intents from DB8 (title, content type, offering app, flagged when that
+app is not installed), confirmed against RAM when `--mem` is given. Implant capabilities
+from Go symbol names. Standby vs. power loss derived from the implant's periodic log line
+(a frozen timer across a power-off record = standby; lines stopping with no power-off record
+= mains power lost).
+
+**sessions:** switch-on = power-off time − uptime; activity outside recorded on-periods
+(after a standby resume, before acquisition) is grouped into its own session. Records from
+before first setup (clock unset) are summarised as session S0.
 
 ## Caveats
 

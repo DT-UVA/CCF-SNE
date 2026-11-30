@@ -1,0 +1,901 @@
+{
+  "version": "1.1",
+  "engine_code": [
+    "baidu",
+    "bing",
+    "bing_bg_BG",
+    "bing_cs_CZ",
+    "bing_da_DK",
+    "bing_de_AT",
+    "bing_de_CH",
+    "bing_de_DE",
+    "bing_el_GR",
+    "bing_en_GB",
+    "bing_en_IE",
+    "bing_es_ES",
+    "bing_et_EE",
+    "bing_fi_FI",
+    "bing_fr_FR",
+    "bing_hr_HR",
+    "bing_hu_HU",
+    "bing_it_IT",
+    "bing_ja_JP",
+    "bing_nb_NO",
+    "bing_nl_BE",
+    "bing_nl_NL",
+    "bing_pl_PL",
+    "bing_pt_PT",
+    "bing_ro_RO",
+    "bing_sk_SK",
+    "bing_sl_SI",
+    "bing_sv_SE",
+    "bing_tr_TR",
+    "bing_zh_CN",
+    "bing_zh_HK",
+    "bing_zh_TW",
+    "daum",
+    "gomail",
+    "google",
+    "google_hk",
+    "google_id",
+    "google_tr",
+    "google_tw",
+    "libero",
+    "mail_ru",
+    "meta_ua",
+    "naver",
+    "neti",
+    "sapo",
+    "seznam",
+    "wikipedia",
+    "yahoo",
+    "yahoo_at",
+    "yahoo_ch",
+    "yahoo_de",
+    "yahoo_dk",
+    "yahoo_es",
+    "yahoo_fi",
+    "yahoo_fr",
+    "yahoo_hk",
+    "yahoo_id",
+    "yahoo_it",
+    "yahoo_nl",
+    "yahoo_no",
+    "yahoo_se",
+    "yahoo_tw",
+    "yahoo_uk",
+    "yandex",
+    "yandex_ru",
+    "yandex_by",
+    "yandex_kz",
+    "yandex_tr",
+	"zarebin",
+    "zoznam"
+  ],
+  "engine_list": {
+    "baidu": {
+      "name": "\u767e\u5ea6",
+      "keyword": "baidu.com",
+      "favicon_url": "http://www.baidu.com/favicon.ico",
+      "search_url": "http://www.baidu.com/s?wd={searchTerms}",
+      "encoding": "GB18030",
+      "type": 9,
+      "id": 21
+    },
+
+    "bing": {
+      "name": "Bing",
+      "keyword": "bing.com",
+      "favicon_url": "https://www.bing.com/s/a/bing_p.ico",
+      "search_url": "https://www.bing.com/search?q={searchTerms}",
+      "suggest_url": "http://api.bing.com/osjson.aspx?query={searchTerms}&language={language}",
+      "new_tab_url": "https://www.bing.com/chrome/newtab",
+      "type": 3,
+      "id": 3
+    },
+
+    "bing_bg_BG": {
+      "name": "Bing",
+      "keyword": "bing.com",
+      "favicon_url": "http://www.bing.com/s/wlflag.ico",
+      "search_url": "http://www.bing.com/search?setmkt=bg-BG&q={searchTerms}",
+      "suggest_url": "http://api.bing.com/osjson.aspx?query={searchTerms}&language={language}",
+      "type": 3,
+      "id": 3
+    },
+
+    "bing_cs_CZ": {
+      "name": "Bing",
+      "keyword": "bing.com",
+      "favicon_url": "http://www.bing.com/s/wlflag.ico",
+      "search_url": "http://www.bing.com/search?setmkt=cs-CZ&q={searchTerms}",
+      "suggest_url": "http://api.bing.com/osjson.aspx?query={searchTerms}&language={language}",
+      "type": 3,
+      "id": 3
+    },
+
+    "bing_da_DK": {
+      "name": "Bing",
+      "keyword": "bing.com",
+      "favicon_url": "https://www.bing.com/s/a/bing_p.ico",
+      "search_url": "https://www.bing.com/search?setmkt=da-DK&q={searchTerms}",
+      "suggest_url": "http://api.bing.com/osjson.aspx?query={searchTerms}&language={language}",
+      "new_tab_url": "https://www.bing.com/chrome/newtab?setmkt=da-DK",
+      "type": 3,
+      "id": 3
+    },
+
+    "bing_de_AT": {
+      "name": "Bing",
+      "keyword": "bing.com",
+      "favicon_url": "https://www.bing.com/s/a/bing_p.ico",
+      "search_url": "https://www.bing.com/search?setmkt=de-AT&q={searchTerms}",
+      "suggest_url": "http://api.bing.com/osjson.aspx?query={searchTerms}&language={language}",
+      "new_tab_url": "https://www.bing.com/chrome/newtab?setmkt=de-AT",
+      "type": 3,
+      "id": 3
+    },
+
+    "bing_de_CH": {
+      "name": "Bing",
+      "keyword": "bing.com",
+      "favicon_url": "https://www.bing.com/s/a/bing_p.ico",
+      "search_url": "https://www.bing.com/search?setmkt=de-CH&q={searchTerms}",
+      "suggest_url": "http://api.bing.com/osjson.aspx?query={searchTerms}&language={language}",
+      "new_tab_url": "https://www.bing.com/chrome/newtab?setmkt=de-CH",
+      "type": 3,
+      "id": 3
+    },
+
+    "bing_de_DE": {
+      "name": "Bing",
+      "keyword": "bing.com",
+      "favicon_url": "https://www.bing.com/s/a/bing_p.ico",
+      "search_url": "https://www.bing.com/search?setmkt=de-DE&q={searchTerms}",
+      "suggest_url": "http://api.bing.com/osjson.aspx?query={searchTerms}&language={language}",
+      "new_tab_url": "https://www.bing.com/chrome/newtab?setmkt=de-DE",
+      "type": 3,
+      "id": 3
+    },
+
+    "bing_el_GR": {
+      "name": "Bing",
+      "keyword": "bing.com",
+      "favicon_url": "http://www.bing.com/s/wlflag.ico",
+      "search_url": "http://www.bing.com/search?setmkt=el-GR&q={searchTerms}",
+      "suggest_url": "http://api.bing.com/osjson.aspx?query={searchTerms}&language={language}",
+      "type": 3,
+      "id": 3
+    },
+
+    "bing_en_GB": {
+      "name": "Bing",
+      "keyword": "bing.com",
+      "favicon_url": "https://www.bing.com/s/a/bing_p.ico",
+      "search_url": "https://www.bing.com/search?setmkt=en-GB&q={searchTerms}",
+      "suggest_url": "http://api.bing.com/osjson.aspx?query={searchTerms}&language={language}",
+      "new_tab_url": "https://www.bing.com/chrome/newtab?setmkt=en-GB",
+      "type": 3,
+      "id": 3
+    },
+
+    "bing_en_IE": {
+      "name": "Bing",
+      "keyword": "bing.com",
+      "favicon_url": "https://www.bing.com/s/a/bing_p.ico",
+      "search_url": "https://www.bing.com/search?setmkt=en-IE&q={searchTerms}",
+      "suggest_url": "http://api.bing.com/osjson.aspx?query={searchTerms}&language={language}",
+      "new_tab_url": "https://www.bing.com/chrome/newtab?setmkt=en-IE",
+      "type": 3,
+      "id": 3
+    },
+
+    "bing_es_ES": {
+      "name": "Bing",
+      "keyword": "bing.com",
+      "favicon_url": "https://www.bing.com/s/a/bing_p.ico",
+      "search_url": "https://www.bing.com/search?setmkt=es-ES&q={searchTerms}",
+      "suggest_url": "http://api.bing.com/osjson.aspx?query={searchTerms}&language={language}",
+      "new_tab_url": "https://www.bing.com/chrome/newtab?setmkt=es-ES",
+      "type": 3,
+      "id": 3
+    },
+
+    "bing_et_EE": {
+      "name": "Bing",
+      "keyword": "bing.com",
+      "favicon_url": "http://www.bing.com/s/wlflag.ico",
+      "search_url": "http://www.bing.com/search?setmkt=et-EE&q={searchTerms}",
+      "suggest_url": "http://api.bing.com/osjson.aspx?query={searchTerms}&language={language}",
+      "type": 3,
+      "id": 3
+    },
+
+    "bing_fi_FI": {
+      "name": "Bing",
+      "keyword": "bing.com",
+      "favicon_url": "https://www.bing.com/s/a/bing_p.ico",
+      "search_url": "https://www.bing.com/search?setmkt=fi-FI&q={searchTerms}",
+      "suggest_url": "http://api.bing.com/osjson.aspx?query={searchTerms}&language={language}",
+      "new_tab_url": "https://www.bing.com/chrome/newtab?setmkt=fi-FI",
+      "type": 3,
+      "id": 3
+    },
+
+    "bing_fr_FR": {
+      "name": "Bing",
+      "keyword": "bing.com",
+      "favicon_url": "https://www.bing.com/s/a/bing_p.ico",
+      "search_url": "https://www.bing.com/search?setmkt=fr-FR&q={searchTerms}",
+      "suggest_url": "http://api.bing.com/osjson.aspx?query={searchTerms}&language={language}",
+      "new_tab_url": "https://www.bing.com/chrome/newtab?setmkt=fr-FR",
+      "type": 3,
+      "id": 3
+    },
+
+    "bing_hr_HR": {
+      "name": "Bing",
+      "keyword": "bing.com",
+      "favicon_url": "http://www.bing.com/s/wlflag.ico",
+      "search_url": "http://www.bing.com/search?setmkt=hr-HR&q={searchTerms}",
+      "suggest_url": "http://api.bing.com/osjson.aspx?query={searchTerms}&language={language}",
+      "type": 3,
+      "id": 3
+    },
+
+    "bing_hu_HU": {
+      "name": "Bing",
+      "keyword": "bing.com",
+      "favicon_url": "http://www.bing.com/s/wlflag.ico",
+      "search_url": "http://www.bing.com/search?setmkt=hu-HU&q={searchTerms}",
+      "suggest_url": "http://api.bing.com/osjson.aspx?query={searchTerms}&language={language}",
+      "type": 3,
+      "id": 3
+    },
+
+    "bing_it_IT": {
+      "name": "Bing",
+      "keyword": "bing.com",
+      "favicon_url": "https://www.bing.com/s/a/bing_p.ico",
+      "search_url": "https://www.bing.com/search?setmkt=it-IT&q={searchTerms}",
+      "suggest_url": "http://api.bing.com/osjson.aspx?query={searchTerms}&language={language}",
+      "new_tab_url": "https://www.bing.com/chrome/newtab?setmkt=it-IT",
+      "type": 3,
+      "id": 3
+    },
+
+    "bing_ja_JP": {
+      "name": "Bing",
+      "keyword": "bing.com",
+      "favicon_url": "https://www.bing.com/s/a/bing_p.ico",
+      "search_url": "https://www.bing.com/search?setmkt=ja-JP&q={searchTerms}",
+      "suggest_url": "http://api.bing.com/osjson.aspx?query={searchTerms}&language={language}",
+      "new_tab_url": "https://www.bing.com/chrome/newtab?setmkt=ja-JP",
+      "type": 3,
+      "id": 3
+    },
+
+    "bing_nb_NO": {
+      "name": "Bing",
+      "keyword": "bing.com",
+      "favicon_url": "https://www.bing.com/s/a/bing_p.ico",
+      "search_url": "https://www.bing.com/search?setmkt=nb-NO&q={searchTerms}",
+      "suggest_url": "http://api.bing.com/osjson.aspx?query={searchTerms}&language={language}",
+      "new_tab_url": "https://www.bing.com/chrome/newtab?setmkt=nb-NO",
+      "type": 3,
+      "id": 3
+    },
+
+    "bing_nl_BE": {
+      "name": "Bing",
+      "keyword": "bing.com",
+      "favicon_url": "https://www.bing.com/s/a/bing_p.ico",
+      "search_url": "https://www.bing.com/search?setmkt=nl-BE&q={searchTerms}",
+      "suggest_url": "http://api.bing.com/osjson.aspx?query={searchTerms}&language={language}",
+      "new_tab_url": "https://www.bing.com/chrome/newtab?setmkt=nl-BE",
+      "type": 3,
+      "id": 3
+    },
+
+    "bing_nl_NL": {
+      "name": "Bing",
+      "keyword": "bing.com",
+      "favicon_url": "http://www.bing.com/s/wlflag.ico",
+      "search_url": "http://www.bing.com/search?setmkt=nl-NL&q={searchTerms}",
+      "suggest_url": "http://api.bing.com/osjson.aspx?query={searchTerms}&language={language}",
+      "type": 3,
+      "id": 3
+    },
+
+    "bing_pl_PL": {
+      "name": "Bing",
+      "keyword": "bing.com",
+      "favicon_url": "https://www.bing.com/s/a/bing_p.ico",
+      "search_url": "https://www.bing.com/search?setmkt=pl-PL&q={searchTerms}",
+      "suggest_url": "http://api.bing.com/osjson.aspx?query={searchTerms}&language={language}",
+      "new_tab_url": "https://www.bing.com/chrome/newtab?setmkt=pl-PL",
+      "type": 3,
+      "id": 3
+    },
+
+    "bing_pt_PT": {
+      "name": "Bing",
+      "keyword": "bing.com",
+      "favicon_url": "https://www.bing.com/s/a/bing_p.ico",
+      "search_url": "https://www.bing.com/search?setmkt=pt-PT&q={searchTerms}",
+      "suggest_url": "http://api.bing.com/osjson.aspx?query={searchTerms}&language={language}",
+      "new_tab_url": "https://www.bing.com/chrome/newtab?setmkt=pt-PT",
+      "type": 3,
+      "id": 3
+    },
+
+    "bing_ro_RO": {
+      "name": "Bing",
+      "keyword": "bing.com",
+      "favicon_url": "http://www.bing.com/s/wlflag.ico",
+      "search_url": "http://www.bing.com/search?setmkt=ro-RO&q={searchTerms}",
+      "suggest_url": "http://api.bing.com/osjson.aspx?query={searchTerms}&language={language}",
+      "type": 3,
+      "id": 3
+    },
+
+    "bing_sk_SK": {
+      "name": "Bing",
+      "keyword": "bing.com",
+      "favicon_url": "http://www.bing.com/s/wlflag.ico",
+      "search_url": "http://www.bing.com/search?setmkt=sk-SK&q={searchTerms}",
+      "suggest_url": "http://api.bing.com/osjson.aspx?query={searchTerms}&language={language}",
+      "type": 3,
+      "id": 3
+    },
+
+    "bing_sl_SI": {
+      "name": "Bing",
+      "keyword": "bing.com",
+      "favicon_url": "http://www.bing.com/s/wlflag.ico",
+      "search_url": "http://www.bing.com/search?setmkt=sl-SI&q={searchTerms}",
+      "suggest_url": "http://api.bing.com/osjson.aspx?query={searchTerms}&language={language}",
+      "type": 3,
+      "id": 3
+    },
+
+    "bing_sv_SE": {
+      "name": "Bing",
+      "keyword": "bing.com",
+      "favicon_url": "https://www.bing.com/s/a/bing_p.ico",
+      "search_url": "https://www.bing.com/search?setmkt=sv-SE&q={searchTerms}",
+      "suggest_url": "http://api.bing.com/osjson.aspx?query={searchTerms}&language={language}",
+      "new_tab_url": "https://www.bing.com/chrome/newtab?setmkt=sv-SE",
+      "type": 3,
+      "id": 3
+    },
+
+    "bing_tr_TR": {
+      "name": "Bing",
+      "keyword": "bing.com",
+      "favicon_url": "https://www.bing.com/s/a/bing_p.ico",
+      "search_url": "https://www.bing.com/search?setmkt=tr-TR&q={searchTerms}",
+      "suggest_url": "http://api.bing.com/osjson.aspx?query={searchTerms}&language={language}",
+      "new_tab_url": "https://www.bing.com/chrome/newtab?setmkt=tr-TR",
+      "type": 3,
+      "id": 3
+    },
+
+    "bing_zh_CN": {
+      "name": "Bing",
+      "keyword": "bing.com",
+      "favicon_url": "http://www.bing.com/s/wlflag.ico",
+      "search_url": "http://www.bing.com/search?setmkt=zh-CN&q={searchTerms}",
+      "suggest_url": "http://api.bing.com/osjson.aspx?query={searchTerms}&language={language}",
+      "type": 3,
+      "id": 3
+    },
+
+    "bing_zh_HK": {
+      "name": "Bing",
+      "keyword": "bing.com",
+      "favicon_url": "https://www.bing.com/s/a/bing_p.ico",
+      "search_url": "https://www.bing.com/search?setmkt=zh-HK&q={searchTerms}",
+      "suggest_url": "http://api.bing.com/osjson.aspx?query={searchTerms}&language={language}",
+      "new_tab_url": "https://www.bing.com/chrome/newtab?setmkt=zh-HK",
+      "type": 3,
+      "id": 3
+    },
+
+    "bing_zh_TW": {
+      "name": "Bing",
+      "keyword": "bing.com",
+      "favicon_url": "https://www.bing.com/s/a/bing_p.ico",
+      "search_url": "https://www.bing.com/search?setmkt=zh-TW&q={searchTerms}",
+      "suggest_url": "http://api.bing.com/osjson.aspx?query={searchTerms}&language={language}",
+      "new_tab_url": "https://www.bing.com/chrome/newtab?setmkt=zh-TW",
+      "type": 3,
+      "id": 3
+    },
+
+    "daum": {
+      "name": "Daum",
+      "keyword": "daum.net",
+      "favicon_url": "http://search.daum.net/favicon.ico",
+      "search_url": "http://search.daum.net/search?q={searchTerms}",
+      "suggest_url": "http://sug.search.daum.net/search_nsuggest?mod=fxjson&code=utf_in_out&q={searchTerms}",
+      "type": 10,
+      "id": 68
+    },
+
+    "gomail": {
+      "name": "Gomail",
+      "keyword": "mail.ru",
+      "favicon_url": "http://go.mail.ru/favicon.ico",
+      "search_url": "http://go.mail.ru/search?q={searchTerms}",
+      "encoding": "windows-1251",
+      "suggest_url": "http://suggests.go.mail.ru/chrome?q={searchTerms}",
+      "type": 8,
+      "id": 83
+    },
+
+    "google": {
+      "name": "Google",
+      "keyword": "google.com",
+      "favicon_url": "http://www.google.com/favicon.ico",
+      "search_url": "{google:baseURL}search?q={searchTerms}&{google:RLZ}{google:acceptedSuggestion}{google:originalQueryForSuggestion}{google:assistedQueryStats}{google:searchFieldtrialParameter}{google:searchClient}{google:sourceId}{google:instantExtendedEnabledParameter}ie={inputEncoding}",
+      "suggest_url": "{google:baseSuggestURL}search?{google:searchFieldtrialParameter}client=chrome&q={searchTerms}&{google:cursorPosition}sugkey={google:suggestAPIKeyParameter}",
+      "instant_url": "{google:baseURL}webhp?sourceid=chrome-instant&{google:RLZ}{google:instantEnabledParameter}{google:instantExtendedEnabledParameter}ie={inputEncoding}",
+      "alternate_urls": [
+        "{google:baseURL}#q={searchTerms}",
+        "{google:baseURL}search#q={searchTerms}",
+        "{google:baseURL}webhp#q={searchTerms}"
+      ],
+      "search_terms_replacement_key": "{google:instantExtendedEnabledKey}",
+      "type": 1,
+      "id": 1
+    },
+
+    "google_hk": {
+      "name": "Google",
+      "keyword": "google.com.hk",
+      "favicon_url": "http://www.google.com/favicon.ico",
+      "search_url": "https://www.google.com.hk/search?q={searchTerms}&{google:RLZ}{google:acceptedSuggestion}{google:originalQueryForSuggestion}{google:assistedQueryStats}{google:searchFieldtrialParameter}{google:searchClient}{google:sourceId}{google:instantExtendedEnabledParameter}ie={inputEncoding}",
+      "type": 1,
+      "id": 1
+    },
+
+    "google_id": {
+      "name": "Google",
+      "keyword": "google.co.id",
+      "favicon_url": "http://www.google.co.id/favicon.ico",
+      "search_url": "https://www.google.co.id/search?q={searchTerms}&{google:RLZ}{google:acceptedSuggestion}{google:originalQueryForSuggestion}{google:assistedQueryStats}{google:searchFieldtrialParameter}{google:searchClient}{google:sourceId}{google:instantExtendedEnabledParameter}ie={inputEncoding}",
+      "type": 1,
+      "id": 1
+    },
+
+    "google_tr": {
+      "name": "Google",
+      "keyword": "google.com.tr",
+      "favicon_url": "http://www.google.com.tr/favicon.ico",
+      "search_url": "https://www.google.com.tr/search?q={searchTerms}&{google:RLZ}{google:acceptedSuggestion}{google:originalQueryForSuggestion}{google:assistedQueryStats}{google:searchFieldtrialParameter}{google:searchClient}{google:sourceId}{google:instantExtendedEnabledParameter}ie={inputEncoding}",
+      "type": 1,
+      "id": 1
+    },
+
+    "google_tw": {
+      "name": "Google",
+      "keyword": "google.com.tw",
+      "favicon_url": "http://www.google.com.tw/favicon.ico",
+      "search_url": "https://www.google.com.tw/search?q={searchTerms}&{google:RLZ}{google:acceptedSuggestion}{google:originalQueryForSuggestion}{google:assistedQueryStats}{google:searchFieldtrialParameter}{google:searchClient}{google:sourceId}{google:instantExtendedEnabledParameter}ie={inputEncoding}",
+      "type": 1,
+      "id": 1
+    },
+
+    "libero": {
+      "name": "Libero",
+      "keyword": "libero.it",
+      "favicon_url": "http://arianna.libero.it/favicon.ico",
+      "search_url": "http://arianna.libero.it/search/abin/integrata.cgi?query={searchTerms}",
+      "encoding": "ISO-8859-1",
+      "type": 6,
+      "id": 63
+    },
+
+    "mail_ru": {
+      "name": "@MAIL.RU",
+      "keyword": "mail.ru",
+      "favicon_url": "http://img.go.mail.ru/favicon.ico",
+      "search_url": "http://go.mail.ru/tv_search?fr=LG_TV_Browser_2012&q={searchTerms}",
+      "encoding": "windows-1251",
+      "suggest_url": "http://suggests.go.mail.ru/chrome?q={searchTerms}",
+      "type": 7,
+      "id": 83
+    },
+
+    "meta_ua": {
+      "name": "Meta",
+      "keyword": "meta.ua",
+      "favicon_url": "http://meta.ua/favicon.ico",
+      "search_url": "http://meta.ua/search.asp?q={searchTerms}",
+      "type": 15,
+      "id": 40
+    },
+
+    "naver": {
+      "name": "Naver",
+      "keyword": "naver.com",
+      "favicon_url": "http://search.naver.com/favicon.ico",
+      "search_url": "https://search.naver.com/search.naver?sm=lgw_hty&query={searchTerms}",
+      "suggest_url": "http://ac.search.naver.com/autocompl?m=s&ie={inputEncoding}&oe=utf-8&q={searchTerms}",
+      "type": 11,
+      "id": 67
+    },
+
+    "naver_newtab": {
+      "newtab": true,
+      "name": "Naver",
+      "keyword": "naver.com",
+      "favicon_url": "http://search.naver.com/favicon.ico",
+      "search_url": "https://search.naver.com/search.naver?sm=lgw_hty&query={searchTerms}",
+      "suggest_url": "http://ac.search.naver.com/autocompl?m=s&ie={inputEncoding}&oe=utf-8&q={searchTerms}",
+      "type": 11,
+      "id": 67
+    },
+
+    "neti": {
+      "name": "NETI",
+      "keyword": "neti.ee",
+      "favicon_url": "http://www.neti.ee/favicon.ico",
+      "search_url": "http://www.neti.ee/otsing?q={searchTerms}",
+      "encoding": "ISO-8859-1",
+      "type": 12,
+      "id": 44
+    },
+
+    "sapo": {
+      "name": "SAPO",
+      "keyword": "sapo.pt",
+      "favicon_url": "http://imgs.sapo.pt/images/sapo.ico",
+      "search_url": "http://pesquisa.sapo.pt/?q={searchTerms}",
+      "suggest_url": "http://pesquisa.sapo.pt/livesapo?q={searchTerms}",
+      "type": 13,
+      "id": 77
+    },
+
+    "seznam": {
+      "name": "Seznam",
+      "keyword": "seznam.cz",
+      "favicon_url": "https://www.seznam.cz/media/img/favicon.ico",
+      "search_url": "http://search.seznam.cz/?q={searchTerms}",
+      "suggest_url": "http://suggest.fulltext.seznam.cz/fulltext_ff?phrase={searchTerms}",
+      "type": 5,
+      "id": 25
+    },
+
+    "wikipedia": {
+      "name": "Wikipedia",
+      "keyword": "wikipedia.org",
+      "favicon_url": "https://wikipedia.org/static/favicon/wikipedia.ico",
+      "search_url": "https://wikipedia.org/wiki/Special:Search?search={searchTerms}",
+      "encoding": "UTF-8",
+      "type": 17,
+      "id": 99
+    },
+
+    "yahoo": {
+      "name": "Yahoo!",
+      "keyword": "yahoo.com",
+      "favicon_url": "https://search.yahoo.com/favicon.ico",
+      "search_url": "https://search.yahoo.com/search?ei={inputEncoding}&p={searchTerms}",
+      "suggest_url": "https://search.yahoo.com/sugg/chrome?output=fxjson&appid=crmas&command={searchTerms}",
+      "type": 2,
+      "id": 2
+    },
+
+    "yahoo_at": {
+      "name": "Yahoo!",
+      "keyword": "at.yahoo.com",
+      "favicon_url": "https://at.search.yahoo.com/favicon.ico",
+      "search_url": "https://at.search.yahoo.com/search?ei={inputEncoding}&p={searchTerms}",
+      "type": 2,
+      "id": 2
+    },
+
+    "yahoo_ch": {
+      "name": "Yahoo!",
+      "keyword": "ch.yahoo.com",
+      "favicon_url": "https://ch.search.yahoo.com/favicon.ico",
+      "search_url": "https://ch.search.yahoo.com/search?ei={inputEncoding}&p={searchTerms}",
+      "type": 2,
+      "id": 2
+    },
+
+    "yahoo_de": {
+      "name": "Yahoo!",
+      "keyword": "de.yahoo.com",
+      "favicon_url": "https://de.search.yahoo.com/favicon.ico",
+      "search_url": "https://de.search.yahoo.com/search?ei={inputEncoding}&p={searchTerms}",
+      "suggest_url": "https://de.search.yahoo.com/sugg/chrome?output=fxjson&appid=crmas&command={searchTerms}",
+      "type": 2,
+      "id": 2
+    },
+
+    "yahoo_dk": {
+      "name": "Yahoo!",
+      "keyword": "dk.yahoo.com",
+      "favicon_url": "https://dk.search.yahoo.com/favicon.ico",
+      "search_url": "https://dk.search.yahoo.com/search?ei={inputEncoding}&p={searchTerms}",
+      "type": 2,
+      "id": 2
+    },
+
+    "yahoo_es": {
+      "name": "Yahoo!",
+      "keyword": "es.yahoo.com",
+      "favicon_url": "https://es.search.yahoo.com/favicon.ico",
+      "search_url": "https://es.search.yahoo.com/search?ei={inputEncoding}&p={searchTerms}",
+      "suggest_url": "https://es.search.yahoo.com/sugg/chrome?output=fxjson&appid=crmas&command={searchTerms}",
+      "type": 2,
+      "id": 2
+    },
+
+    "yahoo_fi": {
+      "name": "Yahoo!",
+      "keyword": "fi.yahoo.com",
+      "favicon_url": "https://fi.search.yahoo.com/favicon.ico",
+      "search_url": "https://fi.search.yahoo.com/search?ei={inputEncoding}&p={searchTerms}",
+      "type": 2,
+      "id": 2
+    },
+
+    "yahoo_fr": {
+      "name": "Yahoo!",
+      "keyword": "fr.yahoo.com",
+      "favicon_url": "https://fr.search.yahoo.com/favicon.ico",
+      "search_url": "https://fr.search.yahoo.com/search?ei={inputEncoding}&p={searchTerms}",
+      "suggest_url": "https://fr.search.yahoo.com/sugg/chrome?output=fxjson&appid=crmas&command={searchTerms}",
+      "type": 2,
+      "id": 5
+    },
+
+    "yahoo_hk": {
+      "name": "Yahoo!",
+      "keyword": "hk.yahoo.com",
+      "favicon_url": "https://hk.search.yahoo.com/favicon.ico",
+      "search_url": "https://hk.search.yahoo.com/search?ei={inputEncoding}&p={searchTerms}",
+      "type": 2,
+      "id": 2
+    },
+
+    "yahoo_id": {
+      "name": "Yahoo!",
+      "keyword": "id.yahoo.com",
+      "favicon_url": "https://id.search.yahoo.com/favicon.ico",
+      "search_url": "https://id.search.yahoo.com/search?ei={inputEncoding}&p={searchTerms}",
+      "suggest_url": "https://id.search.yahoo.com/sugg/chrome?output=fxjson&appid=crmas&command={searchTerms}",
+      "type": 2,
+      "id": 2
+    },
+
+    "yahoo_it": {
+      "name": "Yahoo!",
+      "keyword": "it.yahoo.com",
+      "favicon_url": "http://it.search.yahoo.com/favicon.ico",
+      "search_url": "http://it.search.yahoo.com/search?ei={inputEncoding}&p={searchTerms}",
+      "suggest_url": "http://it-sayt.ff.search.yahoo.com/gossip-it-sayt?output=fxjson&command={searchTerms}",
+      "type": 2,
+      "id": 2
+    },
+
+    "yahoo_nl": {
+      "name": "Yahoo!",
+      "keyword": "nl.yahoo.com",
+      "favicon_url": "https://nl.search.yahoo.com/favicon.ico",
+      "search_url": "https://nl.search.yahoo.com/search?ei={inputEncoding}&p={searchTerms}",
+      "type": 2,
+      "id": 2
+    },
+
+    "yahoo_no": {
+      "name": "Yahoo!",
+      "keyword": "no.yahoo.com",
+      "favicon_url": "http://no.search.yahoo.com/favicon.ico",
+      "search_url": "http://no.search.yahoo.com/search?ei={inputEncoding}&p={searchTerms}",
+      "type": 2,
+      "id": 2
+    },
+
+    "yahoo_se": {
+      "name": "Yahoo!",
+      "keyword": "se.yahoo.com",
+      "favicon_url": "https://se.search.yahoo.com/favicon.ico",
+      "search_url": "https://se.search.yahoo.com/search?ei={inputEncoding}&p={searchTerms}",
+      "type": 2,
+      "id": 2
+    },
+
+    "yahoo_tw": {
+      "name": "Yahoo!",
+      "keyword": "tw.yahoo.com",
+      "favicon_url": "https://tw.search.yahoo.com/favicon.ico",
+      "search_url": "https://tw.search.yahoo.com/search?ei={inputEncoding}&p={searchTerms}",
+      "type": 2,
+      "id": 2
+    },
+
+    "yahoo_uk": {
+      "name": "Yahoo!",
+      "keyword": "uk.yahoo.com",
+      "favicon_url": "https://uk.search.yahoo.com/favicon.ico",
+      "search_url": "https://uk.search.yahoo.com/search?ei={inputEncoding}&p={searchTerms}",
+      "suggest_url": "https://uk.search.yahoo.com/sugg/chrome?output=fxjson&appid=crmas&command={searchTerms}",
+      "type": 2,
+      "id": 2
+    },
+
+    "yandex": {
+      "name": "Yandex",
+      "keyword": "yandex.com",
+      "favicon_url": "http://yastatic.net/islands-icons/_/6jyHGXR8-HAc8oJ1bU8qMUQQz_g.ico",
+      "search_url": "http://www.yandex.com/yandsearch?text={searchTerms}",
+      "suggest_url": "http://suggest.yandex.com/suggest-ff.cgi?part={searchTerms}",
+      "type": 4,
+      "id": 15
+    },
+
+    "yandex_ru": {
+      "name": "\u042f\u043d\u0434\u0435\u043a\u0441",
+      "keyword": "yandex.ru",
+      "favicon_url": "http://yandex.st/lego/_/pDu9OWAQKB0s2J9IojKpiS_Eho.ico",
+      "search_url": "http://yandex.ru/yandsearch?clid=1915753&text={searchTerms}",
+      "suggest_url": "http://suggest.yandex.net/suggest-ff.cgi?part={searchTerms}",
+      "type": 4,
+      "id": 15
+    },
+
+    "yandex_by": {
+      "name": "\u042f\u043d\u0434\u0435\u043a\u0441",
+      "keyword": "yandex.by",
+      "favicon_url": "http://yandex.st/lego/_/pDu9OWAQKB0s2J9IojKpiS_Eho.ico",
+      "search_url": "http://yandex.by/yandsearch?clid=1915753&text={searchTerms}",
+      "suggest_url": "http://suggest.yandex.net/suggest-ff.cgi?part={searchTerms}",
+      "type": 4,
+      "id": 15
+    },
+
+    "yandex_kz": {
+      "name": "\u042f\u043d\u0434\u0435\u043a\u0441",
+      "keyword": "yandex.by",
+      "favicon_url": "http://yandex.st/lego/_/pDu9OWAQKB0s2J9IojKpiS_Eho.ico",
+      "search_url": "http://yandex.kz/yandsearch?clid=1915753&text={searchTerms}",
+      "suggest_url": "http://suggest.yandex.net/suggest-ff.cgi?part={searchTerms}",
+      "type": 4,
+      "id": 15
+    },
+
+    "yandex_tr": {
+      "name": "Yandex",
+      "keyword": "yandex.com.tr",
+      "favicon_url": "http://yastatic.net/islands-icons/_/6jyHGXR8-HAc8oJ1bU8qMUQQz_g.ico",
+      "search_url": "http://www.yandex.com.tr/yandsearch?text={searchTerms}&clid=2192612",
+      "suggest_url": "http://suggest.yandex.com.tr/suggest-ff.cgi?part={searchTerms}",
+      "type": 4,
+      "id": 15
+    },
+
+    "zarebin": {
+      "name": "Zarebin",
+      "keyword": "zarebin.ir",
+      "favicon_url": "https://zarebin.ir/static/zarebin/icon/favicon-32x32.png",
+      "search_url": "https://zarebin.ir/search?q={searchTerms}",
+      "type": 18,
+      "id": 53
+    },
+
+    "zoznam": {
+      "name": "Zoznam",
+      "keyword": "zoznam.sk",
+      "favicon_url": "http://zoznam.sk/favicon.ico",
+      "search_url": "http://zoznam.sk/hladaj.fcgi?s={searchTerms}",
+      "encoding": "windows-1250",
+      "type": 14,
+      "id": 85
+    }
+  },
+  "country_code": [
+    "DEFAULT",
+    "AT",
+    "BA",
+    "BE",
+    "BG",
+    "BY",
+    "CA",
+    "CH",
+    "CN",
+    "CZ",
+    "DE",
+    "DK",
+    "EE",
+    "ES",
+    "FI",
+    "FR",
+    "GB",
+    "GR",
+    "HK",
+    "HR",
+    "HU",
+    "ID",
+    "IE",
+    "IN",
+    "IR",
+    "IT",
+    "JP",
+    "KR",
+    "KZ",
+    "LT",
+    "LU",
+    "LV",
+    "MK",
+    "MX",
+    "NL",
+    "NO",
+    "PL",
+    "PT",
+    "RO",
+    "RS",
+    "RU",
+    "SE",
+    "SI",
+    "SK",
+    "TR",
+    "TW",
+    "UA",
+    "US"
+  ],
+  "country_list": {
+    "DEFAULT": [ "google", "yahoo", "bing" ],
+    "AT": [ "google", "yahoo_at", "bing_de_AT" ],
+    "BA": [ "google", "yahoo", "bing" ],
+    "BE": [ "google", "yahoo", "bing_nl_BE" ],
+    "BG": [ "google", "yahoo", "bing_bg_BG" ],
+    "BY": [ "yandex_by", "google", "yahoo", "bing" ],
+    "CA": [ "google", "yahoo", "bing" ],
+    "CH": [ "google", "yahoo_ch", "bing_de_CH" ],
+    "CN": [ "baidu", "bing_zh_CN" ],
+    "CZ": [ "google", "yahoo", "bing_cs_CZ", "seznam" ],
+    "DE": [ "google", "bing_de_DE", "yahoo_de" ],
+    "DK": [ "google", "yahoo_dk", "bing_da_DK" ],
+    "EE": [ "google", "neti", "bing_et_EE" ],
+    "ES": [ "google", "yahoo_es", "bing_es_ES" ],
+    "FI": [ "google", "yahoo_fi", "bing_fi_FI" ],
+    "FR": [ "google", "yahoo_fr", "bing_fr_FR" ],
+    "GB": [ "google", "yahoo_uk", "bing_en_GB" ],
+    "GR": [ "google", "yahoo", "bing_el_GR" ],
+    "HK": [ "google_hk", "yahoo_hk", "bing_zh_HK", "wikipedia" ],
+    "HR": [ "google", "yahoo", "bing_hr_HR" ],
+    "HU": [ "google", "yahoo", "bing_hu_HU" ],
+    "ID": [ "google_id", "yahoo_id", "bing" ],
+    "IE": [ "google", "yahoo_uk", "bing_en_IE" ],
+    "IN": [ "google", "bing", "yahoo", "wikipedia" ],
+    "IR": [ "zarebin", "google", "yahoo", "bing" ],
+    "IT": [ "google", "yahoo_it", "bing_it_IT", "libero" ],
+    "JP": [ "google", "bing_ja_JP" ],
+    "KR": [ "naver_newtab", "naver", "daum", "google", "bing" ],
+    "KZ": [ "yandex_kz", "google", "gomail" ],
+    "LT": [ "google", "bing", "yahoo" ],
+    "LU": [ "google", "yahoo", "bing" ],
+    "LV": [ "google", "bing", "yandex" ],
+    "MK": [ "google", "yahoo", "bing" ],
+    "MX": [ "google", "yahoo", "bing" ],
+    "NL": [ "google", "yahoo_nl", "bing_nl_NL" ],
+    "NO": [ "google", "yahoo_no", "bing_nb_NO" ],
+    "PL": [ "google", "yahoo", "bing_pl_PL" ],
+    "PT": [ "google", "bing_pt_PT", "sapo", "yahoo" ],
+    "RO": [ "google", "yahoo", "bing_ro_RO" ],
+    "RS": [ "google", "yahoo", "bing" ],
+    "RU": [ "yandex_ru", "google", "mail_ru" ],
+    "SE": [ "google", "yahoo_se", "bing_sv_SE" ],
+    "SI": [ "google", "yahoo", "bing_sl_SI" ],
+    "SK": [ "google", "yahoo", "bing_sk_SK", "zoznam" ],
+    "TR": [ "yandex_tr", "google_tr", "bing_tr_TR" ],
+    "TW": [ "google_tw", "yahoo_tw", "bing_zh_TW" ],
+    "UA": [ "meta_ua", "google" ],
+    "US": [ "google", "yahoo", "bing" ]
+  }
+}

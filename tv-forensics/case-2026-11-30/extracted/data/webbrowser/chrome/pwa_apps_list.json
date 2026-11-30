@@ -1,0 +1,86 @@
+{
+  "pwa_app_list": [
+    {
+      "id": "com.geforcenow.play",
+      "url": "https://play.geforcenow.com"
+    },
+    {
+      "id": "com.amazon.luna",
+      "url": "https://luna.amazon.com/?isLGTV=true"
+    },
+    {
+      "id": "com.blacknut.app",
+      "url": "https://app.blacknut.com"
+    }
+  ],
+  "close_app_list": [
+    "netflix",
+    "youtube.leanback.v4",
+    "youtube.leanback.v4-pjtr",
+    "pooq",
+    "com.webos.app.livetv",
+    "com.webos.app.voice",
+    "vudu",
+    "amazon",
+    "com.webos.app.hdmi1",
+    "com.webos.app.hdmi2",
+    "com.webos.app.hdmi3",
+    "com.webos.app.hdmi4",
+    "com.webos.app.miracast",
+    "com.webos.app.miracast-overlay",
+    "google.assistant",
+    "amazon.alexapr",
+    "globoplaywebos"
+  ],
+  "foreground_app_list": [
+    "com.webos.app.browser",
+    "com.webos.app.home",
+    "com.webos.app.artisticdisplay",
+    "com.geforcenow.play"
+  ],
+  "switching_app_list": [
+    "com.webos.app.artisticdisplay"
+  ],
+  "rdp_url_list": [
+    "client.wvd.microsoft.com",
+    "windows365.microsoft.com",
+    "remotedesktop.google.com"
+  ],
+  "discard_url_list": [
+  ],
+  "delayed_ime_list": [
+    "windows.cloud.microsoft",
+    "client.wvd.microsoft.com",
+    "client.wvdselfhost.microsoft.com",
+    "windows365.microsoft.com",
+    "remotedesktop.google.com"
+  ],
+  "delayed_vkb_list": [
+    "www.microsoft365.com",
+    "www.microsoft.com"
+  ],
+  "disconnect_keyword_list": [
+    "webclient",
+    "session"
+  ],
+  "mouse_inout_list": [
+    "play.geforcenow.com",
+    "geforcenow-partner.nvidia.com"
+  ],
+  "page_background_list": [
+    "luna.amazon.com",
+    "play.geforcenow.com",
+    "geforcenow-partner.nvidia.com"
+  ],
+  "zoom_level_list": [
+    {
+      "chip": "k8lpn2",
+      "zoom": 1.25,
+      "urls": [
+        "client.wvd.microsoft.com",
+        "client.wvdselfhost.microsoft.com",
+        "windows365.microsoft.com"
+      ]
+    }
+  ]
+}

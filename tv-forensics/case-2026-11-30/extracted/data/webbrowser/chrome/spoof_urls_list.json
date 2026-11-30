@@ -1,0 +1,421 @@
+{
+    "version": "1.1",
+    "enable_voice_numbering": "on",
+    "enable_certificate_transparency": "off",
+    "enable_sw_decode": "off",
+    "keys": [
+        "SP_PC",
+        "SP_WHALE",
+        "SP_GOOGLE",
+        "SP_YOUTUBE"
+    ],
+    "not_cloudflare": [
+      "tamildhool.net"
+    ],
+    "touch_on": [
+        "m.naver.com",
+        "m.mfile.co.kr",
+        "soha.vn",
+        "tudou.com",
+        "mbc.net",
+        "gmx.net",
+        "spiegel.de",
+        "163.com",
+        "budejie.com",
+        "latercera.com",
+        "clarin.com",
+        "iqiyi.com",
+        "m.mp3.zing.vn",
+        "www.lbcgroup.tv",
+        "elheraldo.hn",
+        "books.com.tw",
+        "hk.apple.nextmedia.com",
+        "hk.dv.nextmedia.com",
+        "appledaily.com",
+        "oryuntv.com",
+        "filmix.co"
+    ],
+    "disable_mse": [
+        "noonoo",
+        "joins.com",
+        "onet.pl",
+        "detik.com",
+        "washingtonpost.com",
+        "ctitv.com.tw",
+        "walmart.com",
+        "tinyzonetv.to",
+        "www1.tinyzone.tv",
+        "tv4.se",
+        "tv4play.se",
+        "www9.0123movies.com",
+        "tripadvisor.com",
+        "ardmediathek.de",
+        "zdf.de",
+        "americatv.com.pe",
+        "html5video.org",
+        "mixer.com",
+        "ndtv.com",
+        "delfi.lv",
+        "delfi.ee",
+        "delfi.lt",
+        "mello.me",
+        "ch3thailand.com",
+        "fwiptv.info",
+        "123movieshub.to",
+        "mastermovie-hd.com",
+        "fushaar.com",
+        "hdkinoclub.net",
+        "hdkinomix.net",
+        "kino50.com",
+        "kinokrad.co",
+        "lrt.lt",
+        "latina.pe",
+        "kinobar.cc",
+        "mbc.net",
+        "jeemtv.net",
+        "tv-alnoor.com",
+        "baskino.co",
+        "hdrezka.su",
+        "hdrezka.ag",
+        "wkino.net",
+        "kinazona.ru",
+        "smotreshka.tv",
+        "gidonline.eu",
+        "zfilm-hd.club",
+        "hdrezka2.me",
+        "onlainfilm.me",
+        "kinogo.club",
+        "kinohome.net",
+        "twitch.tv",
+        "twitch.com",
+        "ww2.0123movies.su"
+    ],
+    "enable_datauri": [
+        "www.dailymotion.com",
+        "telegraph.co.uk",
+        "aol.com"
+    ],
+    "forced_preload": [
+        "youtube.com",
+        "tiktok.com",
+        "onet.pl",
+        "washingtonpost.com",
+        "inquirer.net",
+        "seznamzpravy.cz",
+        "reddit.com",
+        "tripadvisor.com",
+        "tanzil.net",
+        "livestar.co.kr"
+    ],
+    "disable_hls": [
+        "chinaq.",
+        "qooxi.to",
+        "ted.com"
+    ],
+    "disable_client_hint_url": [
+        "daum.net",
+        "kakao.com"
+    ],
+    "cloudflare_challenge_url": [
+	"challenges.cloudflare.com"
+    ],
+    "disable_clear_media_player_on_detach": [
+        "naver.com",
+        "g-smart-tv",
+        "yesky.com",
+        "hola.com",
+        "youtube.com",
+        "lg.com",
+        "dltv.ac.th"
+    ],
+    "support_8k_url": [
+	"nvidia.com",
+        "youtube.com"
+    ],
+    "not_forced_opener_suppressed_url": [
+        "messenger.com",
+        "gijangchild.or.kr",
+        "pinterest.co.kr",
+        "udemy.com",
+        "wavve.com",
+        "idolplus.com",
+        "idollive.tv",
+        "sell.smartstore.naver.com",
+        "accounts.commerce.naver.com",
+        "windows.cloud.microsoft",
+        "windows365.microsoft.com",
+        "client.wvd.microsoft.com",
+        "client.wvdselfhost.microsoft.com"
+    ],
+    "mse_video_buffer": [
+        {
+            "site": "bts.kiswe.com",
+            "size": 150
+        }
+    ],
+    "media_update_interval": [
+        {
+            "site": "gimy.co",
+            "interval": 50
+        },
+        {
+            "site": "gimy.tv",
+            "interval": 50
+        },
+        {
+            "site": "gimy.cc",
+            "interval": 50
+        },
+        {
+            "site": "gimytv.app",
+            "interval": 50
+        },
+        {
+            "site": "dramasq.tv",
+            "interval": 50
+        },
+        {
+            "site": "dramas.biz",
+            "interval": 50
+        },
+        {
+            "site": "dramasq.com",
+            "interval": 50
+        },
+        {
+            "site": "dramasq.cc",
+            "interval": 50
+        },
+        {
+            "site": "dramasq.de",
+            "interval": 50
+        },
+        {
+            "site": "newsofcar.net",
+            "interval": 50
+        },
+        {
+            "site": "showsq.org",
+            "interval": 50
+        },
+        {
+            "site": "dramasq.me",
+            "interval": 50
+        },
+        {
+            "site": "qdramas.biz",
+            "interval": 50
+        },
+        {
+            "site": "journalflash.com",
+            "interval": 50
+        },
+        {
+            "site": "italianonlinenetwork.com",
+            "interval": 50
+        },
+        {
+            "site": "skincarebeartytip.com",
+            "interval": 50
+        },
+        {
+            "site": "kortw.com",
+            "interval": 50
+        },
+        {
+            "site": "3knews.com",
+            "interval": 50
+        },
+        {
+            "site": "chinaq.club",
+            "interval": 50
+        },
+        {
+            "site": "dramaqq.com",
+            "interval": 50
+        },
+        {
+            "site": "dramasq.xyz",
+            "interval": 50
+        },
+        {
+            "site": "dramasq.biz",
+            "interval": 50
+        },
+        {
+            "site": "94itv.net",
+            "interval": 50
+        },
+        {
+            "site": "balatutu.com",
+            "interval": 50
+        },
+        {
+            "site": "chinaq.biz",
+            "interval": 50
+        },
+        {
+            "site": "chinaq.cc",
+            "interval": 50
+        },
+        {
+            "site": "chinaq.io",
+            "interval": 50
+        },
+        {
+            "site": "imaple.co",
+            "interval": 50
+        },
+        {
+            "site": "arabnewsworld.com",
+            "interval": 50
+        },
+        {
+            "site": "3knews.com",
+            "interval": 50
+        },
+        {
+            "site": "777tv.app",
+            "interval": 50
+        },
+        {
+            "site": "777tv.net",
+            "interval": 50
+        }
+    ],
+    "enable_game_mode": [
+        "nvidia.com",
+        "geforcenow.com",
+        "blacknut.com",
+        "amazon.",
+        "xbox.com",
+        "remotedesktop.google.com",
+        "utomik.com",
+        "boosteroid.com"
+    ],
+    "enable_game_bypass": [
+        "nvidia.com",
+        "geforcenow.com"
+    ],
+    "enable_landscape_mode": [
+        "amazon.com"
+    ],
+    "disable_resume_after_minitv": [
+        "youtube.com"
+    ],
+    "enable_error_on_service_disconnected": [
+        "messenger.com",
+        "facebook.com",
+        "msngr.com"
+    ],
+    "enable_sw_decode_list": [
+        "webtoon.kakao.com",
+        "tiktok.com"
+    ],
+    "disable_sw_decode_list": [
+        "youtube.com"
+    ],
+    "reload_on_resume_url": [
+        "facebook.com",
+        "msngr.com",
+        "messenger.com",
+        "remotemeeting.com"
+    ],
+    "multiview_useragent": [
+        {
+            "site": "youtube.com",
+            "useragent": "Mozilla/5.0 (Linux; NetCast; U) AppleWebKit/537.36 (KHTML, like Gecko) Safari/537.36 Colt/2.0 Silk"
+        },
+        {
+            "site": "stage-widgetconnect.sports.gracenote.com",
+            "useragent":"Mozilla/5.0 (Linux; NetCast; U) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.6834.207 Safari/537.36 SmartTV/10.0 Colt/2.0"
+        }
+    ],
+    "backkey_not_handled_url": [
+        "remotedesktop.google.com"
+    ],
+    "historical_back_not_handled_url": [
+        "windows.cloud.microsoft",
+        "windows365.microsoft.com",
+        "client.wvd.microsoft.com",
+        "client.wvdselfhost.microsoft.com"
+    ],
+    "disable_vp8_codec_webrtc_list": [
+        "remotedesktop.google.com"
+    ],
+    "needs_sub_frame_js_injection": [
+        "geo.dailymotion.com"
+    ],
+    "js": [
+        {
+            "geo.dailymotion.com":"ICAgICAgICAgIChmdW5jdGlvbigpIHsKICAgICAgICAgICAgZnVuY3Rpb24gaW5qZWN0U3R5bGUoKSB7CiAgICAgICAgICAgICAgY29uc3QgdGFyZ2V0ID0gZG9jdW1lbnQuaGVhZCB8fCBkb2N1bWVudC5kb2N1bWVudEVsZW1lbnQgfHwgZG9jdW1lbnQuYm9keTsKICAgICAgICAgICAgICBpZiAoIXRhcmdldCkgewogICAgICAgICAgICAgICAgc2V0VGltZW91dChpbmplY3RTdHlsZSwgMTAwKTsKICAgICAgICAgICAgICAgIHJldHVybjsKICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgCiAgICAgICAgICAgICAgY29uc3Qgc3R5bGUgPSBkb2N1bWVudC5jcmVhdGVFbGVtZW50KCdzdHlsZScpOwogICAgICAgICAgICAgIHN0eWxlLnRleHRDb250ZW50ID0gJy5wb3N0ZXJfc29vbmVyIHsgZGlzcGxheTogbm9uZSAhaW1wb3J0YW50OyB9JzsKICAgICAgICAgICAgICB0YXJnZXQuYXBwZW5kQ2hpbGQoc3R5bGUpOwogICAgICAgICAgICAgIGNvbnNvbGUubG9nKCdbQ3Jvd10gU3R5bGUgaW5qZWN0ZWQsIGVsZW1lbnRzOicsIGRvY3VtZW50LnF1ZXJ5U2VsZWN0b3JBbGwoJy5wb3N0ZXJfc29vbmVyJykubGVuZ3RoKTsKICAgICAgICAgICAgfQogICAgICAgICAgICAKICAgICAgICAgICAgaWYgKGRvY3VtZW50LnJlYWR5U3RhdGUgPT09ICdsb2FkaW5nJykgewogICAgICAgICAgICAgIGRvY3VtZW50LmFkZEV2ZW50TGlzdGVuZXIoJ0RPTUNvbnRlbnRMb2FkZWQnLCBpbmplY3RTdHlsZSk7CiAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgaW5qZWN0U3R5bGUoKTsKICAgICAgICAgICAgfQogICAgICAgICAgfSkoKTs=",
+            "remotedesktop.google.com":"Ly8gZm9yIGtleWJvYXJkIGVsZW1lbnQgaGlkZS4uKHZpZGVvIHNpemUgYW5kIG1vdXNlIHBvaXN0aW9uKQp2YXIgZWxtcyA9IGRvY3VtZW50LnF1ZXJ5U2VsZWN0b3JBbGwoJ2RpdicpOwpmb3IgKGxldCBlIG9mIGVsbXMpIHsKICBsZXQgcjEgPSBlLmhhc0F0dHJpYnV0ZSgnanNjb250cm9sbGVyJyk7CiAgbGV0IHIyID0gZS5oYXNBdHRyaWJ1dGUoJ2pzYWN0aW9uJyk7CiAgbGV0IHIzID0gZS5oYXNBdHRyaWJ1dGUoJ2pzbmFtZScpOwogIGlmIChyMSAmJiByMiAmJiByMikgewogICAgbGV0IGVsZV9zdHlsZXMgPSB3aW5kb3cuZ2V0Q29tcHV0ZWRTdHlsZShlKTsKICAgIGxldCBncmlkX2FyZWFfdmFsdWUgPSBlbGVfc3R5bGVzWydncmlkQXJlYSddOwogICAgaWYgKGdyaWRfYXJlYV92YWx1ZS5pbmNsdWRlcygna2V5Ym9hcmQnKSkgewogICAgICBjb25zb2xlLmxvZyhlbGVfc3R5bGVzWydncmlkQXJlYSddKTsKICAgICAgY29uc29sZS5sb2coZSk7CiAgICAgIGUuc3R5bGUuY3NzVGV4dCA9ICdkaXNwbGF5OiBub25lJzsKICAgICAgYnJlYWs7CiAgICB9CiAgfQp9CgpmdW5jdGlvbiBnZXRFbGVtZW50QnlYcGF0aChwYXRoKSB7CiAgcmV0dXJuIGRvY3VtZW50LmV2YWx1YXRlKHBhdGgsIGRvY3VtZW50LCBudWxsLCBYUGF0aFJlc3VsdC5GSVJTVF9PUkRFUkVEX05PREVfVFlQRSwgbnVsbCkuc2luZ2xlTm9kZVZhbHVlOwp9CiAKZnVuY3Rpb24gY2hhbmdlUmVtb3RlVUlPcGFjaXR5KG9wYWNpdHkpIHsKICBpZiAocmVtb3RlX3VpX3RhZy5zdHlsZS5vcGFjaXR5ID09ICcnIHx8CiAgICAgIHJlbW90ZV91aV90YWcuc3R5bGUub3BhY2l0eSAhPSBvcGFjaXR5KSB7CiAgICByZW1vdGVfdWlfdGFnLnN0eWxlLm9wYWNpdHkgPSBvcGFjaXR5OwogIH0KfQogCmZ1bmN0aW9uIHJlbG9hZEZvclJlQ29ubmVjdGlvbigpIHsKICB3aW5kb3cubG9jYXRpb24ucmVsb2FkKCk7Cn0KIApmdW5jdGlvbiBkZXRlY3RDaGFuZ2VkVVJMKCkgewogIGNvbnNvbGUubG9nKCJkZXRlY3RDaGFuZ2VkVVJMIHdpbmRvdy5sb2NhdGlvbi5ocmVmIDogIiwgd2luZG93LmxvY2F0aW9uLmhyZWYpOwogIGlmICh3aW5kb3cubG9jYXRpb24uaHJlZi5pbmNsdWRlcygncmVtb3RlZGVza3RvcC5nb29nbGUuY29tL2FjY2VzcycpIHx8CiAgICAgIHdpbmRvdy5sb2NhdGlvbi5ocmVmLmluY2x1ZGVzKCdyZW1vdGVkZXNrdG9wLmdvb2dsZS5jb20vc3VwcG9ydCcpKSB7CiAgICBjaGFuZ2VSZW1vdGVVSU9wYWNpdHkoMSk7CiAgICBzZXRUaW1lb3V0KHJlbG9hZEZvclJlQ29ubmVjdGlvbiwgMTAwMCk7CiAgfSBlbHNlIHsKICAgIGNoYW5nZVJlbW90ZVVJT3BhY2l0eSgwKTsKICB9Cn0KdmFyIHZpZGVvX3RhZyA9IGRvY3VtZW50LmdldEVsZW1lbnRzQnlUYWdOYW1lKCd2aWRlbycpWzBdOwp2aWRlb190YWcucGFyZW50RWxlbWVudC5zdHlsZS5jc3NUZXh0PSAnZGlzcGxheTogZmxleDsganVzdGlmeS1jb250ZW50OiBjZW50ZXI7IGFsaWduLWl0ZW1zOiBjZW50ZXI7IHdpZHRoOiAxMDAlOyBoZWlnaHQ6IDEwMCUnOwogCnZhciByZW1vdGVfdWlfdGFnID0gZ2V0RWxlbWVudEJ5WHBhdGgoIi9odG1sL2JvZHkvZGl2WzRdIik7CmNoYW5nZVJlbW90ZVVJT3BhY2l0eSgwKTsKIAp3aW5kb3cubmF2aWdhdGlvbi5hZGRFdmVudExpc3RlbmVyKCJuYXZpZ2F0ZSIsIChldmVudCkgPT4gewogICAgc2V0VGltZW91dChkZXRlY3RDaGFuZ2VkVVJMLCAxMDAwKTsKfSk7"
+        }
+    ],
+    "force_redirected_url": [
+        {
+            "web": "play.geforcenow.com",
+            "app": "com.geforcenow.play"
+        }
+    ],
+    "media_error_popup_url": [
+        "remotedesktop.google.com"
+    ],
+    "disable_adaptive_streaming_url": [
+        "remotedesktop.google.com"
+    ],
+    "low_latency_webaudio_list": [
+        "parkjunsoo.gitlab.io",
+        "k-araoke.com",
+	    "bing.com",
+        "lgtvsvr.ziller.co.kr"
+    ],
+    "ignore_opacity_filter_for_oled": [
+        "accuweather.com"
+    ],
+    "uas": {
+        "SP_PC": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/94.0.4606.128 Safari/537.36",
+        "SP_WHALE": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Whale/4.34.340.10 Safari/537.36",
+        "SP_GOOGLE": "Mozilla/5.0 (Linux; NetCast; U) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.6834.207 Safari/537.36 Colt/2.0",
+        "SP_YOUTUBE": "Mozilla/5.0 (Linux; NetCast; U) AppleWebKit/537.36 (KHTML, like Gecko) SamsungBrowser/8.0 Chrome/132.0.6834.207 Safari/537.36 SmartTV/10.0 Colt/2.0"
+    },
+    "sites": {
+        "SP_PC": [
+            "chzzk.naver.com",
+            "blastingnews.com",
+            "dominos.co.in",
+            "washingtonpost.com",
+            "aol.com",
+            "msngr.com",
+            "messenger.com",
+            "facebook.com",
+            "imgur.com"
+        ],
+        "SP_WHALE": [
+            "naonow.com",
+            "w3.org",
+            "lge.co.kr",
+            "ted.com",
+            "dailymotion.com",
+            "cloudflare.com",
+            "aleksandarrodic.com",
+            "petsathome.com",
+            "000webhost.com",
+            "blacktv245.com",
+            "vizjer.pl",
+            "padlet.com",
+            "delfi.ee",
+            "taringa.net",
+            "udemy.com",
+            "studioc1.co.kr"
+        ],
+        "SP_GOOGLE": [
+          "www.google.com",
+          "docs.google.com",
+          "accounts.google.com"
+        ],
+        "SP_YOUTUBE":[
+            "youtube.com"
+        ]
+    }
+}

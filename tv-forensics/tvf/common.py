@@ -18,8 +18,9 @@ UTC = _dt.timezone.utc
 #   ts_quality  exact | second | minute | day | unsynced | derived | unknown
 #   source      logs | mem | flash
 #   artifact    file / structure the event came from
-#   category    app | playback | content | power | network | install | security |
+#   category    app | playback | content | web | search | power | network | install | security |
 #               acquisition | fs | system | notification
+#   ts_quality "derived" = computed from other evidence (e.g. standby resume, see flash.power_from_implant)
 #   actor       user | system | examiner | attacker | unknown
 #   level       info | notable | alert
 #   summary     one-line human description

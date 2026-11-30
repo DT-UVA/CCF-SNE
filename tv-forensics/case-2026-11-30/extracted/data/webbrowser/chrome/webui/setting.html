@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Settings</title>
+  <link rel="stylesheet" href="./css/settings.css" />
+  <script type="text/javascript" src="./js/device_api.js"></script>
+</head>
+<body>
+  <div class="settings-container">
+    <!-- 1. Main Menu Column -->
+    <div id="main-menu" class="column main-menu-col">
+      <h2 class="menu-title">Settings</h2>
+      <button class="menu-item active" data-target="general">General</button>
+      <button class="menu-item" data-target="personalization">Personalization</button>
+      <button class="menu-item" data-target="privacy">Privacy</button>
+      <button class="menu-item" data-target="advanced">Advanced Settings</button>
+    </div>
+
+    <!-- 2. Sub Menu Column -->
+    <div id="sub-menu" class="column sub-menu-col">
+      <div id="general-sub" class="sub-menu-content"></div>
+      <div id="personalization-sub" class="sub-menu-content hidden"></div>
+      <div id="privacy-sub" class="sub-menu-content hidden"></div>
+      <div id="advanced-sub" class="sub-menu-content hidden"></div>
+    </div>
+
+    <!-- 3. Options Column -->
+    <div id="options-view" class="column options-col">
+      <div id="options-content">
+        <p class="placeholder-text">Select a menu item to see its options here.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Templates -->
+  <template id="template-submenu-item">
+    <button class="submenu-item"></button>
+  </template>
+
+  <template id="template-submenu-item-with-toggle">
+    <div class="submenu-item-with-toggle">
+      <span class="submenu-toggle-text"></span>
+      <label class="switch">
+        <input type="checkbox">
+        <span class="slider round"></span>
+      </label>
+    </div>
+  </template>
+
+  <template id="template-toggle-option">
+    <div class="option-item toggle-option">
+      <div class="option-label-wrapper">
+        <span class="option-label"></span>
+      </div>
+      <label class="switch">
+        <input type="checkbox">
+        <span class="slider round"></span>
+      </label>
+    </div>
+  </template>
+
+  <template id="template-radio-option">
+    <div class="option-item radio-option">
+      <label class="radio-label">
+        <input type="radio" name="">
+        <span class="radio-custom"></span>
+        <span class="radio-text"></span>
+      </label>
+    </div>
+  </template>
+
+  <template id="template-button-option">
+    <button class="option-item button-option"></button>
+  </template>
+
+  <script type="text/javascript" src="./js/settings.js"></script>
+</body>
+</html>

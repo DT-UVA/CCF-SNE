@@ -6,6 +6,7 @@ import os
 from collections import Counter, defaultdict
 
 from .common import FIELDS, write_json
+from . import sessions
 
 
 def enrich(events, mem_art, flash_art):
@@ -87,6 +88,10 @@ def findings(events, mem_art, flash_art):
             view.append(f"{c['app']} 'Continue Watching': {c['title']}")
     if view:
         F.append({"severity": "info", "title": "Viewing activity recovered", "items": list(dict.fromkeys(view))})
+    sw = [f"{e['ts'][:19].replace('T', ' ') + 'Z  ' if e['ts'] else '(undated)  '}{e['summary']}"
+          for e in events if e["category"] in ("search", "web") and e["level"] != "info"]
+    if sw:
+        F.append({"severity": "info", "title": "Searches and web browsing", "items": list(dict.fromkeys(sw))})
     sess = defaultdict(float)
     for e in events:
         if e["details"].get("duration_s") and e["details"].get("app_id"):
@@ -110,6 +115,11 @@ def write(events, out, mem_art=None, flash_art=None, meta=None):
         for e in events:
             f.write(json.dumps(e, ensure_ascii=False, default=str) + "\n")
     F = findings(events, mem_art, flash_art)
+    if flash_art:
+        S = sessions.build(events, flash_art)
+        if S:
+            sessions.write(S, out)
+            F.insert(0, sessions.finding(S))
     write_json(os.path.join(out, "findings.json"), F)
     if mem_art:
         write_json(os.path.join(out, "mem_artifacts.json"), mem_art)

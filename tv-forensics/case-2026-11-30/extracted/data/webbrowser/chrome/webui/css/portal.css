@@ -1,0 +1,976 @@
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0px;
+  font-family: "LG Smart UI";
+  background-color: #e5e5e5;
+  user-select: none;
+}
+
+a, div, button, img {
+  text-decoration-line: none;
+  /* Prevent pink outline */
+  outline: none;
+}
+
+.horizontal-layout {
+  display: flex;
+}
+
+.virtual-layout {
+  display: block;
+}
+
+.hidden {
+  display: none !important;
+}
+
+::-webkit-scrollbar {
+  width: 20px;
+}
+
+::-webkit-scrollbar-track {
+  background-color: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: #d6dee1;
+  border-radius: 20px;
+  border: 6px solid transparent;
+  background-clip: content-box;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background-color: #a8bbbf;
+}
+
+.ad-banner {
+  position: relative;
+  box-shadow: none;
+  outline: none;
+}
+
+#inset-border {
+  position: absolute;
+  box-shadow: none;
+  width: 100%;
+  height: 100%;
+}
+
+@media screen and (max-width:1920px) {
+  #ad-bigbanner {
+    position: relative; /* 자식을 배치하기 위해 필요 */
+    width: 1453px;
+    height: 375px;
+    margin: 0 auto; /* 화면 가운데 */
+    background-size: cover; /* 이미지를 div에 꽉차게 */
+    background-repeat: no-repeat;
+    background-position: right center;
+    z-index: 97;
+  }
+
+  #ad-inline {
+    width: 1770px;
+    height: 221px;
+    margin-right: auto;
+    margin-left: auto;
+  }
+}
+
+@media screen and (max-width:1080px) {
+  #ad-bigbanner {
+    position: relative; /* 자식을 배치하기 위해 필요 */
+    width: 817px;
+    height: 0px;
+    margin: 0 auto; /* 화면 가운데 */
+    background-size: cover; /* 이미지를 div에 꽉차게 */
+    background-repeat: no-repeat;
+    background-position: right center;
+  }
+
+  #ad-inline {
+    width: 900px;
+    margin-bottom: 5%;
+    margin-right: auto;
+    margin-left: auto;
+    visibility: hidden;
+  }
+}
+
+#loading-img {
+  position: absolute;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  display: none;
+  border-radius: 50%;
+  background-image: url('../res/img/spinner.gif');
+  background-repeat: no-repeat;
+  background-color: #575e66;
+  background-position: center;
+  width: 60px;
+  height: 60px;
+}
+
+#ad-banner-arrow-button {
+  background-color:transparent;
+  background-image: url('../res/img/arrow_right_n.png');
+  background-repeat: no-repeat;
+  background-position: center;
+  border: none;
+  /* Arrange center */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  /* ------- */
+  overflow: hidden; /* Do not exceed the bound of button */
+  position: absolute;
+  top: 50%;
+  right: 2%;
+  width: 50px;
+  height: 50px;
+}
+
+#ad-banner-arrow-button.hover {
+  background-image: url('../res/img/arrow_right_f.png');
+  background-color: white;
+  border-radius: 50%;
+}
+
+.ad-text {
+  line-height: 100%;
+  /* width: 50%; */
+  bottom: 0;
+  position: absolute;
+  mix-blend-mode: screen; /* This makes the cutout text possible */
+}
+
+.ad-sponsored {
+  left: 0;
+  padding: 10px;
+  color: rgba(255, 255, 255, 1);
+  font-weight: 700;
+  font-size: 18px;
+}
+
+.ad-overlaytext {
+  background-color: rgba(0, 0, 0, 0.3);
+  display: none;
+  color: rgba(230, 230, 230, 1);
+  font-size: 21px;
+  font-weight: 600;
+  max-width: 423px;
+  min-width: 210px;
+  max-height: 48px;
+  right: 24px;
+  bottom: 24px;
+  border: 3px solid;
+  border-color: rgba(255, 255, 255, 0.3);
+  border-radius: 24px;
+  padding: 12px 15px 12px 15px;
+  text-align: center;
+}
+
+.ad-container-middle {
+  background-image: url("./res/img/ad-middle.png");
+  background-size: cover;
+  /* Needed to position the cutout text in the middle of the image */
+  /* position: relative;  */
+  height: 330px;
+  border-radius: 14px;
+  margin: 10px;
+  object-position: 50% 50%;
+}
+
+.ad-sponsored-middle {
+  width:200px;
+  background-color: white;
+  color: black;
+  font-size: 14pt; /* Responsive font size */
+  font-weight: bold;
+  padding: 10px;
+  /* width: 50%; */
+   /* Position text */
+  position: relative;
+  top: 80%; /* Position text in the middle */
+  left: 0%; /* Position text in the middle */
+  mix-blend-mode: screen; /* This makes the cutout text possible */
+}
+
+.header {
+  height: 110px;
+  width: 100%;
+  position: relative;
+  background-color: #e5e5e5;
+  display: none;
+  z-index: 96;
+}
+
+.content {
+  padding-bottom: 50px;
+  z-index: 99;
+}
+
+.sticky {
+  position: sticky;
+  top: 0;
+}
+
+.server-content {
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.toast-container {
+  width: 100%;
+  position: fixed;
+  bottom: 30px;
+  display: flex;
+  justify-content: center;
+  z-index: 98;
+  pointer-events: none;
+}
+
+#toast {
+  width: 45%;
+  visibility: hidden;
+  margin: auto;
+  background-color: #636363;
+  color: #fff;
+  text-align: center;
+  border-radius: 10px;
+  padding: 24px;
+  font-size: 22pt;
+}
+
+#toast.show {
+  visibility: visible;
+  animation: fadein 0.5s, fadeout 0.5s 2.5s;
+}
+
+@-webkit-keyframes fadein {
+  from {bottom: 0; opacity: 0;}
+  to {bottom: 30px; opacity: 1;}
+}
+
+@keyframes fadein {
+  from {bottom: 0; opacity: 0;}
+  to {bottom: 30px; opacity: 1;}
+}
+
+@-webkit-keyframes fadeout {
+  from {bottom: 30px; opacity: 1;}
+  to {bottom: 0; opacity: 0;}
+}
+
+@keyframes fadeout {
+  from {bottom: 30px; opacity: 1;}
+  to {bottom: 0; opacity: 0;}
+}
+
+.device-content {
+  display: flex;
+  flex-flow: row wrap;
+  margin-bottom: 20px;
+}
+
+.device-content-title {
+  color: #2E3239;
+  font-size: 24pt; /*20pt;*/
+  margin-bottom: 30px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+}
+
+.device-content-item-title {
+  display: block;
+  font-size: 20pt; /*15pt;*/
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  text-decoration: none;
+  color: #4C5059;
+  margin-top: 14px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+}
+
+.device-content-holder {
+  display: grid;
+  gap: 20px;
+  width: 830px;
+  height: 190px;
+  margin-top: 20px;
+  grid-template: repeat(5, 1fr) / repeat(5, 1fr);
+}
+
+.device-content-container {
+  width: 150px;
+  height: 173px;
+  display: block;
+  text-align: center;
+  cursor: pointer;
+  position: relative;
+  animation-duration: 0.5s;
+  animation-fill-mode: both;
+  animation-name: focusout;
+  outline: none;
+}
+
+body:not(.focus-navigation-support) .device-content-container:hover,
+body:not(.blur) .device-content-container:hover,
+.device-content-container:focus {
+  animation-duration: 0.5s;
+  animation-fill-mode: both;
+  animation-name: focusin;
+}
+
+body:not(.focus-navigation-support) .device-content-container:hover > .device-content-delete-btn,
+body:not(.blur) .device-content-container:hover > .device-content-delete-btn,
+.device-content-container:focus > .device-content-delete-btn,
+.device-content-delete-btn.hover {
+  display: block;
+}
+
+.device-content-img-holder {
+  height: 130px;
+  border-radius: var(--Radius-imagery_round, 6px);
+  border: 0.5px solid var(--color-icon-text-tertiary, #C7C8CC);
+  margin: auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #f2f2f2;
+}
+
+@keyframes focusin {
+  from {
+    transform: scale(1);
+  }
+  to {
+    transform: scale(1.1);
+  }
+}
+
+@keyframes focusout {
+  from {
+    transform: scale(1.1);
+  }
+  to {
+    transform: scale(1);
+  }
+}
+
+@keyframes focusin-obs {
+  from {
+    transform: scale(1);
+  }
+  to {
+    transform: scale(1.05);
+  }
+}
+
+@keyframes focusout-obs {
+  from {
+    transform: scale(1.05);
+  }
+  to {
+    transform: scale(1);
+  }
+}
+
+.device-content-img {
+  width: 64px;
+  height: 64px;
+  padding: 10px;
+  margin: auto;
+  display:block;
+  object-fit: cover;
+  border-radius: 44px;
+}
+
+.device-content-img-full {
+  width: 100%;
+  height: 100%;
+  padding: 0px;
+  margin: auto;
+  display:block;
+  object-fit: cover;
+  border-radius: 5px;
+}
+
+.device-content-delete-btn {
+  position: absolute;
+  top: 8%;
+  right: 10%;
+  background: var(--Color-Button-normal, #7D848C);
+  border: none;
+  border-radius: 4.675px;
+  color: #E6E6E6;
+  text-align: center;
+  text-decoration: none;
+  font-size: 20pt;
+  outline: none;
+  width: 41px;
+  height: 41px;
+  display: none;
+}
+
+.device-content-container:not(:focus) > .device-content-delete-btn:hover,
+.device-content-delete-btn:focus {
+  background: var(--Color-Button-focused, #E6E6E6);
+  color: #4C5059;
+  box-shadow: 0px 15.385px 9.231px 0px rgba(0, 0, 0, 0.30);
+  animation-duration: 0.5s;
+  animation-fill-mode: both;
+  animation-name: focusin;
+}
+
+.device-content-delete-btn:active {
+  background: var(--Color-Button-selected, #3E454D);
+  color: #E6E6E6;
+}
+
+.device-content-delete-btn img {
+  display: block;
+  margin-left: 4px;
+  width: 20px;
+  height: 20px;
+  filter: invert(100%) brightness(200%);
+}
+
+.device-content-container:not(:focus) > .device-content-delete-btn:hover img,
+.device-content-delete-btn:focus img {
+  filter: invert(0%);
+}
+
+.search-layer {
+  position: relative;
+  padding-top: 20px;
+}
+
+.search-bar {
+  height: 66px;
+  margin: auto;
+  border-radius: 10px;
+  border: 1px solid #dcdcdc;
+  background-color: #FFFFFF;
+}
+
+.search-textfield {
+  margin-left: 12px;
+  margin-right: 12px;
+  height: 30px;
+  border: none;
+  font-size: 20pt;
+  outline: none;
+  left: 30px;
+  padding: 0;
+  position: relative;
+  color: #2e2e2e;
+  vertical-align: middle;
+}
+
+.keyword-container {
+  display: none;
+  margin: auto;
+  border-radius:10px;
+  border: 1px solid #dcdcdc;
+  background-color: #FFFFFF;
+  box-shadow: 0 0px 8px 0 rgba(78, 78, 78, 0.2);
+}
+
+.search-bar:hover {
+  box-shadow: 0 0px 8px 0 rgba(78, 78, 78, 0.2);
+}
+.search-bar:focus-within {
+  box-shadow: 0 0px 8px 0 rgba(78, 78, 78, 0.2);
+  outline:none;
+}
+.search-engine-icon {
+  height: 30px;
+  position: relative;
+  top: 8px;
+  left: 18px;
+}
+.search-icon {
+  height: 40px;
+  position: relative;
+  top: 12px;
+  left: 40px;
+}
+
+.keyword-container li {
+  padding-left: 20px;
+  padding-right: 20px;
+  height: 50px;
+  list-style:none;
+  border-radius:10px;
+  line-height: 50px;
+}
+
+.keyword-container li:hover {
+  background-color: #dfdfdf;
+}
+
+.keyword-container li a {
+  width: 100%;
+  text-decoration: none;
+  color: inherit;
+  font-size: 15pt;
+  color: #4C5059;
+}
+
+.keyword-delete-btn {
+  width: 40px;
+  height: 40px;
+  text-align: center;
+}
+
+.keyword-delete:after {
+  content: "\00d7";
+  font-size: 24pt;
+}
+
+.content-layout {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.provider-logo {
+  height: 30px;
+}
+
+.provider-name {
+  font-size: 11pt;
+  font-weight: bold;
+  color: #2a7aac;
+  max-width: 200px;
+  direction: ltr;
+  unicode-bidi: isolate;
+}
+
+.vod-provider-logo {
+  height: 56px;
+  position: absolute;
+  left: 10px;
+  top: 10px;
+  border-radius: 8px;
+}
+
+.vod-summary {
+  color: #2a2a2a;
+  font-size: 16pt;
+  font-weight: bold;
+}
+
+.category-holder {
+  margin-top: 30px;
+  margin-bottom: 30px;
+}
+
+.category-title {
+  color: #2E3239;
+  font-size: 24pt;
+  border-top: 2px solid #ff0000;
+  padding-top: 20px;
+  display: inline-block;
+  font-style: normal;
+  font-weight: 600;
+  line-height: normal;
+}
+
+.category-line {
+  height: 1px;
+  background-color: #7C848B;
+}
+
+.focus-outline {
+  box-sizing: border-box;
+}
+
+.focus-outline:hover, .focus-outline:focus {
+  outline: 5px solid #ffffff;
+  outline-offset: 5px;
+}
+
+.articles-holder {
+  margin-top: 20px;
+  display: flex;
+  flex-flow: row wrap;
+}
+
+.article-item {
+  box-shadow: 0 8px 8px 0 rgba(0,0,0,0.2);
+  transition: 0.3s;
+  border-radius: 8px;
+  background-color: #FFFFFF;
+  animation-duration: 0.3s;
+  animation-fill-mode: both;
+  animation-name: focusout;
+  outline: none;
+}
+
+.obs-item {
+  animation-name: focusout-obs;
+}
+
+body:not(.focus-navigation-support) .article-item:hover,
+body:not(.blur) .article-item:hover,
+.article-item:focus {
+  box-shadow: 0 16px 16px 0 rgba(0,0,0,0.2);
+  cursor: pointer;
+  animation-duration: 0.3s;
+  animation-fill-mode: both;
+  animation-name: focusin;
+}
+
+body:not(.focus-navigation-support) .obs-item:hover,
+body:not(.blur) .obs-item:hover,
+.obs-item:focus {
+  animation-name: focusin-obs;
+}
+
+.article-thumbnail {
+  width: 100%;
+  height: 100%;
+  border-radius: 8px 8px 0 0;
+  border-bottom: 1px solid #d5d5d5;
+  object-fit: cover;
+  background-color: #e5e5e5;
+}
+
+.article-favicon {
+  width: 128px;
+  height: 128px;
+  margin: auto;
+  border-radius: 8px;
+  background-color: #e5e5e5;
+}
+
+@media screen and (max-width:1920px) {
+  .header {
+    margin-top: 20px;
+  }
+
+  .ad-weather-container {
+    display: flex;
+  }
+
+  .search-bar, .keyword-container {
+    width: 960px;
+  }
+
+  .search-textfield {
+    width:800px;
+  }
+
+  .content {
+    margin-top: 40px;
+    margin-left: 60px;
+    margin-right: 60px;
+  }
+
+  .device-content {
+    justify-content: space-between;
+  }
+
+  .news, .lg-news {
+    display: flex;
+    flex-flow: row wrap;
+  }
+
+  .category-holder {
+    width: 1780px;
+  }
+
+  .articles-holder {
+    margin-left: -36px;
+  }
+
+  .article-item {
+    width: 420px;
+    margin-left: 34px;
+    margin-bottom: 34px;
+  }
+
+  .article-img-holder {
+    width: 100%;
+    height: 217px;
+  }
+
+  .provider-name {
+    max-width: 200px;
+  }
+}
+
+/* for portrait screen(Rotatable device)*/
+@media screen and (max-width:1080px) {
+  .header {
+    margin-top: 140px;
+  }
+
+  .ad-weather-container {
+    display: none;
+  }
+
+  .search-bar, .keyword-container {
+    width: 830px;
+  }
+
+  .search-textfield {
+    width:670px;
+  }
+
+  .content {
+    margin-top: 40px;
+    margin-left: 65px;
+    margin-right: 65px;
+    width: 930px;
+  }
+
+  .device-content {
+    justify-content: flex-start;
+    margin-left: 50px;
+    margin-right: 50px;
+  }
+
+  .mostvisit {
+    margin-left: 0px;
+    margin-top: 80px;
+  }
+
+  .news, .lg-news {
+    display: flex;
+  }
+
+  .category-holder {
+    width: 930px;
+  }
+
+  .articles-holder {
+    margin-left: -20px;
+  }
+
+  .article-item {
+    width: 286px;
+    margin-left: 28px;
+  }
+
+  .article-img-holder {
+    width: 100%;
+    height: 168px;
+  }
+
+  .provider-name {
+    max-width: 130px;
+  }
+}
+
+/* for multiview, tv view */
+@media screen and (min-width:943px) and (max-width:948px) {
+  .header {
+    margin-top: 140px;
+  }
+
+  .ad-weather-container {
+    display: none;
+  }
+
+  .search-bar, .keyword-container {
+    width: 830px;
+  }
+
+  .search-textfield {
+    width:670px;
+  }
+
+  .content {
+    margin-top: 40px;
+    margin-left: 15px;
+    margin-right: 15px;
+    width: 890px;
+  }
+
+  .device-content {
+    justify-content: flex-start;
+    margin-left: 30px;
+    margin-right: 30px;
+  }
+
+  .mostvisit {
+    margin-left: 0px;
+    margin-top: 80px;
+  }
+
+  .server-content {
+    margin-left: 5px;
+  }
+
+  .news, .lg-news {
+    display: flex;
+  }
+
+  .category-holder {
+    width: 890px;
+  }
+
+  .articles-holder {
+    margin-left: -20px;
+  }
+
+  .article-item {
+    width: 284px;
+    margin-left: 18px;
+  }
+
+  .article-img-holder {
+    width: 100%;
+    height: 168px;
+  }
+
+  .provider-name {
+    max-width: 130px;
+  }
+}
+
+.article-item article {
+  margin: 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.article-summary {
+  height: 55px;
+  color: #2a2a2a;
+  font-size: 16pt;
+  font-weight: bold;
+}
+
+.article-info {
+  flex-direction: row;
+  align-items: center;
+  gap: 10px;
+}
+
+.article-date {
+  color: #6b6b6b;
+  font-size: 11pt;
+  margin-left: 6px;
+}
+
+.article-img-holder {
+  display: flex;
+  border-radius: 8px 8px 0 0;
+}
+
+.article-img-holder:has(.article-favicon) {
+  background: linear-gradient(to right, #6388BD, #4F5DAA);
+}
+
+.vod-img-holder {
+  position: relative;
+}
+
+.text-singleline {
+  white-space: nowrap;
+  overflow: hidden;
+}
+
+.text-singleline-ellipse {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow:ellipsis;
+}
+
+.text-multiline-2 {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  overflow: hidden;
+}
+
+.control-buttons-holder {
+  margin: auto;
+  margin-top: 20px;
+  margin-bottom: 20px;
+  display: none;
+  grid-template: repeat(1, 1fr) / repeat(2, 1fr);
+  gap: 38px;
+}
+
+.control-btn {
+  background-color: #7D848C;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  width: 270px;
+  height: 72px;
+  padding: 15px 32px;
+  text-align: center;
+  text-decoration: none;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  background-size: 40px 40px;
+  background-repeat: no-repeat;
+  background-position: center;
+  cursor: pointer;
+  outline: none;
+  font-size: 17pt;
+  transition: 0.3s;
+  animation-duration: 0.3s;
+  animation-fill-mode: both;
+  animation-name: focusout;
+}
+
+.go-to-top-btn {
+  background-image: url("../res/img/ic_to_top_n.png");
+}
+
+body:not(.focus-navigation-support) .control-btn:hover,
+body:not(.blur) .control-btn:hover {
+  background-color: #424549;
+  animation-duration: 0.3s;
+  animation-fill-mode: both;
+  animation-name: focusin;
+}
+
+.ad-weather-container {
+  justify-content: center;
+  align-items: center;
+}
+
+.obs-summary {
+  color: #2a2a2a;
+  font-size: 16pt;
+  font-weight: bold;
+}
+
+.obs-model-name {
+  color: #696969;
+  font-size: 15pt;
+}
+
+.obs-discount-price {
+  margin-top: 20px;
+  font-size: 15pt;
+}
+
+.obs-max-benefit-price {
+  color: #F93430;
+  font-size: 15pt;
+}
+
+.copyright-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  padding: 20px 0;
+}

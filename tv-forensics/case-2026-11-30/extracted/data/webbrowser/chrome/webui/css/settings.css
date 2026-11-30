@@ -1,0 +1,629 @@
+/* ============================================
+   Settings Page Styles
+   ============================================ */
+
+/* Reset and Base Styles */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+:root {
+  --main-bg-color: #000000;
+  --secondary-bg-color: #000000;
+  --border-color: #333333;
+  --text-color: #ffffff;
+  --active-bg-color: #404040;
+  --active-text-color: #ffffff;
+  --hover-bg-color: #1a1a1a;
+  --disabled-color: #808080;
+  --description-color: #808080;
+  --button-bg-color: #404040;
+  --button-text-color: #ffffff;
+}
+
+body {
+  font-family: "LG Smart UI", Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: var(--main-bg-color);
+  color: var(--text-color);
+  user-select: none;
+}
+
+/* 3-Column Layout Container */
+.settings-container {
+  display: flex;
+  height: 100vh;
+  width: 100%;
+}
+
+/* Column Styles */
+.column {
+  padding: 20px;
+  height: 100%;
+  box-sizing: border-box;
+  overflow-y: auto;
+  border: none !important; /* Ensure no borders */
+}
+
+/* 1. Main Menu Column (20%) */
+.main-menu-col {
+  flex: 0 0 20%;
+  background-color: var(--main-bg-color);
+  border-right: none !important;
+  padding: 20px !important;
+}
+
+/* 2. Sub Menu Column (35%) */
+.sub-menu-col {
+  flex: 0 0 35%;
+  background-color: var(--secondary-bg-color);
+  padding: 20px !important;
+  padding-top: 80px !important;
+  border-right: none !important;
+}
+
+/* 3. Options Column (45%) */
+.options-col {
+  flex: 0 0 45%;
+  background-color: var(--secondary-bg-color);
+  padding: 20px !important;
+  padding-top: 80px !important;
+  border-right: none !important;
+}
+
+/* Title Styles */
+h2.menu-title {
+  font-size: 24px;
+  font-weight: bold;
+  border-bottom: 2px solid var(--border-color);
+  padding-bottom: 10px;
+  margin-top: 0;
+  margin-bottom: 20px;
+}
+
+/* Hidden Content */
+.hidden {
+  display: none !important;
+}
+
+/* Placeholder Text */
+.placeholder-text {
+  color: var(--disabled-color);
+  font-style: italic;
+}
+
+/* ============================================
+   Main Menu Items
+   ============================================ */
+.menu-item {
+  display: block;
+  width: 100%;
+  padding: 15px 20px;
+  border: none;
+  background: transparent;
+  text-align: left;
+  font-size: 18px;
+  color: var(--text-color);
+  cursor: pointer;
+  border-radius: 8px;
+  margin-bottom: 5px;
+  transition: background-color 0.2s;
+  outline: none;
+}
+
+.menu-item:hover {
+  background-color: var(--hover-bg-color);
+}
+
+.menu-item.active {
+  background-color: var(--active-bg-color);
+  color: var(--active-text-color);
+  font-weight: bold;
+}
+
+.menu-item:focus {
+  outline: 2px solid var(--active-bg-color);
+  outline-offset: 2px;
+}
+
+/* ============================================
+   Sub Menu Items
+   ============================================ */
+.sub-menu-content {
+  display: block;
+}
+
+.submenu-item {
+  display: block;
+  width: 100%;
+  padding: 12px 20px;
+  margin-bottom: 8px;
+  border: none;
+  background: transparent;
+  text-align: left;
+  font-size: 16px;
+  color: var(--text-color);
+  cursor: pointer;
+  border-radius: 8px;
+  transition: background-color 0.2s;
+  outline: none;
+}
+
+.submenu-item:hover {
+  background-color: var(--hover-bg-color);
+}
+
+.submenu-item.active {
+  background-color: var(--active-bg-color);
+  color: var(--active-text-color);
+}
+
+.submenu-item:focus {
+  outline: 2px solid var(--active-bg-color);
+  outline-offset: 2px;
+}
+
+/* Submenu Item with Toggle (2depth toggle) */
+.submenu-item-with-toggle {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  padding: 12px 20px;
+  margin-bottom: 8px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.submenu-item-with-toggle:hover {
+  background-color: var(--hover-bg-color);
+}
+
+.submenu-item-with-toggle.active {
+  background-color: var(--active-bg-color);
+}
+
+.submenu-item-with-toggle.active .submenu-toggle-text {
+  color: var(--active-text-color);
+}
+
+.submenu-toggle-text {
+  font-size: 16px;
+  color: var(--text-color);
+  cursor: pointer;
+  flex-grow: 1;
+}
+
+/* ============================================
+   Option Items (Options Column)
+   ============================================ */
+.option-item {
+  padding: 15px 20px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+  background-color: transparent;
+}
+
+/* ============================================
+   Toggle Option
+   ============================================ */
+.toggle-option {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.toggle-option:hover {
+  background-color: var(--hover-bg-color);
+}
+
+.option-label-wrapper {
+  flex-grow: 1;
+  cursor: pointer;
+}
+
+.option-label {
+  font-size: 16px;
+  cursor: pointer;
+}
+
+/* Toggle Switch */
+.switch {
+  position: relative;
+  display: inline-block;
+  width: 60px;
+  height: 34px;
+  flex-shrink: 0;
+}
+
+.switch input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.slider {
+  position: absolute;
+  cursor: pointer;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: #808080; /* Gray background */
+  transition: 0.4s;
+}
+
+.slider:before {
+  position: absolute;
+  content: "";
+  height: 26px;
+  width: 26px;
+  left: 4px;
+  bottom: 4px;
+  background-color: #ffffff; /* White circle */
+  transition: 0.4s;
+}
+
+.switch input:checked + .slider {
+  background-color: #808080; /* Keep gray when checked */
+}
+
+.switch input:focus + .slider {
+  box-shadow: 0 0 4px #808080;
+}
+
+.switch input:checked + .slider:before {
+  transform: translateX(26px);
+  background-color: #ffffff; /* White circle when checked */
+}
+
+.slider.round {
+  border-radius: 34px;
+}
+
+.slider.round:before {
+  border-radius: 50%;
+}
+
+/* Active state - switch should be visible on gray background */
+.submenu-item-with-toggle.active .slider {
+  background-color: #a0a0a0; /* Lighter gray on active */
+}
+
+.submenu-item-with-toggle.active .switch input:checked + .slider {
+  background-color: #a0a0a0; /* Lighter gray when checked and active */
+}
+
+.submenu-item-with-toggle.active .slider:before {
+  background-color: #ffffff; /* White circle */
+}
+
+.submenu-item-with-toggle.active .switch input:checked + .slider:before {
+  background-color: #ffffff; /* White circle when checked and active */
+}
+
+/* ============================================
+   Home Page Editor Styles
+   ============================================ */
+.homepage-editor {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.homepage-display {
+  font-size: 16px;
+  color: var(--text-color);
+}
+
+.homepage-change-btn {
+  padding: 5px 15px;
+  border: 1px solid var(--border-color);
+  background-color: white;
+  color: var(--text-color);
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.homepage-change-btn:hover {
+  background-color: var(--hover-bg-color);
+}
+
+.homepage-input-container {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.homepage-input {
+  padding: 6px 12px;
+  border: 1px solid var(--border-color);
+  border-radius: 4px;
+  font-size: 14px;
+  min-width: 200px;
+}
+
+.homepage-ok-btn,
+.homepage-cancel-btn {
+  padding: 6px 15px;
+  border: 1px solid var(--border-color);
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.homepage-ok-btn {
+  background-color: var(--active-bg-color);
+  color: white;
+  border-color: var(--active-bg-color);
+}
+
+.homepage-ok-btn:hover {
+  opacity: 0.9;
+}
+
+.homepage-cancel-btn {
+  background-color: var(--button-bg-color);
+  color: var(--button-text-color);
+  border-color: var(--border-color);
+}
+
+.homepage-cancel-btn:hover {
+  background-color: var(--hover-bg-color);
+}
+
+/* ============================================
+   Radio Option
+   ============================================ */
+.radio-option {
+  display: block;
+  background: transparent !important;
+  padding: 8px 20px !important;
+}
+
+.radio-label {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  font-size: 16px;
+  user-select: none;
+}
+
+.radio-label input[type="radio"] {
+  position: absolute;
+  opacity: 0;
+  cursor: pointer;
+}
+
+.radio-custom {
+  position: relative;
+  display: inline-block;
+  width: 20px;
+  height: 20px;
+  margin-right: 10px;
+  border: 2px solid var(--border-color);
+  border-radius: 50%;
+  background-color: white;
+  transition: all 0.3s;
+}
+
+.radio-label input[type="radio"]:checked ~ .radio-custom {
+  border-color: var(--active-bg-color);
+}
+
+.radio-label input[type="radio"]:checked ~ .radio-custom:after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background-color: var(--active-bg-color);
+}
+
+.radio-label:hover .radio-custom {
+  border-color: var(--active-bg-color);
+}
+
+.radio-text {
+  flex-grow: 1;
+  cursor: pointer;
+}
+
+/* ============================================
+   Button Option
+   ============================================ */
+.button-option {
+  display: block;
+  width: 100%;
+  padding: 15px 20px;
+  border: 1px solid var(--border-color);
+  background-color: var(--button-bg-color);
+  color: var(--button-text-color);
+  text-align: left;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 8px;
+  transition: all 0.2s;
+}
+
+/* ============================================
+   Home Page Editor
+   ============================================ */
+.homepage-editor {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.homepage-display {
+  padding: 10px 15px;
+  border: none;
+  border-radius: 4px;
+  background-color: transparent;
+  flex-grow: 1;
+  font-size: 14px;
+  color: var(--text-color);
+}
+
+.homepage-change-btn {
+  padding: 10px 20px;
+  border: 1px solid var(--button-bg-color);
+  background-color: var(--button-bg-color);
+  color: var(--button-text-color);
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: all 0.2s;
+  white-space: nowrap;
+}
+
+.homepage-change-btn:hover {
+  background-color: var(--hover-bg-color);
+}
+
+.homepage-input-container {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.homepage-input {
+  flex-grow: 1;
+  padding: 10px 15px;
+  border: 1px solid var(--border-color);
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+.homepage-input:focus {
+  outline: 2px solid var(--active-bg-color);
+  border-color: var(--active-bg-color);
+}
+
+.homepage-ok-btn,
+.homepage-cancel-btn {
+  padding: 10px 20px;
+  border: 1px solid var(--border-color);
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: all 0.2s;
+  white-space: nowrap;
+}
+
+.homepage-ok-btn {
+  background-color: var(--active-bg-color);
+  color: white;
+  border-color: var(--active-bg-color);
+}
+
+.homepage-ok-btn:hover {
+  background-color: #0056b3;
+}
+
+.homepage-cancel-btn {
+  background-color: var(--active-bg-color);
+  color: white;
+  border-color: var(--active-bg-color);
+}
+
+.homepage-cancel-btn:hover {
+  background-color: #0056b3;
+}
+
+/* ============================================
+   ext-align: left;
+  font-size: 16px;
+  color: var(--text-color);
+  cursor: pointer;
+  border-radius: 8px;
+  transition: all 0.2s;
+}
+
+.button-option:hover {
+  background-color: var(--hover-bg-color);
+  border-color: var(--active-bg-color);
+}
+
+.button-option:active {
+  background-color: var(--active-bg-color);
+  color: var(--active-text-color);
+}
+
+.button-option:focus {
+  outline: 2px solid var(--active-bg-color);
+  outline-offset: 2px;
+}
+
+/* ============================================
+   Scrollbar Styles
+   ============================================ */
+::-webkit-scrollbar {
+  width: 12px;
+}
+
+::-webkit-scrollbar-track {
+  background-color: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: #d6dee1;
+  border-radius: 20px;
+  border: 3px solid transparent;
+  background-clip: content-box;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background-color: #a8bbbf;
+}
+
+/* ============================================
+   Responsive Styles
+   ============================================ */
+@media screen and (max-width: 1280px) {
+  .main-menu-col {
+    flex: 0 0 25%;
+  }
+  
+  .sub-menu-col {
+    flex: 0 0 35%;
+  }
+  
+  .options-col {
+    flex: 0 0 40%;
+  }
+}
+
+@media screen and (max-width: 1024px) {
+  .main-menu-col {
+    flex: 0 0 30%;
+  }
+  
+  .sub-menu-col {
+    flex: 0 0 35%;
+  }
+  
+  .options-col {
+    flex: 0 0 35%;
+  }
+  
+  .menu-item,
+  .submenu-item,
+  .option-label,
+  .radio-text,
+  .button-option {
+    font-size: 14px;
+  }
+}

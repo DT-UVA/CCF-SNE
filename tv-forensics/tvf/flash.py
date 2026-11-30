@@ -20,7 +20,7 @@ from collections import Counter, OrderedDict
 
 from .common import (event, from_epoch, iso, local_to_utc, is_unsynced, sha256_file, defang,
                      write_json, log, UTC)
-from . import db8
+from . import browser, db8, searches, webapps
 
 SRC = "flash"
 PARTINFO_OFF = 0x100000
@@ -235,7 +235,9 @@ def p_connman(root, ev, tz, year):
                     ev.append(event(_dt.datetime.fromisoformat(kv["Modified"].replace("Z", "+00:00")),
                                     SRC, f"data:/var/lib/connman/{kv['profile']}/settings", "network",
                                     f"Network profile '{kv.get('Name', kv['profile'])}' last connected/modified "
-                                    f"(DHCP last address {kv.get('IPv4.DHCP.LastAddress', '?')})",
+                                    f"(DHCP last address {kv.get('IPv4.DHCP.LastAddress', '?')}"
+                                    + (f"; current address {kv['IPv4.local_address']}" if kv.get("IPv4.local_address") else "")
+                                    + (f", gateway {kv['IPv4.gateway']}" if kv.get("IPv4.gateway") else "") + ")",
                                     ts_quality="exact", actor="system",
                                     **{k: v for k, v in kv.items() if k != "Passphrase"}))
                 for key in ("IPv4.DHCP.LastAddress", "IPv4.local_address"):
@@ -328,6 +330,86 @@ def _clean_urls(urls):
     return sorted(out)
 
 
+CAPABILITY_RX = [
+    ("DDoS floods", r"\b(?:run|flood)(\w*Flood\w*|TCP\w*|UDP\w*|TLS\w*|HTTP\w*|Raw|Chrom\w*|Remna)\b"),
+    ("remote shell commands", r"\(\*Agent\)\.runShell\b"),
+    ("self-update", r"\(\*Agent\)\.runSelfUpdate\b"),
+    ("kills competing botnets", r"\(\*Agent\)\.AntiBotnet\w*"),
+    ("kills other loaders", r"\(\*Agent\)\.LoaderKiller\w*"),
+    ("LD_PRELOAD hiding library", r"\(\*Agent\)\.PreloadLoop\b|LD_PRELOAD="),
+    ("SOCKS5 proxy", r"proxy_socks5|socks5"),
+    ("network scanner", r"\(\*Agent\)\.\w*[Ss]can\w*|Scanner"),
+    ("C2 address from a blockchain contract (eth_call)", r"chain/resolver\.go|eth_call"),
+]
+
+
+def elf_capabilities(txt):
+    caps = []
+    for name, rx in CAPABILITY_RX:
+        hits = sorted(set(re.findall(rx, txt)))
+        if hits:
+            if name == "DDoS floods":
+                kinds = sorted({h for h in hits if h and h.lower() != "flood"})
+                caps.append(f"{name} ({', '.join(kinds[:12])})" if kinds else name)
+            else:
+                caps.append(name)
+    return caps
+
+
+def power_from_implant(ev, power_off):
+    """Use a periodic implant log message as a clock that only runs while the TV is awake.
+
+    A gap of (interval + d) across a power-off record with no 'agent starting' line means the
+    process was frozen, not killed: the switch-off was standby (Quick Start) and the TV woke
+    d seconds later. If the periodic lines simply stop and no power-off record follows within
+    one interval, the TV lost mains power (unplugged / power cut)."""
+    lines = sorted((e for e in ev if e["actor"] == "attacker" and e["category"] == "security"
+                    and e["details"].get("program") and e["ts"]), key=lambda e: e["ts"])
+    if len(lines) < 4:
+        return []
+    from .common import parse_iso
+    by_msg = {}
+    for e in lines:
+        msg = re.sub(r"^\[[^\]]+\]\s+\w+\s+", "", e["summary"])
+        by_msg.setdefault(msg, []).append(parse_iso(e["ts"]))
+    msg, ts = max(by_msg.items(), key=lambda x: len(x[1]))
+    if len(ts) < 4:
+        return []
+    gaps = sorted((b - a).total_seconds() for a, b in zip(ts, ts[1:]))
+    interval = gaps[len(gaps) // 2]
+    starts = [parse_iso(e["ts"]) for e in lines if "agent starting" in e["summary"]]
+    offs = sorted(parse_iso(p["utc"]) for p in power_off if p.get("timeValid"))
+    out = []
+    for a, b in zip(ts, ts[1:]):
+        gap = (b - a).total_seconds()
+        if gap <= interval * 1.25:
+            continue
+        off = next((o for o in offs if a < o < b), None)
+        if off and not any(a < s < b for s in starts):
+            asleep = gap - interval
+            resume = off + _dt.timedelta(seconds=asleep)
+            out.append(event(resume, SRC, "derived: implant timer vs power-off history", "power",
+                             f"TV woke from standby at ~{iso(resume)[11:19]}Z after {int(asleep // 60)}m{int(asleep % 60):02d}s: "
+                             f"the 'switch-off' at {iso(off)[11:19]}Z was standby (Quick Start), not a shutdown "
+                             f"(implant kept running: '{msg[:40]}' every {int(interval)}s resumed without restart)",
+                             actor="user", level="notable", ts_quality="derived", kind="standby_resume",
+                             standby_from=iso(off), asleep_s=round(asleep), interval_s=interval))
+    last = ts[-1]
+    nxt = next((o for o in offs if o > last), None)
+    later = any(e["ts"] and e["ts_quality"] not in ("unsynced", "day") and e["category"] != "fs"
+                and (parse_iso(e["ts"]) - last).total_seconds() > interval * 1.5 for e in ev)
+    # only when the timeline goes on afterwards (otherwise the TV may simply have been seized running)
+    if later and (not nxt or (nxt - last).total_seconds() > interval * 1.5):
+        out.append(event(last, SRC, "derived: implant timer vs power-off history", "power",
+                         f"TV lost mains power between {iso(last)[11:19]}Z and "
+                         f"{iso(last + _dt.timedelta(seconds=interval))[11:19]}Z: the implant's {int(interval)}s "
+                         "timer stops and no power-off record follows (unplugged or power cut)",
+                         actor="unknown", level="notable", ts_quality="derived", kind="power_loss",
+                         last_line=iso(last), interval_s=interval))
+    ev += out
+    return out
+
+
 def analyse_suspect(local, part_path, tz, ev, findings, hidden=False):
     info = {"path": part_path, "local_copy": local, "size": os.path.getsize(local),
             "sha256": sha256_file(local), "verdict": None}
@@ -338,7 +420,9 @@ def analyse_suspect(local, part_path, tz, ev, findings, hidden=False):
         info["urls"] = _clean_urls(IOC_URL_RX.findall(txt))[:50]
         info["ips"] = sorted({ip for ip in IP_RX.findall(txt) if not ip.startswith(("0.", "127.", "255."))})
     else:
+        txt = open(local, "rb").read().decode("latin-1")  # Go symbol names sit near the end
         info["go_build"] = bool(re.search(r"Go build|go1\.\d+", txt))
+        info["capabilities"] = elf_capabilities(txt)
         info["strings_of_interest"] = sorted(set(re.findall(r"myc2[\w-]*|beacon[\w/]*|web3[\w-]*|stealth[\w ]{0,20}",
                                                             txt)))[:40]
         if hidden:
@@ -386,9 +470,11 @@ def hunt(part, dev, entries, outdir, tz, ev, findings):
                                 f"World-writable empty marker {part}:{e['path']} first created", level="notable",
                                 ts_quality="exact", created=iso(cr), modified=iso(mt)))
             if mt and (not cr or abs((mt - cr).total_seconds()) > 2):
+                # These .f markers also exist on TVs that were never compromised and here were
+                # created during first setup, so a rewrite is not by itself attacker activity.
                 ev.append(event(mt, SRC, f"{part}:{e['path']}", "security",
-                                f"Marker {part}:{e['path']} rewritten (likely loader write-probe after a shell "
-                                "login)", level="alert", actor="attacker", ts_quality="exact",
+                                f"Marker {part}:{e['path']} rewritten (writer unknown; file first created "
+                                f"{iso(cr) or '?'})", level="notable", ts_quality="exact",
                                 created=iso(cr), modified=iso(mt)))
             findings.setdefault("markers", []).append(e["path"])
         if is_dir and name.startswith(".") and name not in KNOWN_HIDDEN:
@@ -413,10 +499,20 @@ def hunt(part, dev, entries, outdir, tz, ev, findings):
             infos.append(info)
             ev.append(event(e.get("crtime"), SRC, f"{part}:{e['path']}", "security",
                             f"{'Malicious' if bad else 'Unexpected'} {info['type']} on writable storage: "
-                            f"{part}:{e['path']} sha256={info['sha256'][:16]}… " + (info["verdict"] or ""),
+                            f"{part}:{e['path']} sha256={info['sha256'][:16]}… " + (info["verdict"] or "")
+                            + (f"; capabilities: {', '.join(info['capabilities'])}" if info.get("capabilities") else ""),
                             level="alert" if bad else "notable", actor="attacker" if bad else "unknown",
                             ts_quality="exact", **{k: v for k, v in info.items() if k != "local_copy"}))
     defang(os.path.join(outdir, "suspects"))
+    # manifest, so a copy that later goes missing or changes is noticed (sha256sum -c SHA256SUMS)
+    sdir = os.path.join(outdir, "suspects")
+    if os.path.isdir(sdir):
+        with open(os.path.join(sdir, "SHA256SUMS"), "w") as f:
+            for root, _d, files in os.walk(sdir):
+                for fn in sorted(files):
+                    if fn != "SHA256SUMS":
+                        p = os.path.join(root, fn)
+                        f.write(f"{sha256_file(p)}  {os.path.relpath(p, sdir)}\n")
     return infos
 
 
@@ -501,6 +597,7 @@ def run(img, work, outdir, cfg):
         art["suspects"] = hunt("data", dev, listing["data"], outdir, tz, ev, findings)
         art["channel_logos"] = sorted(e["path"].rsplit("/", 1)[-1] for e in listing["data"]
                                       if e["path"].startswith("/channel_logo/"))
+        art["browser"] = browser.run(dev, listing["data"], ex, ev, rdump)
     if "apps" in devs:
         dev = devs["apps"]
         dl = rdump(dev, "/internal/downloads", os.path.join(ex, "apps/internal"))
@@ -538,10 +635,18 @@ def run(img, work, outdir, cfg):
         defang(ex)
         if d:
             art.update(db8.export(d, outdir))
+            installed = {m.group(1) for e in listing.get("apps", [])
+                         for m in [re.search(r"/usr/palm/applications/([^/]+)$", e["path"])] if m}
+            with open(os.path.join(outdir, "db8_records.csv"), newline="", encoding="utf-8") as f:
+                art["universal_search"] = searches.from_db8(csv.DictReader(f), ev, installed or None,
+                                                            cfg.get("mem_path"))
             for c in art.get("contentminer", []):
                 ev.append(event("", SRC, "db8:contentminer.contents", "content",
                                 f"Home-screen content from {c['app']}: [{c['shelf']}] {c['title']}",
                                 actor="system", level="notable" if "continue" in c["shelf"].lower() else "info", **c))
+    if cfg.get("apps", True):
+        art["webapps"] = webapps.run(devs, listing, outdir, ev, rdump, dump)
+    art["derived_power"] = [e["summary"] for e in power_from_implant(ev, art.get("power_off", []))]
     for part, entries in listing.items():
         ev += fs_events(part, entries, since)
     if findings.get("iocs"):
