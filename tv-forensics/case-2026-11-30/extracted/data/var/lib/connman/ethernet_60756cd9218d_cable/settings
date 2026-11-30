@@ -1,0 +1,11 @@
+Name=Wired
+AutoConnect=true
+Modified=2026-11-30T14:02:59.958441Z
+IPv4.method=dhcp
+IPv6.method=off
+IPv6.privacy=disabled
+IPv4.netmask_prefixlen=24
+IPv4.local_address=10.0.0.11
+IPv4.gateway=10.0.0.1
+IPv6.DHCP.DUID=0003000160756cd9218d
+IPv4.DHCP.LastAddress=145.100.102.89

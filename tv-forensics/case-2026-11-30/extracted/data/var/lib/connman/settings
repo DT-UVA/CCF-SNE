@@ -1,0 +1,15 @@
+[global]
+OfflineMode=false
+SupportSoundBar=false
+SupportIPv6=false
+WOLWOWLMode=true
+
+[Wired]
+Enable=true
+Tethering=false
+
+[WiFi]
+Enable=false
+Tethering=false
+P2PListen=true
+P2PIdentifier=[LG] webOS TV UA75006LA

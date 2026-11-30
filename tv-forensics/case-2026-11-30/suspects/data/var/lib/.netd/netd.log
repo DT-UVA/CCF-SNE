@@ -1,0 +1,15 @@
+systemd-netd: 2026/11/26 14:00:17.796426 INFO  web3 resolver: primary="http://175.100.42.26:8080/api/v1/beacon" fallback="http://175.100.42.26:8080/api/v1/beacon" ver=5 (via https://mainnet.base.org)
+systemd-netd: 2026/11/26 14:00:17.797853 INFO  agent starting pid=11312 arch=arm64 os=linux transport=http
+systemd-netd: 2026/11/26 14:00:17.803131 WARN  stealth: no persistence mechanism survived
+systemd-netd: 2026/11/26 14:00:18.173790 WARN  preload: library download failed: download status 404 Not Found
+systemd-netd: 2026/11/26 14:00:18.173929 INFO  beacon mode url=http://175.100.42.26:8080/api/v1/beacon poll=30s jitter=5s
+systemd-netd: 2026/11/26 14:10:18.549871 WARN  preload: library download failed: download status 404 Not Found
+systemd-netd: 2026/11/26 14:20:18.544292 WARN  preload: library download failed: download status 404 Not Found
+systemd-netd: 2026/11/26 14:30:18.586986 WARN  preload: library download failed: download status 404 Not Found
+systemd-netd: 2026/11/26 14:40:18.568140 WARN  preload: library download failed: download status 404 Not Found
+systemd-netd: 2026/11/26 14:50:18.555143 WARN  preload: library download failed: download status 404 Not Found
+systemd-netd: 2026/11/26 15:00:18.562524 WARN  preload: library download failed: download status 404 Not Found
+systemd-netd: 2026/11/26 15:10:18.563633 WARN  preload: library download failed: download status 404 Not Found
+systemd-netd: 2026/11/26 15:20:18.573894 WARN  preload: library download failed: download status 404 Not Found
+systemd-netd: 2026/11/26 15:39:02.756773 WARN  preload: library download failed: download status 404 Not Found
+systemd-netd: 2026/11/26 15:49:02.688706 WARN  preload: library download failed: download status 404 Not Found

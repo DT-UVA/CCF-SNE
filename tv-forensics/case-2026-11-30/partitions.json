@@ -1,0 +1,434 @@
+[
+  {
+    "name": "secureboot",
+    "offset": 0,
+    "size": 1048576,
+    "file": "secureboot.bin",
+    "fstype": "raw"
+  },
+  {
+    "name": "partinfo",
+    "offset": 1048576,
+    "size": 262144,
+    "file": "PART.INFO",
+    "fstype": "raw"
+  },
+  {
+    "name": "mapbak",
+    "offset": 1310720,
+    "size": 262144,
+    "file": "PART.INFO",
+    "fstype": "raw"
+  },
+  {
+    "name": "boot",
+    "offset": 1572864,
+    "size": 4194304,
+    "file": "boot.bin",
+    "fstype": "raw"
+  },
+  {
+    "name": "boot_2",
+    "offset": 5767168,
+    "size": 4194304,
+    "file": "boot.bin",
+    "fstype": "empty-start"
+  },
+  {
+    "name": "swue",
+    "offset": 9961472,
+    "size": 20971520,
+    "file": "swue.squashfs",
+    "fstype": "empty-start"
+  },
+  {
+    "name": "swue_2",
+    "offset": 30932992,
+    "size": 20971520,
+    "file": "swue.squashfs",
+    "fstype": "empty-start"
+  },
+  {
+    "name": "emergency",
+    "offset": 51904512,
+    "size": 262144,
+    "file": "",
+    "fstype": "empty-start"
+  },
+  {
+    "name": "crc32info",
+    "offset": 52166656,
+    "size": 262144,
+    "file": "CRC32.INFO",
+    "fstype": "raw"
+  },
+  {
+    "name": "macadr",
+    "offset": 52428800,
+    "size": 262144,
+    "file": "",
+    "fstype": "raw"
+  },
+  {
+    "name": "env_nvm",
+    "offset": 52690944,
+    "size": 262144,
+    "file": "",
+    "fstype": "raw"
+  },
+  {
+    "name": "widevine",
+    "offset": 52953088,
+    "size": 524288,
+    "file": "widevine.squashfs",
+    "fstype": "empty-start"
+  },
+  {
+    "name": "idfile",
+    "offset": 53477376,
+    "size": 524288,
+    "file": "idfile.squashfs",
+    "fstype": "empty-start"
+  },
+  {
+    "name": "cert",
+    "offset": 54001664,
+    "size": 524288,
+    "file": "cert.squashfs",
+    "fstype": "squashfs"
+  },
+  {
+    "name": "authcxt",
+    "offset": 54525952,
+    "size": 6291456,
+    "file": "",
+    "fstype": "ext4",
+    "last_mounted": "/mnt/lg/ciplus/authcxt"
+  },
+  {
+    "name": "nvram",
+    "offset": 60817408,
+    "size": 8388608,
+    "file": "",
+    "fstype": "empty-start"
+  },
+  {
+    "name": "xcas",
+    "offset": 69206016,
+    "size": 4194304,
+    "file": "",
+    "fstype": "empty-start"
+  },
+  {
+    "name": "sestore",
+    "offset": 73400320,
+    "size": 524288,
+    "file": "",
+    "fstype": "raw"
+  },
+  {
+    "name": "wossestore",
+    "offset": 73924608,
+    "size": 1048576,
+    "file": "",
+    "fstype": "raw"
+  },
+  {
+    "name": "kernel",
+    "offset": 75497472,
+    "size": 25165824,
+    "file": "kernel.lzo",
+    "fstype": "raw"
+  },
+  {
+    "name": "kernel_2",
+    "offset": 100663296,
+    "size": 25165824,
+    "file": "kernel.lzo",
+    "fstype": "empty-start"
+  },
+  {
+    "name": "sedata",
+    "offset": 125829120,
+    "size": 524288,
+    "file": "sedata.dat",
+    "fstype": "raw"
+  },
+  {
+    "name": "sedata_2",
+    "offset": 126353408,
+    "size": 524288,
+    "file": "sedata.dat",
+    "fstype": "empty-start"
+  },
+  {
+    "name": "logo",
+    "offset": 126877696,
+    "size": 524288,
+    "file": "logo.img",
+    "fstype": "raw"
+  },
+  {
+    "name": "pmsfw",
+    "offset": 127401984,
+    "size": 1048576,
+    "file": "",
+    "fstype": "empty-start"
+  },
+  {
+    "name": "dpmeta",
+    "offset": 128450560,
+    "size": 1048576,
+    "file": "dpmeta.img",
+    "fstype": "raw"
+  },
+  {
+    "name": "super",
+    "offset": 129499136,
+    "size": 2138046464,
+    "file": "super.img",
+    "fstype": "empty-start"
+  },
+  {
+    "name": "bspfw",
+    "offset": 2267545600,
+    "size": 33554432,
+    "file": "bspfw.bin",
+    "fstype": "raw"
+  },
+  {
+    "name": "tzfw",
+    "offset": 2301100032,
+    "size": 4718592,
+    "file": "tzfw.bin",
+    "fstype": "raw"
+  },
+  {
+    "name": "license",
+    "offset": 2305818624,
+    "size": 2097152,
+    "file": "license.squashfs",
+    "fstype": "squashfs"
+  },
+  {
+    "name": "wovbin",
+    "offset": 2307915776,
+    "size": 5242880,
+    "file": "wov.bin",
+    "fstype": "empty-start"
+  },
+  {
+    "name": "intmicom",
+    "offset": 2313158656,
+    "size": 196608,
+    "file": "internalpm.bin",
+    "fstype": "raw"
+  },
+  {
+    "name": "plugins",
+    "offset": 2313355264,
+    "size": 10485760,
+    "file": "plugins.squashfs",
+    "fstype": "empty-start"
+  },
+  {
+    "name": "panelTcon",
+    "offset": 2323841024,
+    "size": 3145728,
+    "file": "panelTcon.bin",
+    "fstype": "raw"
+  },
+  {
+    "name": "ggp1",
+    "offset": 2326986752,
+    "size": 52428800,
+    "file": "general_partition_1.bin",
+    "fstype": "empty-start"
+  },
+  {
+    "name": "ggp2",
+    "offset": 2379415552,
+    "size": 52428800,
+    "file": "general_partition_2.bin",
+    "fstype": "empty-start"
+  },
+  {
+    "name": "pmsfw_2",
+    "offset": 2431844352,
+    "size": 1048576,
+    "file": "",
+    "fstype": "empty-start"
+  },
+  {
+    "name": "dpmeta_2",
+    "offset": 2432892928,
+    "size": 1048576,
+    "file": "dpmeta.img",
+    "fstype": "empty-start"
+  },
+  {
+    "name": "super_2",
+    "offset": 2433941504,
+    "size": 2138046464,
+    "file": "super.img",
+    "fstype": "empty-start"
+  },
+  {
+    "name": "bspfw_2",
+    "offset": 4571987968,
+    "size": 33554432,
+    "file": "bspfw.bin",
+    "fstype": "empty-start"
+  },
+  {
+    "name": "tzfw_2",
+    "offset": 4605542400,
+    "size": 4718592,
+    "file": "tzfw.bin",
+    "fstype": "empty-start"
+  },
+  {
+    "name": "license_2",
+    "offset": 4610260992,
+    "size": 2097152,
+    "file": "license.squashfs",
+    "fstype": "empty-start"
+  },
+  {
+    "name": "wovbin_2",
+    "offset": 4612358144,
+    "size": 5242880,
+    "file": "wov.bin",
+    "fstype": "empty-start"
+  },
+  {
+    "name": "intmicom_2",
+    "offset": 4617601024,
+    "size": 196608,
+    "file": "internalpm.bin",
+    "fstype": "empty-start"
+  },
+  {
+    "name": "plugins_2",
+    "offset": 4617797632,
+    "size": 10485760,
+    "file": "plugins.squashfs",
+    "fstype": "empty-start"
+  },
+  {
+    "name": "panelTcon_2",
+    "offset": 4628283392,
+    "size": 3145728,
+    "file": "panelTcon.bin",
+    "fstype": "empty-start"
+  },
+  {
+    "name": "ggp1_2",
+    "offset": 4631429120,
+    "size": 52428800,
+    "file": "general_partition_1.bin",
+    "fstype": "empty-start"
+  },
+  {
+    "name": "ggp2_2",
+    "offset": 4683857920,
+    "size": 52428800,
+    "file": "general_partition_2.bin",
+    "fstype": "empty-start"
+  },
+  {
+    "name": "wovdb",
+    "offset": 4736286720,
+    "size": 3145728,
+    "file": "",
+    "fstype": "empty-start"
+  },
+  {
+    "name": "dbboot",
+    "offset": 4739432448,
+    "size": 4194304,
+    "file": "",
+    "fstype": "raw"
+  },
+  {
+    "name": "uhdcp",
+    "offset": 4743626752,
+    "size": 5242880,
+    "file": "",
+    "fstype": "ext4",
+    "last_mounted": ""
+  },
+  {
+    "name": "profdata",
+    "offset": 4748869632,
+    "size": 524288,
+    "file": "",
+    "fstype": "empty-start"
+  },
+  {
+    "name": "efs",
+    "offset": 4749393920,
+    "size": 629145600,
+    "file": "",
+    "fstype": "empty-start"
+  },
+  {
+    "name": "hib",
+    "offset": 5378539520,
+    "size": 157286400,
+    "file": "",
+    "fstype": "hibernation"
+  },
+  {
+    "name": "apphib",
+    "offset": 5535825920,
+    "size": 314572800,
+    "file": "",
+    "fstype": "empty-start"
+  },
+  {
+    "name": "dump",
+    "offset": 5850398720,
+    "size": 10485760,
+    "file": "",
+    "fstype": "empty-start"
+  },
+  {
+    "name": "hist",
+    "offset": 5860884480,
+    "size": 524288,
+    "file": "",
+    "fstype": "empty-start"
+  },
+  {
+    "name": "db8",
+    "offset": 5861408768,
+    "size": 117440512,
+    "file": "",
+    "fstype": "ext4",
+    "last_mounted": "/var/db"
+  },
+  {
+    "name": "data",
+    "offset": 5978849280,
+    "size": 786432000,
+    "file": "",
+    "fstype": "ext4",
+    "last_mounted": "/mnt/lg/cmn_data"
+  },
+  {
+    "name": "apps",
+    "offset": 6765281280,
+    "size": 1052901376,
+    "file": "",
+    "fstype": "ext4",
+    "last_mounted": "/mnt/lg/appstore"
+  },
+  {
+    "name": "reserved",
+    "offset": 7818182656,
+    "size": 771751936,
+    "file": "",
+    "fstype": "beyond-image"
+  }
+]

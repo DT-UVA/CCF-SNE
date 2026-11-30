@@ -1,0 +1,13 @@
+Name=SNElab
+SSID=534e456c6162
+Frequency=5745
+Group=534e456c6162_managed_sae_cc32e584a044
+Favorite=true
+AutoConnect=true
+Modified=2026-11-23T16:00:16.666506Z
+Passphrase=<redacted>
+IPv4.method=dhcp
+IPv4.DHCP.LastAddress=192.168.1.242
+IPv6.method=off
+IPv6.privacy=disabled
+IPv6.DHCP.DUID=00030001907abe593798
