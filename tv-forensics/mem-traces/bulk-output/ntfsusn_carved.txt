@@ -1,0 +1,7 @@
+# BANNER FILE NOT PROVIDED (-b option)
+# BULK_EXTRACTOR-Version: 2.1.1
+# Feature-Recorder: ntfsusn_carved
+# Filename: mem.dd
+# Feature-File-Version: 1.1
+900793624	ntfsusn_carved/000/900793624.UsnJrnl-J	<fileobject><filename>ntfsusn_carved/000/900793624.UsnJrnl-J</filename><filesize>120</filesize><hashdigest type='sha1'>fd36bf9279da10f20885e6fc0b38cd14035abdfc</hashdigest></fileobject>
+1685658568	ntfsusn_carved/000/1685658568.UsnJrnl-J	<fileobject><filename>ntfsusn_carved/000/1685658568.UsnJrnl-J</filename><filesize>128</filesize><hashdigest type='sha1'>0f613820cfa90a4d77deefe0bfd3802f00ddaf5d</hashdigest></fileobject>

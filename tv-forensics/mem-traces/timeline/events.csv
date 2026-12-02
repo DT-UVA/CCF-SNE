@@ -1,0 +1,774 @@
+timestamp_utc,category,value,confidence,distance_bytes,ts_offset_rel,ts_type,file_offset,count
+2023-01-01T00:00:02.593198+00:00,app_launch,com.weod,high,103,132,iso,405417957,1
+2023-01-01T00:00:05.691729+00:00,app_launch,com.webos.surfacemanager,high,12,58,iso,372192485,1
+2023-01-01T00:00:06.791670+00:00,app_launch,com.webos.lunasend-1032,high,32,73,iso,361819103,2
+2023-01-01T00:00:06.791670+00:00,app_launch,com.webos.app.inputcommon,high,40,-67,iso,361819243,2
+2023-01-01T00:00:06.791823+00:00,app_launch,com.webos.app.inputcommon,high,40,-67,iso,361819436,2
+2023-01-01T00:00:06.791941+00:00,app_launch,com.webos.app.inputcommon,high,40,-67,iso,361819735,2
+2023-01-01T00:00:06.792087+00:00,app_launch,com.webos.app.inputcommon,high,40,-67,iso,361820070,1
+2023-01-01T00:00:06.792209+00:00,app_launch,com.webos.app.inputcommon,high,31,74,iso,405417003,1
+2023-01-01T00:00:06.792359+00:00,app_launch,com.webos.app.inputcommon,high,24,67,iso,361537587,4
+2023-01-01T00:00:06.792476+00:00,app_launch,com.webos.app.inputcommon,high,4,76,iso,361537799,2
+2023-01-01T00:00:06.792586+00:00,app_launch,com.webos.app.inputcommon,high,22,65,iso,361537942,4
+2023-01-01T00:00:06.792695+00:00,app_launch,com.webos.app.inputcommon,high,40,-67,iso,361538293,2
+2023-01-01T00:00:06.792817+00:00,app_launch,com.webos.app.inputcommon,high,4,50,iso,361538400,3
+2023-01-01T00:00:06.792927+00:00,app_id,com.webos.app.inputcommon,high,103,138,iso,361525453,2
+2023-01-01T00:00:06.793831+00:00,app_id,com.webos.app.inputcommon,high,83,118,iso,361525728,2
+2023-01-01T00:00:06.796191+00:00,app_launch,com.webos.app.inputcommon,high,57,-84,iso,361539475,1
+2023-01-01T00:00:06.796323+00:00,app_id,com.webos.app.inputcommon,high,55,-82,iso,361526122,2
+2023-01-01T00:00:06.796805+00:00,app_launch,com.webos.app.inputcommon,high,40,-67,iso,361526279,2
+2023-01-01T00:00:06.797072+00:00,app_launch,com.webos.app.inputcommon,high,40,-67,iso,361526465,2
+2023-01-01T00:00:06.797300+00:00,app_launch,com.webos.app.inputcommon,high,40,-67,iso,361526687,2
+2023-01-01T00:00:06.797562+00:00,app_launch,com.webos.app.inputcommon,high,4,76,iso,361526762,2
+2023-01-01T00:00:06.798026+00:00,app_launch,com.webos.app.inputcommon,high,40,-67,iso,361527164,2
+2023-01-01T00:00:06.798281+00:00,app_launch,com.webos.app.inputcommon,high,40,-67,iso,361527492,2
+2023-01-01T00:00:06.798396+00:00,app_id,com.webos.app.inputcommon,high,128,163,iso,361527633,2
+2023-01-01T00:00:06.798396+00:00,app_launch,com.webos.app.inputcommon,high,129,192,iso,361527604,2
+2023-01-01T00:00:06.798507+00:00,app_id,com.webos.app.inputcommon,high,44,79,iso,361527933,2
+2023-01-01T00:00:06.798507+00:00,app_launch,com.webos.app.inputcommon,high,45,87,iso,361527925,2
+2023-01-01T00:00:06.798773+00:00,app_id,com.webos.app.inputcommon,high,37,72,iso,361541758,1
+2023-01-01T00:00:06.798773+00:00,app_launch,com.webos.app.inputcommon,high,38,83,iso,361541747,1
+2023-01-01T00:00:06.798889+00:00,app_id,com.webos.app.inputcommon,high,37,72,iso,361528174,1
+2023-01-01T00:00:06.798889+00:00,app_launch,com.webos.app.inputcommon,high,38,83,iso,361528163,1
+2023-01-01T00:00:06.807219+00:00,app_launch,com.webos.app.inputcommon,high,40,-67,iso,361528467,2
+2023-01-01T00:00:06.807628+00:00,app_launch,com.webos.app.inputcommon,high,40,-67,iso,361528936,3
+2023-01-01T00:00:06.807742+00:00,app_launch,com.webos.app.inputcommon,high,40,-67,iso,361529121,3
+2023-01-01T00:00:06.807875+00:00,app_id,com.webos.app.home,high,74,-101,iso,361529346,2
+2023-01-01T00:00:06.807875+00:00,app_launch,com.webos.app.home,high,40,-67,iso,361529312,2
+2023-01-01T00:00:06.808009+00:00,app_launch,com.webos.app.inputcommon,high,40,-67,iso,361033821,2
+2023-01-01T00:00:06.809899+00:00,app_launch,com.webos.app.inputcommon,high,4,50,iso,361545185,1
+2023-01-01T00:00:06.825387+00:00,app_launch,com.webos.surfacemanager,high,32,80,iso,361035130,2
+2023-01-01T00:00:06.825650+00:00,app_launch,com.webos.surfacemanager,high,43,110,iso,361035324,2
+2023-01-01T00:00:06.944000+00:00,app_id,com.webos.app.inputcommon,high,113,148,iso,360830389,1
+2023-01-01T00:00:06.944000+00:00,app_launch,com.webos.app.inputcommon,high,60,-84,iso,360830288,2
+2023-01-01T00:00:09.534000+00:00,app_launch,com.webos.app.inputcommon,high,128,199,iso,361336103,1
+2023-01-01T00:00:09.946434+00:00,app_launch,com.webos.app.inputcommon,high,25,68,iso,361080232,1
+2023-01-01T00:00:14.577416+00:00,app_launch,com.webos.app.inputcommon,high,25,68,iso,361037270,1
+2023-01-01T00:00:14.997109+00:00,app_install,appInstallService) : ack(0),high,1,28,iso,448339402,1
+2023-01-01T00:00:15.378787+00:00,ssdp_device,":Reg::Registry::set_global_entry(const libconfig::Setting&)(191)>""} database schema error",high,1,97,iso,23599136,1
+2023-01-01T00:00:15.401660+00:00,ssdp_device,":DBI::SQLiteDBI::exec()(182)>"",""DB_ERR"":""SQL logic error""} query exec error",high,1,83,iso,393654990,1
+2023-01-01T00:00:15.401731+00:00,ssdp_device,":DBI::SQLiteDBI::exec()(182)>"",""DB_ERR"":""SQL logic error""} query exec error",high,1,83,iso,393655231,1
+2023-01-01T00:00:15.401802+00:00,ssdp_device,":DBI::SQLiteDBI::exec()(182)>"",""DB_ERR"":""SQL logic error""} query exec error",high,1,83,iso,393655472,1
+2023-01-01T00:00:15.401873+00:00,ssdp_device,":DBI::SQLiteDBI::exec()(182)>"",""DB_ERR"":""SQL logic error""} query exec error",high,1,83,iso,393655713,1
+2023-01-01T00:00:15.401945+00:00,ssdp_device,":DBI::SQLiteDBI::exec()(182)>"",""DB_ERR"":""SQL logic error""} query exec error",high,1,83,iso,393655954,1
+2023-01-01T00:00:15.402029+00:00,ssdp_device,":DBI::SQLiteDBI::exec()(182)>"",""DB_ERR"":""SQL logic error""} query exec error",high,1,83,iso,393656195,1
+2023-01-01T00:00:15.402101+00:00,ssdp_device,":DBI::SQLiteDBI::exec()(182)>"",""DB_ERR"":""SQL logic error""} query exec error",high,1,83,iso,393656436,1
+2023-01-01T00:00:15.402173+00:00,ssdp_device,":DBI::SQLiteDBI::exec()(182)>"",""DB_ERR"":""SQL logic error""} query exec error",high,1,83,iso,393656677,1
+2023-01-01T00:00:15.402317+00:00,ssdp_device,":DBI::SQLiteDBI::exec()(182)>"",""DB_ERR"":""SQL logic error""} query exec error",high,1,83,iso,393656918,1
+2023-01-01T00:00:15.402527+00:00,ssdp_device,":DBI::SQLiteDBI::exec()(182)>"",""DB_ERR"":""SQL logic error""} query exec error",high,1,83,iso,393657159,1
+2023-01-01T00:00:15.402667+00:00,ssdp_device,":DBI::SQLiteDBI::exec()(182)>"",""DB_ERR"":""SQL logic error""} query exec error",high,1,83,iso,393657400,1
+2023-01-01T00:00:15.402826+00:00,ssdp_device,":DBI::SQLiteDBI::exec()(182)>"",""DB_ERR"":""SQL logic error""} query exec error",high,1,83,iso,393657641,1
+2023-01-01T00:00:15.405101+00:00,ssdp_device,":DBI::SQLiteDBI::exec()(182)>"",""DB_ERR"":""SQL logic error""} query exec error",high,1,83,iso,393657882,1
+2023-01-01T00:00:15.405182+00:00,ssdp_device,":DBI::SQLiteDBI::exec()(182)>"",""DB_ERR"":""SQL logic error""} query exec error",high,1,83,iso,393658123,1
+2023-01-01T00:00:15.405355+00:00,ssdp_device,":DBI::SQLiteDBI::exec()(182)>"",""DB_ERR"":""SQL logic error""} query exec error",high,1,83,iso,384872685,1
+2023-01-01T00:00:15.405429+00:00,ssdp_device,":DBI::SQLiteDBI::exec()(182)>"",""DB_ERR"":""SQL logic error""} query exec error",high,1,83,iso,384872926,1
+2023-01-01T00:00:15.406541+00:00,ssdp_device,":DBI::SQLiteDBI::exec()(182)>"",""DB_ERR"":""SQL logic error""} query exec error",high,1,83,iso,384873167,1
+2023-01-01T00:00:15.407792+00:00,ssdp_device,":DBI::SQLiteDBI::exec()(182)>"",""DB_ERR"":""SQL logic error""} query exec error",high,1,83,iso,384873408,1
+2023-01-01T00:00:15.418753+00:00,app_id,com.webos.app.home,high,111,139,iso,361736836,1
+2023-01-01T00:00:15.812468+00:00,web_url,https://auth.freeviewplay.net),high,1,31,iso,480060063,1
+2023-01-01T00:00:15.836141+00:00,app_id,com.webos.app.livetv,high,61,91,iso,384029527,1
+2023-01-01T00:00:15.839543+00:00,app_id,com.webos.app.livetv,medium,153,-180,iso,384030475,1
+2023-01-01T00:00:15.839793+00:00,app_id,com.webos.app.livetv,medium,161,-188,iso,384030856,1
+2023-01-01T00:00:15.933239+00:00,app_id,com.webos.app.quicksettings,high,72,-99,iso,480222271,1
+2023-01-01T00:00:15.933239+00:00,app_launch,com.webos.app.quicksettings,high,55,-82,iso,480222254,1
+2023-01-01T00:00:15.937644+00:00,app_id,com.webos.app.quicksettings,high,84,121,iso,480222464,1
+2023-01-01T00:00:15.954854+00:00,app_id,com.webos.app.quicksettings,high,67,-94,iso,435378734,1
+2023-01-01T00:00:15.958587+00:00,app_id,com.webos.app.quickinputpicker,high,72,-99,iso,423977983,1
+2023-01-01T00:00:15.958587+00:00,app_launch,com.webos.app.quickinputpicker,high,55,-82,iso,423977966,1
+2023-01-01T00:00:15.958685+00:00,app_id,com.webos.app.quickinputpicker,high,84,124,iso,423978175,1
+2023-01-01T00:00:15.959453+00:00,app_id,com.webos.app.quickinputpicker,high,67,-94,iso,423979332,1
+2023-01-01T00:00:15.959540+00:00,app_id,com.webos.app.quicksettings,high,67,-94,iso,423979766,2
+2023-01-01T00:00:15.959540+00:00,app_launch,com.webos.app.quicksettings,medium,209,-236,iso,423979908,1
+2024-09-10T12:45:43+00:00,web_url,https://appnameresource.blob.core.windows.net/lgtv-lgtv2025/appNameCustomizationWithRegion_v0.1.gz?sp=r&st=2024-09-10T12:45:43Z&se=2030-01-01T07:59:59Z&spr=https&sv=2022-11-02&sr=c&sig=IYRVPVNesazVaE1Ehxfa9gOYZTWeuuIBvxRPLWCPFq4%3D,high,0,107,iso,695143385,2
+2024-09-10T12:45:43+00:00,web_url,https://appnameresource.blob.core.windows.net/lgtv-lgtv2025/appNameCustomizationWithRegion_v,high,14,106,iso,744147760,1
+2024-09-10T12:45:43+00:00,hdmi_device,[LG] webOS TV UA75006LA,medium,900,938,iso,1674929813,1
+2025-11-03T18:26:03+00:00,web_url,"https://m.media-amazon.com/images/S/pv-target-images/eb4229bb251228aa9d3e8ed7e8a243d786049489e76057bd215090369297ef35._UR1920,1080_._PIpvoutofapprecs-hvm-badge-white-bk-630,TopRight,-30,30_._ZANEW%2520MOVIE,1290,34,121,570,AmazonEmberBold,75,0,5,13_QL65_._FMjpg_._UR480,270_.jpg,",medium,328,607,iso,1769775601,1
+2026-02-18T19:51:41+00:00,web_url,https://csp.withgoogle.com/csp/apps-themes,low,1252,-1281,http_date,577100344,3
+2026-04-09T00:08:05+00:00,ssdp_device,Apache,high,118,132,http_date,1783176729,1
+2026-04-09T00:20:11+00:00,ssdp_device,Apache,high,118,132,http_date,557995569,1
+2026-04-09T00:20:11+00:00,web_url,http://www.quovadisglobal.com/cps0,low,1135,1169,http_date,557994532,1
+2026-08-12T01:11:18+00:00,ssdp_device,Apache,high,15,28,http_date,64578308,2
+2026-08-12T01:11:18+00:00,web_url,https://nl.app.lgwebostv.com/discovery_2024/app.91296f8745d9182c268a.js.brP,high,29,-58,http_date,1473714703,1
+2026-08-13T07:24:07+00:00,ssdp_device,Apache,high,118,132,http_date,1738043825,1
+2026-10-29T16:09:48+00:00,web_url,https://csp.withgoogle.com/csp/apps-themes,low,1252,-1281,http_date,824180280,3
+2026-11-10T19:39:14+00:00,web_url,https://csp.withgoogle.com/csp/apps-themes,low,1259,-1288,http_date,655247424,3
+2026-11-17T07:32:38+00:00,http_origin,https://www.youtube.com,low,1481,1512,http_date,735670892,1
+2026-11-17T07:32:38+00:00,http_agent,Mozilla/5.0 (webOS.TV-2025) Cobalt/25.lts.40.1035033-gold (unlike Gecko) v8/8.8.278.17-jit gles Evergreen/5.40.2 Evergreen-Full Evergreen-Compressed S,low,1290,1452,http_date,735670952,1
+2026-11-17T07:32:38+00:00,http_host,localhost,low,1603,1619,http_date,735670785,1
+2026-11-17T07:32:38+00:00,web_url,https://csp.withgoogle.com/csp/report-to/static-on-bigtable,high,92,151,http_date,735672253,1
+2026-11-17T19:02:23+00:00,web_url,https://csp.withgoogle.com/csp/apps-themes,medium,347,389,http_date,655245626,1
+2026-11-17T19:02:23+00:00,web_url,https://csp.withgoogle.com/csp/report-to/apps-themes,high,116,168,http_date,655245847,1
+2026-11-17T19:02:47+00:00,web_url,https://csp.withgoogle.com/csp/youtube-tv-h5,medium,329,373,http_date,1326309620,1
+2026-11-17T19:02:47+00:00,web_url,https://csp.withgoogle.com/csp/report-to/youtube-tv-h5,high,92,146,http_date,1326309847,1
+2026-11-17T19:09:26+00:00,web_url,https://csp.withgoogle.com/csp/apps-themes,medium,346,388,http_date,824178490,3
+2026-11-17T19:09:26+00:00,web_url,https://csp.withgoogle.com/csp/report-to/apps-themes,high,115,167,http_date,824178711,1
+2026-11-17T19:19:41+00:00,web_url,https://csp.withgoogle.com/csp/apps-themes,medium,346,388,http_date,577098554,2
+2026-11-17T19:19:41+00:00,web_url,https://csp.withgoogle.com/csp/report-to/apps-themes,high,115,167,http_date,577098775,2
+2026-11-18T01:23:22+00:00,app_launch,com.apple.appletv_default,medium,317,-327,epoch_s,1103389838,1
+2026-11-19T20:29:44+00:00,web_url,https://csp.withgoogle.com/csp/youtube-tv-h5,medium,331,375,http_date,1078331188,1
+2026-11-19T20:29:44+00:00,web_url,https://csp.withgoogle.com/csp/report-to/youtube-tv-h5,high,94,148,http_date,1078331415,1
+2026-11-20T16:39:01+00:00,ssdp_device,Apache,high,130,144,http_date,1390339737,1
+2026-11-20T16:50:21+00:00,ssdp_device,Apache,high,130,144,http_date,1022788761,1
+2026-11-21T15:10:40+00:00,web_url,https://csp.withgoogle.com/csp/youtube-tv-h5,medium,331,375,http_date,539536076,1
+2026-11-21T15:10:40+00:00,web_url,https://csp.withgoogle.com/csp/report-to/youtube-tv-h5,high,94,148,http_date,539536303,1
+2026-11-23T03:26:21+00:00,web_search,{searchTerms},high,92,125,iso_naive(tz unknown),717808935,1
+2026-11-23T03:26:21+00:00,json_query,google.com,high,52,74,iso_naive(tz unknown),717808986,1
+2026-11-23T03:26:21+00:00,web_url,http://www.google.com/search?q=,high,105,136,iso_naive(tz unknown),717808924,1
+2026-11-23T03:26:21+00:00,web_search,{searchTerms}\,high,115,149,iso_naive(tz unknown),1693753348,1
+2026-11-23T03:26:24+00:00,web_url,https://ngfts.tv.wiselg.com/gfts/v1/gftsDownload.lge?biz_code=SVCSH&func_code=SVCSH_ASSET&file_path=/svcsh/svcsh_asset/nl_life,low,1426,1552,iso_naive(tz unknown),992602068,1
+2026-11-23T03:26:24+00:00,web_url,https://ngfts.tv.wiselg.com/gfts/v1/gftsDownload.lge?biz_code=SVCSH&func_code=SVCSH_ASSET&file_path=/svcsh/svcsh_asset/54564_lg,low,1185,1312,iso_naive(tz unknown),992602308,1
+2026-11-23T03:26:24+00:00,web_url,https://ngfts.tv.wiselg.com/gfts/v1/gftsDownload.lge?biz_code=SVCSH&func_code=SVCSH_ASSET&file_path=/svcsh/svcsh_asset/54564_pacman.png,medium,937,1072,iso_naive(tz unknown),992602548,1
+2026-11-23T13:37:27+00:00,web_url,https://nl.ad.lgsmartad.com/rest/http/v1.0/clk?an=LGE&lgt=CLS&dp=1&rt=0&asi=27053&cai=7449&coi=149&ih=2&ali=251319&avi=62144&afi=12&ci=128403&wt=1770&ht=221&api=com.webos.app.home&si=53280084a5e1449a8c9baf7f969aaf67&adseq=1&ut=Y&cpe=1798729199&ale=1798729140&isih=true&tz=GMT%2B01%3A00&ifa=a8d098ee-df5e-b25c,low,2008,2316,http_date,546369048,1
+2026-11-23T13:37:27+00:00,web_url,https://csp.withgoogle.com/csp/report-to/youtube,high,93,141,http_date,775890423,1
+2026-11-23T15:19:10+00:00,web_url,https://10.0.0.11:3001/resources/077d06567e5f85498745a235595e0d8cc884e8ed/119889649422829449_35801959_80x80_webos.png,medium,927,1044,epoch_s,659304494,1
+2026-11-23T15:19:10+00:00,web_url,https://10.0.0.11:3001/resources/435a69695e6ecf0c0ac98d28de644dc38f926c5f/120002228495492430_38757671_80x80_webos.png,medium,222,-232,epoch_s,659305770,1
+2026-11-23T15:19:11.824731+00:00,web_url,http://www.freedesktop.org/standards/dbus/1.0/introspect.dtd,medium,388,448,iso,824445536,1
+2026-11-23T15:19:12+00:00,app_id,com.webos.app.home,medium,395,-405,epoch_s,870399145,2
+2026-11-23T15:19:12+00:00,app_id,com.webos.app.firstuse-overlay,low,1073,1113,epoch_s,581124787,1
+2026-11-23T15:19:12+00:00,web_url,https://10.0.0.11:3001/resources/873f79028333f5d3ea75dbbadfcaa7285ae621d3/icon.png,medium,283,-293,epoch_s,600178010,4
+2026-11-23T15:19:12+00:00,web_url,https://ngfts.tv.wiselg.com/gfts/v1/gftsDownload.lge?biz_code=SVCSH&func_code=SVCSH_ASSET&file_path=/svcsh/svcsh_asset/54564_8ballpool.png,medium,807,-817,epoch_s,634113793,1
+2026-11-23T15:19:12+00:00,web_url,https://ngfts.tv.wiselg.com/gfts/v1/gftsDownload.lge?biz_cod,medium,1002,-1012,epoch_s,634113988,1
+2026-11-23T15:19:12+00:00,app_id,com.webos.app.toast,medium,277,-287,epoch_s,870399027,1
+2026-11-23T15:19:12+00:00,web_url,https://10.0.0.11:3001/resources/558b70c72069ffab73d035a048e23161cc05f2c8/128322940779284146_38385022_80x80_webos.png,low,1059,1176,epoch_s,863118885,1
+2026-11-23T15:19:12+00:00,web_url,https://10.0.0.11:3001/resources/873f79028333f5d3ea75dbbadfcaa7285ae621d3/icon.pngme,low,1513,-1523,epoch_s,1350641244,1
+2026-11-23T15:19:13+00:00,web_url,https://10.0.0.11:3001/resources/a0f3bdb22f4f6ba5ecf923c228e6b9944e0bf827/yt_lg_80x80.png,medium,267,-277,epoch_s,553594515,1
+2026-11-23T15:19:13+00:00,app_id,com.webos.app.firstuse-overlay,medium,446,487,epoch_s,870399261,1
+2026-11-23T15:19:15+00:00,app_launch,com.disney.disneyplus-prod,high,0,27,epoch_s,580912607,5
+2026-11-23T15:19:15+00:00,app_launch,com.disney.disneyplus-prod_default,high,40,-50,epoch_s,581127893,1
+2026-11-23T15:19:15+00:00,web_url,https://10.0.0.11:3001/resources/4d64228d3358e65a85af949041aed63ca9e86c18/127672501919296182_39330811_80x80_webos.png,medium,247,-257,epoch_s,600176872,2
+2026-11-23T15:19:15+00:00,web_url,https://10.0.0.11:3001/resources/4d64228d3358e65a85af949041aed63ca9e86c18/127672501919296182_39330811_80x80_webo,medium,247,-257,epoch_s,726810512,1
+2026-11-23T15:19:15+00:00,web_url,https://10.0.0.11:3001/resources/94997c5410993816b2d87fff8b4a20402d150582/128806402674709983_38047825_80x80_webos.png,medium,994,1111,epoch_s,869556336,1
+2026-11-23T15:19:15+00:00,web_url,https://10.0.0.11:3001/resources/873f79028333f5d3ea75dbbadfcaa7285ae621d3/icon.pngun,medium,523,-533,epoch_s,869557980,1
+2026-11-23T15:19:15+00:00,web_url,https://10.0.0.11:3001/resources/3b62e6bd7783aaac03cf767666e1ebfb699789e7/128909417995964441_38663518_80x80_webos.png,medium,619,-629,epoch_s,869558076,1
+2026-11-23T15:19:15+00:00,web_url,https://10.0.0.11:3001/resources/94997c5410993816b2d87fff8b4a20402d150582/128806402674709983_38047825_80x80_webos.pnglg.I#D,medium,763,-773,epoch_s,869558220,1
+2026-11-23T15:19:16+00:00,web_url,https://10.0.0.11:3001/resources/873f79028333f5d3ea75dbbadfcaa7285ae621d3/icon.png,medium,268,-278,epoch_s,659308424,1
+2026-11-23T15:19:17+00:00,app_launch,com.apple.appletv,high,0,27,epoch_s,580911326,8
+2026-11-23T15:19:17+00:00,web_url,https://10.0.0.11:3001/resources/94997c5410993816b2d87fff8b4a20402d150582/128806402674709983_38047825_80x80_webos.png,medium,234,-244,epoch_s,600175504,2
+2026-11-23T15:19:17+00:00,app_launch,com.apple.appletv_default,high,40,-50,epoch_s,634193888,3
+2026-11-23T15:19:17+00:00,app_id,com.webos.app.homeconnect,medium,423,458,epoch_s,716688481,1
+2026-11-23T15:19:17+00:00,ssid,SNElab,low,1108,1123,epoch_s,728643649,1
+2026-11-23T15:19:17+00:00,web_url,https://10.0.0.11:3001/resources/3b62e6bd7783aaac03cf767666e1ebfb699789e7/128909417995964441_38663518_80x80_webos.png,medium,963,1080,epoch_s,726807820,2
+2026-11-23T15:19:18+00:00,app_launch,com.skyshowtime.tv,high,0,27,epoch_s,170008421,6
+2026-11-23T15:19:18+00:00,app_launch,com.skyshowtime.tv_default,high,40,-50,epoch_s,533557424,2
+2026-11-23T15:19:18+00:00,web_url,https://10.0.0.11:3001/resources/86e94d649fd58c7784be85d9e294bedff8d98097/122983654501068317_38287841_80x80_webos.png,medium,983,1100,epoch_s,552953342,1
+2026-11-23T15:19:18+00:00,web_url,https://10.0.0.11:3001/resources/26c8408d149666a1f11c67d353b7a2ea3553496b/125891725109522912_38716562_80x80_webos.png,medium,244,-254,epoch_s,552954696,3
+2026-11-23T15:19:20+00:00,web_url,https://10.0.0.11:3001/resources/ca304543cdb2493a37aaf1aae31ce4f1375d1a61/119888352857693315_34111636_80x80_webos.png,medium,915,1032,epoch_s,553591945,1
+2026-11-23T15:19:20+00:00,web_url,https://10.0.0.11:3001/resources/4f5964fed5eb1fc2f489f39ddb1104dec7fb18a4/119907576257980210_2_80x80_webos.png,medium,221,-231,epoch_s,553593208,1
+2026-11-23T15:19:21+00:00,app_id,com.webos.app.firstuse-overlay,low,1503,1543,epoch_s,978304605,1
+2026-11-23T15:19:21+00:00,app_id,com.webos.app.home,low,1200,1228,epoch_s,978304920,1
+2026-11-23T15:19:21+00:00,hdmi_device,CAMERA_INTERNAL STORAGE,low,1306,-1316,epoch_s,978307464,1
+2026-11-23T15:19:22+00:00,app_launch,com.twin.app.gamingportal,high,0,27,epoch_s,552955759,6
+2026-11-23T15:19:22+00:00,app_launch,com.miniclip.eightballpool_default,high,40,-50,epoch_s,568289745,3
+2026-11-23T15:19:22+00:00,app_launch,com.twin.app.gamingportal_default,high,40,-50,epoch_s,568290801,4
+2026-11-23T15:19:22+00:00,app_launch,com.miniclip.eightballpool,high,0,27,epoch_s,580913889,5
+2026-11-23T15:19:22+00:00,web_url,https://10.0.0.11:3001/resources/3c6e6cbfa9cbbb28bb501aa43bc7c1c537a23e42/ic_app_accessibility_hd.png,medium,285,-295,epoch_s,565966973,2
+2026-11-23T15:19:22+00:00,web_url,https://10.0.0.11:3001/resources/873f79028333f5d3ea75dbbadfcaa7285ae621d3/icon.png,medium,306,-316,epoch_s,654804247,7
+2026-11-23T15:19:22+00:00,web_url,https://nl.nextlgsdp.com/apps/10.0.0/app/app?app_id=com.wbd.hbomax,low,1625,1691,epoch_s,654802240,1
+2026-11-23T15:19:22+00:00,app_launch,com.webos.app.sportsteamsettings_default,low,1923,1979,epoch_s,728086132,2
+2026-11-23T15:19:22+00:00,web_url,https://10.0.0.11:3001/resources/4d64228d3358e65a85af949041aed63ca9e86c18/127672501919296182_39330811_80x80_webos.png%D,medium,868,987,epoch_s,869558364,1
+2026-11-23T15:19:22+00:00,app_launch,com.twin.app.gamingt.prototype.toString.call,high,40,-50,epoch_s,1130483677,1
+2026-11-23T15:19:23+00:00,web_url,https://10.0.0.11:3001/resources/af6f8c71d8a658196f25dcbf57facaf13d045320/123599343740964132_38878988_80x80_webos.png,medium,235,-245,epoch_s,659307085,1
+2026-11-23T15:19:23+00:00,app_launch,com.webos.app.camera_default,medium,909,-919,epoch_s,1157707928,1
+2026-11-23T15:19:24+00:00,web_url,https://10.0.0.11:3001/resources/873f79028333f5d3ea75dbbadfcaa7285ae621d3/icon.png,low,1979,2061,epoch_s,692794888,1
+2026-11-23T15:19:24+00:00,web_url,https://10.0.0.11:3001/resources/6845ea0ad94e9869f80ef533b9afc6ab131a52ed/124746289198753815_39262356_80x80_webos.png,medium,941,1058,epoch_s,692795891,1
+2026-11-23T15:19:24+00:00,web_url,https://10.0.0.11:3001/resources/7702ab2aee251eeb3ef671c5b9fdd7e561ade7ca/SMALL_APP_ICON.png,medium,250,-260,epoch_s,692797209,1
+2026-11-23T15:19:24+00:00,app_launch,com.webos.app.livetv_default,medium,962,-972,epoch_s,1737500921,1
+2026-11-23T15:21:51.346000+00:00,app_id,com.webos.app.homeconnect,medium,546,-559,epoch_ms,1401238570,1
+2026-11-23T15:21:51.346000+00:00,app_id,com.webos.app.membership,low,1107,-1120,epoch_ms,1401239131,1
+2026-11-23T15:21:51.346000+00:00,app_id,com.webos.app.discovery,low,1358,-1371,epoch_ms,1401239382,1
+2026-11-23T15:21:51.346000+00:00,app_id,org.webosbrew.hbchannel,low,1596,-1609,epoch_ms,1401239620,1
+2026-11-23T15:21:51.346000+00:00,app_id,org.webosbrew.custom-screensaver,low,1847,-1860,epoch_ms,1401239871,1
+2026-11-23T15:21:51.346000+00:00,app_id,com.webos.app.browser,low,2026,-2039,epoch_ms,1401240050,1
+2026-11-23T15:21:54+00:00,app_launch,com.webos.app,high,39,-49,epoch_s,390021244,2
+2026-11-23T15:21:54+00:00,app_launch,com.webos.app.discovery_default,medium,756,803,epoch_s,588542983,6
+2026-11-23T15:21:54+00:00,app_launch,com.webos.app.lgchannels_default,high,39,-49,epoch_s,588543835,6
+2026-11-23T15:21:54+00:00,web_url,https://10.0.0.11:3001/resources/873f79028333f5d3ea75dbbadfcaa7285ae621d3/icon.png,low,1143,1225,epoch_s,814619400,1
+2026-11-23T15:21:54+00:00,app_launch,com.webos.app.connectionwizard,high,36,-46,epoch_s,1487548408,1
+2026-11-23T15:21:54+00:00,app_launch,com.webos.app.crb,low,1851,-1861,epoch_s,1487550223,1
+2026-11-23T15:22:24+00:00,app_launch,com.webos.app.webapphost,low,1058,1117,epoch_s,337471280,1
+2026-11-23T15:22:24+00:00,app_launch,com.webos.exampleapp.enyoapp.epg,medium,241,-251,epoch_s,337472648,1
+2026-11-23T15:22:24+00:00,app_launch,com.webos.exampleapp.groupowner,low,1339,-1349,epoch_s,337473746,1
+2026-11-23T15:22:39+00:00,ssdp_device,http://145.100.102.89:1801/,medium,823,860,epoch_s,722009135,2
+2026-11-23T15:22:39+00:00,ssdp_device,"Linux/i686 UPnP/1,0 DLNADOC/1.50 LGE WebOS TV/Version 0.9",medium,710,775,epoch_s,722009220,2
+2026-11-23T15:22:39+00:00,ssdp_device,uuid:10bcff35-b468-b0ba-4675-01426be3e54f::urn:schemas-upnp-org:service:AVTransport:1,low,1026,1116,epoch_s,722008879,1
+2026-11-23T15:22:39+00:00,ssdp_device,uuid:10bcff35-b468-b0ba-4675-01426be3e54f::urn:schemas-upnp-org:service:RenderingControl:1,medium,613,708,epoch_s,722009287,1
+2026-11-23T15:22:39+00:00,http_host,239.255.255.250,medium,867,889,epoch_s,722009106,2
+2026-11-23T15:22:39+00:00,web_url,http://10.0.0.11:1646/,low,1669,1691,epoch_s,722008304,1
+2026-11-23T15:22:39+00:00,web_url,http://145.100.102.89:1801/,medium,823,850,epoch_s,722009145,2
+2026-11-23T15:22:39+00:00,ssid,SNElab,medium,169,-179,epoch_s,1051131887,1
+2026-11-23T15:23:09+00:00,app_id,com.webos.app.voiceweb,medium,709,741,epoch_s,964894749,1
+2026-11-23T15:23:09+00:00,app_launch,com.webos.app.voiceweb,medium,710,752,epoch_s,964894738,1
+2026-11-23T15:23:11+00:00,app_id,com.webos.app.home,medium,929,-939,epoch_s,668408563,2
+2026-11-23T15:23:11+00:00,web_url,https://csp.withgoogle.com/csp/cast-lite-eng,medium,328,372,http_date,634205460,1
+2026-11-23T15:23:11+00:00,web_url,https://csp.withgoogle.com/csp/report-to/cast-lite-eng,high,91,145,http_date,634205687,1
+2026-11-23T15:23:11+00:00,web_url,http://www.chambersign.org1,low,1935,1962,epoch_s,668405273,1
+2026-11-23T15:23:20+00:00,app_id,com.webos.app.voiceweb,medium,266,-276,epoch_s,962549647,1
+2026-11-23T15:23:28+00:00,app_id,com.webos.app.livemenu,medium,454,486,epoch_s,581094690,1
+2026-11-23T15:23:41+00:00,app_id,com.webos.app.home,low,1982,2010,epoch_s,1064698817,1
+2026-11-23T15:23:41+00:00,app_id,com.webos.app.voiceweb,low,1904,1936,epoch_s,1064698891,1
+2026-11-23T15:25:23+00:00,app_id,com.webos.app.miracast,low,1118,1150,epoch_s,834447579,1
+2026-11-23T15:26:16+00:00,app_id,com.webos.app.home,medium,567,-577,epoch_s,535713474,1
+2026-11-23T15:26:16+00:00,app_id,org.webosbrew.custom-screensaver,low,1039,-1049,epoch_s,535713946,1
+2026-11-23T15:26:16+00:00,ssdp_device,istio-envoy,high,113,132,http_date,1360899394,1
+2026-11-23T15:26:18+00:00,ssdp_device,istio-envoy,high,55,-84,http_date,1367007591,2
+2026-11-23T15:26:18.424318+00:00,web_url,https://eic-connect-client.lgthinq.com,high,27,-53,iso_naive(tz unknown),1384163664,2
+2026-11-23T15:26:19+00:00,web_search,{searchTerms},low,1837,1870,epoch_s,1403610683,1
+2026-11-23T15:26:19+00:00,json_query,google.com,low,1797,1819,epoch_s,1403610734,1
+2026-11-23T15:26:19+00:00,web_url,http://www.google.com/search?q=,low,1850,1881,epoch_s,1403610672,1
+2026-11-23T15:26:20+00:00,ssdp_device,istio-envoy,high,36,-65,http_date,1090832344,1
+2026-11-23T15:26:20+00:00,http_host,eu-acr42.alphonso.tv,low,1401,-1430,http_date,1090833709,1
+2026-11-23T15:26:21+00:00,app_id,com.webos.app.home,medium,957,985,epoch_s,856064584,1
+2026-11-23T15:26:24.351000+00:00,web_url,http://crl.xrampsecurity.com/XGCA.crl,low,1261,-1274,epoch_ms,1128374874,1
+2026-11-23T15:26:26+00:00,ssdp_device,istio-envoy,high,79,-108,http_date,975471035,1
+2026-11-23T15:26:26.717810+00:00,http_host,connect-client.lgthinq.com,low,1808,-1834,iso_naive(tz unknown),541695949,1
+2026-11-23T15:26:26.717810+00:00,web_url,https://eic-connect-client.lgthinq.com,high,27,-53,iso_naive(tz unknown),541694168,8
+2026-11-23T15:26:26.717810+00:00,web_url,http://ocsp.r2s19.amazontrust.com06,medium,202,-228,iso_naive(tz unknown),698758544,1
+2026-11-23T15:26:26.717810+00:00,web_url,http://crt.r2s19.amazontrust.com/r2s19.ce,medium,249,-275,iso_naive(tz unknown),698758591,1
+2026-11-23T15:26:26.717810+00:00,ssid,SNElab,medium,538,-564,iso_naive(tz unknown),751695111,3
+2026-11-23T15:26:44+00:00,app_launch,com.webos.app.webapphost,low,1132,1191,epoch_s,520771835,1
+2026-11-23T15:26:44+00:00,web_url,https://10.0.0.11:3001/resources/df6ea058e9007e428ed4ed165f7adc4077a027d1/icon_80x80.png,low,1975,2063,epoch_s,520770963,1
+2026-11-23T15:26:44+00:00,web_url,https://10.0.0.11:3001/resources/873f79028333f5d3ea75dbbadfcaa7285ae621d3/icon.png,medium,301,-311,epoch_s,520773337,2
+2026-11-23T15:26:45+00:00,web_search,{searchTerms},low,1132,-1142,epoch_s,1693267943,1
+2026-11-23T15:26:45+00:00,json_query,google.com,low,1183,-1193,epoch_s,1693267994,1
+2026-11-23T15:26:45+00:00,app_id,com.webos.app.hdmi1,medium,763,792,epoch_s,1693266009,1
+2026-11-23T15:26:45+00:00,app_id,com.webos.app.hdmi2,medium,687,716,epoch_s,1693266085,1
+2026-11-23T15:26:45+00:00,app_id,com.webos.app.hdmi3,medium,611,640,epoch_s,1693266161,1
+2026-11-23T15:26:45+00:00,web_url,http://www.google.com/search?q=,low,1121,-1131,epoch_s,1693267932,1
+2026-11-23T15:26:48+00:00,web_url,https://nl.app.lgwebostv.com/discovery_2024/img/default_banner_01.c46a8d05.png,medium,314,392,http_date,64566312,2
+2026-11-23T15:26:49+00:00,app_launch,com.webos.exampleapp.enyoapp.epg,medium,223,-233,epoch_s,652756387,2
+2026-11-23T15:26:49+00:00,app_launch,com.webos.exampleapp.groupowner,low,1321,-1331,epoch_s,652757485,2
+2026-11-23T15:26:49+00:00,web_url,https://10.0.0.11:3001/resources/873f79028333f5d3ea75dbbadfcaa7285ae621d3/icon.png,medium,311,-321,epoch_s,824660841,1
+2026-11-23T15:26:49+00:00,web_url,https://10.0.0.11:3001/resources/2ed821455c14b1dcb45fc54d48104f89313d6930/icon_80.png,low,1483,-1493,epoch_s,824662013,1
+2026-11-23T15:26:49+00:00,app_id,com.webos.app.hdmi1,medium,639,668,epoch_s,1036411005,1
+2026-11-23T15:26:49+00:00,app_id,com.webos.app.hdmi2,medium,563,592,epoch_s,1036411081,1
+2026-11-23T15:26:49+00:00,app_id,com.webos.app.hdmi3,medium,487,516,epoch_s,1036411157,1
+2026-11-23T15:26:49+00:00,hdmi_device,CAMERA_INTERNAL STORAGE,medium,402,440,epoch_s,1036416056,1
+2026-11-23T15:26:49+00:00,app_inventory,com.webos.chromecast | Chromecast built-in | system=true visible=false,medium,481,-491,epoch_s,1036412164,1
+2026-11-23T15:26:49+00:00,app_id,com.webos.chromecast-settings,medium,407,-417,epoch_s,1436021647,1
+2026-11-23T15:27:03+00:00,app_launch,com.webos.app.home,low,1405,1466,epoch_s,566969934,1
+2026-11-23T15:27:03+00:00,app_id,com.webos.app.home,low,1401,-1411,epoch_s,634090351,1
+2026-11-23T15:27:07.552000+00:00,web_url,http://10.0.0.10:8080/index.html?script=autoroot.sh&files=package.json;main.js;payload.py&fake-service-path=/usr/palm/services/com.palm.service.devmode,medium,154,-167,epoch_ms,558745580,1
+2026-11-23T15:27:07.552000+00:00,web_url,https://10.0.0.11:3001,medium,426,-439,epoch_ms,558745852,1
+2026-11-23T15:27:07.659000+00:00,web_url,https://10.0.0.11:3001/resources/873f79028333f5d3ea75dbbadfcaa7285ae621d3/icon.png,medium,296,378,epoch_ms,529121147,2
+2026-11-23T15:27:07.659000+00:00,web_url,https://10.0.0.11:3001/resources/f8298fc063a9ad5863af624510cd7c29bf44669e/icon_av_80.png,low,1701,1789,epoch_ms,529119736,2
+2026-11-23T15:27:07.659000+00:00,web_url,https://10.0.0.11:3001/resources/873f79028333f5d3ea75dbbadfcaa7285ae621d3/icon.pngtt,low,1801,1885,epoch_ms,529119640,1
+2026-11-23T15:27:07.659000+00:00,web_url,https://10.0.0.11:3001/resources/873f79028333f5d3ea75dbbadfcaa7285ae621d3/icon.png00pJ,low,1603,1689,epoch_ms,529119836,1
+2026-11-23T15:27:07.659000+00:00,web_url,https://10.0.0.11:3001/resources/aa49ebb0e65d3f66b26d0489ea5bc9155087fe6f/icon_component_80.pngzHI,low,1495,1593,epoch_ms,529119932,1
+2026-11-23T15:27:07.659000+00:00,web_url,https://10.0.0.11:3001/resources/873f79028333f5d3ea75dbbadfcaa7285ae621d3/icon.pngD,low,1402,1485,epoch_ms,529120040,1
+2026-11-23T15:27:07.659000+00:00,web_url,https://10.0.0.11:3001/resources/ad7faaad084d325c02277b885edc3a7bb83488a3/icon_scart_80.pngp,low,1297,1389,epoch_ms,529120136,1
+2026-11-23T15:27:07.659000+00:00,web_url,https://10.0.0.11:3001/resources/873f79028333f5d3ea75dbbadfcaa7285ae621d3/icon.pnge_,low,1201,1285,epoch_ms,529120240,1
+2026-11-23T15:27:07.659000+00:00,web_url,https://10.0.0.11:3001/resources/873f79028333f5d3ea75dbbadfcaa7285ae621d3/icon.pngftl9,low,1103,1189,epoch_ms,529120336,1
+2026-11-23T15:27:16+00:00,web_url,https://images-0.rakuten.tv/storage/global-movie/translation/artwork/05b7f521-8bfd-494f-90b4-8be117a44dde/variants/daedc15b81fef7ac8960e3430b6b1d787fc39d3e6ef2514517eb0bad391452f0-width179-height250.jpeg,high,37,240,http_date,1193705500,1
+2026-11-23T15:31:19+00:00,web_url,https://NL.nextlgsdp.com/apps/10.0.0/app/install?id=youtube.leanback.v4&bin_id=0&version=0.0.22,medium,189,284,http_date,1608561592,1
+2026-11-23T15:31:19+00:00,web_url,https://eic-ngfts.tv.wiselg.com/gfts/v1/gftsDownload.lge?biz_code=SPORT&func_code=SPORT_GN_IMG&file_path=/sport/gn/gn_img/GSGZZTM000031W1.png,medium,870,-899,http_date,1608562775,1
+2026-11-23T15:31:19+00:00,web_url,https://eic-ngfts.tv.wiselg.com/gfts/v1/gftsDownload.lge?biz_code=SPORT&func_code=SPORT_GN_IMG&file_path=/sport/gn/gn_img/GSGZZTM000004CV.png,low,1255,-1284,http_date,1608563160,1
+2026-11-23T15:31:29+00:00,web_url,https://10.0.0.11:3001/resources/7702ab2aee251eeb3ef671c5b9fdd7e561ade7ca/SMALL_APP_ICON.png,low,1529,1621,epoch_s,774836266,1
+2026-11-23T15:31:29+00:00,web_url,https://10.0.0.11:3001/resources/d2dcb98d1325008bab66111e4f7198c88ceb3eb7/icon80.png,high,106,-116,epoch_s,774838003,2
+2026-11-23T15:31:29+00:00,app_id,com.webos.app.home,medium,255,-265,epoch_s,912898280,1
+2026-11-23T15:31:29+00:00,app_id,com.webos.app.voiceweb,medium,349,-359,epoch_s,912898374,1
+2026-11-23T15:33:03+00:00,ssdp_device,WebOS/1.5 UPnP/1.0 webOSTV/1.0,high,149,187,http_date,1047096173,1
+2026-11-23T15:33:03+00:00,ssdp_device,uuid:df5f98d4-0aa4-4ffb-8917-e914444615bc::urn:dial-multiscreen-org:service:dial:1,high,53,140,http_date,1047096220,1
+2026-11-23T15:39:05+00:00,app_launch,com.webos.app.tvuserguide,medium,231,-241,epoch_s,1372641617,1
+2026-11-23T15:41:00+00:00,app_install,"appinstalld.internal"",""database.internal"",""networking.internal"",""private"",""security"",""settings"",""system.debug"",""tv.management"",""signals.all"",""luna.internal.public"",""signals.all.subscribe"",""signals.register""]",medium,308,-318,epoch_s,838794326,1
+2026-11-23T15:41:02+00:00,web_url,http://policy.camerfirma.com,medium,234,-263,http_date,1423831578,1
+2026-11-23T15:41:02+00:00,web_url,http://www.betrusted.com/products_services/index.html0A,medium,587,-616,http_date,1779612484,1
+2026-11-23T15:41:02+00:00,web_url,http://www.betrusted.com/products_services/index.html,medium,654,-683,http_date,1779612551,1
+2026-11-23T15:42:32+00:00,app_id,com.webos.chromecast-settings,medium,799,-809,epoch_s,1127601702,1
+2026-11-23T15:42:32+00:00,app_id,com.webos.app.home,medium,935,-945,epoch_s,1127601838,1
+2026-11-23T15:42:35+00:00,app_id,com.webos.app.home,medium,255,-265,epoch_s,866832174,3
+2026-11-23T15:42:35+00:00,json_query,Game of Thrones,medium,714,741,epoch_s,1102161419,2
+2026-11-23T15:42:35+00:00,app_launch,com.lge.meta.crawler.max.MaxCrawler_NL,low,1200,-1210,epoch_s,1102163398,1
+2026-11-23T15:42:35+00:00,web_url,http://ngfts.lge.c,medium,854,-864,epoch_s,1109730262,1
+2026-11-23T15:45:43+00:00,web_url,http://crl.xrampsecurity.com/XGCA.crl,medium,502,539,http_date,1403977962,1
+2026-11-23T15:45:43+00:00,web_url,http://ocsp.r2m04.amazontrust.com06,low,1310,-1339,http_date,1766399304,1
+2026-11-23T15:45:43+00:00,web_url,http://crt.r2m04.amazontrust.com/r2m04.cer,low,1357,-1386,http_date,1766399351,1
+2026-11-23T15:47:30+00:00,yt_video_param,5bdWsDvo3Rw,high,7,-17,epoch_s,110328026,20
+2026-11-23T15:47:30+00:00,app_install,"appInstallData"":""CJXAkdgGEMn2gBMQyvuAExCW_dIcEMGP0BwQ3orTHBC2pNEcEL22rgUQm9nRHBCc5dIcEPHG0hwQ3K3SHBCN5NEcEKuW0xwQ6YzTHBDkt9EcELjkzhwQ2vfOHBCHrM4cEKak0xwQ04rTHBCfz4ATEMzfrgUQnaHTHBDxntMcEN68zhwQr_DSHBDw3tEcEIHNzh",high,112,-122,epoch_s,289133863,12
+2026-11-23T15:47:30+00:00,web_url,https://translate.google.com,low,1054,-1064,epoch_s,582433425,1
+2026-11-23T15:47:30+00:00,web_url,https://feedback-pa.clients6.google.com,low,1085,-1095,epoch_s,582433456,1
+2026-11-23T15:47:30+00:00,web_url,https://scone-pa.clients6.google.com,low,1127,-1137,epoch_s,582433498,1
+2026-11-23T15:47:30+00:00,web_url,https://inputtools.google.com,low,1166,-1176,epoch_s,582433537,1
+2026-11-23T15:47:30+00:00,web_url,https://clients1.google.com,low,1198,-1208,epoch_s,582433569,1
+2026-11-23T15:47:30+00:00,web_url,https://clients2.google.com,low,1228,-1238,epoch_s,582433599,1
+2026-11-23T15:47:30+00:00,web_url,https://support.google.com,low,1258,-1268,epoch_s,582433629,1
+2026-11-23T15:47:30+00:00,web_url,https://myaccount.google.c%,low,1287,-1297,epoch_s,582433658,1
+2026-11-23T15:47:30+00:00,web_url,https://www.marktplaats.n,medium,785,810,epoch_s,626278375,1
+2026-11-23T15:47:30+00:00,app_install,appInstallData,medium,177,-187,epoch_s,692660468,1
+2026-11-23T15:47:30+00:00,app_install,AppInstallD/NL_APP_INSTALLED,medium,427,455,epoch_s,733011848,1
+2026-11-23T15:47:30+00:00,app_install,AppInstallD/NL_APP_INSTALL_FAILED,medium,342,375,epoch_s,733011928,1
+2026-11-23T15:47:30+00:00,app_install,"appInstallData"":""CJXAkdgGEMn2gBMQyvuAExCW_",high,112,-122,epoch_s,835866582,1
+2026-11-23T15:47:30+00:00,app_id,com.webos.app.homeconnect,low,1038,-1048,epoch_s,997879849,2
+2026-11-23T15:47:30+00:00,app_id,com.webos.app.livetv,low,1194,-1204,epoch_s,997880005,1
+2026-11-23T15:47:30+00:00,web_url,http://i.pki.goog/we2.crt0,low,1186,-1196,epoch_s,1093473685,1
+2026-11-23T15:47:30+00:00,web_url,http://c.pki.goog/we2/dTM3-0hpWfE.crl0,low,1557,-1567,epoch_s,1093474056,1
+2026-11-23T15:47:30+00:00,dial,YouTube: ,medium,775,797,epoch_s,1338984603,1
+2026-11-23T15:47:30+00:00,app_install,"appInstallData"":""CJXAkdgGEMn2gBMQyvuAExCW_dIcEMGP0BwQ3orTHBC2pNEcEL22rgUQm9nRHBCc5dIcEPHG0hwQ3K3SHBCN5NEcEKuW0xwQ6YzTHBDkt9EcELjk",high,112,-122,epoch_s,1397837695,1
+2026-11-23T15:47:30+00:00,yt_video_param,t4r0rCkGMsI,high,7,-17,epoch_s,1553016794,1
+2026-11-23T15:47:30+00:00,yt_video_param,iADsKq6O4oc,high,7,-17,epoch_s,1700245242,1
+2026-11-23T15:47:30+00:00,http_origin,https://www.youtube.com,low,1064,1094,epoch_s,1777782907,1
+2026-11-23T15:47:30+00:00,ssdp_device,Video Stats Server,medium,969,994,epoch_s,1777783007,1
+2026-11-23T15:47:32.713000+00:00,dial,YouTube: ,high,129,-142,epoch_ms,863585993,7
+2026-11-23T15:47:32.713000+00:00,dial,YouTube: testYWRkaXR=c0ef1ca&brand=LG&model=43UA75006LA.AEUF6JP&yumi=<128 chars omitted>&oisi=<92 chars omitted>&oisiTimestamp=1795448852713&passiveSessionId=f113c14f-2fee-420b-aed6-b70fc2c5f10d,high,0,0,in-URL timestamp,137692002,16
+2026-11-23T15:47:32.713000+00:00,http_origin,https://www.youtube.com,high,112,-125,epoch_ms,137692451,2
+2026-11-23T15:47:32.713000+00:00,http_agent,Mozilla/5.0 (webOS.TV-2025) Cobalt/25.lts.40.1035033-gold (unlike Gecko) v8/8.8.278.17-jit gles Evergreen/5.40.2 Evergreen-Full Evergreen-Compressed S,high,145,-158,epoch_ms,137692484,2
+2026-11-23T15:47:32.713000+00:00,http_host,localhost,high,64,-77,epoch_ms,137692403,2
+2026-11-23T15:47:32.713000+00:00,dial,YouTube: testYWRkaXR=c0ef1ca&brand=LG&model=43UA75006LA.AEUF6JP&yumi=<128 chars omitted>&oisi=<92 chars omitted>&oisiTimestamp=1795448852713&passiveSessionId=f113c14f-2fee-420b-aed6-b70fc2c5f10d°,high,0,0,in-URL timestamp,534152169,1
+2026-11-23T15:47:32.713000+00:00,web_url,http://crl.verisign.com/pca3-g5.crl,medium,687,722,epoch_ms,530210280,1
+2026-11-23T15:47:32.713000+00:00,dial,YouTube: testYWRkaXR=c0ef1ca&brand=LG&model=43UA75006LA.AEUF[...]l-rSs4-ib1R_Pesl&oisiTimestamp=1795448852713&passiveSessionId=f113c14f-2fee-420b-aed6-b70fc2c5f10d,high,0,0,in-URL timestamp,665703162,2
+2026-11-23T15:47:32.713000+00:00,dial,YouTube: testYWRkaXR=c0ef1ca&brand=LG&model=43UA75006LA.AEUF6JP&yum=,medium,243,324,epoch_ms,777936271,1
+2026-11-23T15:47:32.713000+00:00,dial,YouTube: testYWRkaXR=c0ef1ca&brand=LG&model=43UA75006LA.AEUF6JP&yumi=<128 chars omitted>&oisi=<92 chars omitted>&oisiTimestamp=1795448852713&passiveSessionId=<43 chars omitted>,high,0,0,in-URL timestamp,863585527,1
+2026-11-23T15:47:32.713000+00:00,dial,YouTube: testYWRkaXR=c0ef1ca&brand=LG&model=43UA75006LA.AEUF6JP&yumi=<128 chars omitted>&oisi=<92 chars omitted>&oisiTimestamp=1795448852713&passiveSessionId=<42 chars omitted>,high,0,0,in-URL timestamp,863586575,1
+2026-11-23T15:47:32.713000+00:00,app_install,"appinstalld.internal"",""system.debug"",""signals.all"",""luna.internal.public"",""signals.all.subscribe"",""signals.register""]",low,1118,1235,epoch_ms,840553050,1
+2026-11-23T15:47:32.713000+00:00,web_url,http://crl.securetrust.com/SGCA.crl,low,1568,-1581,epoch_ms,1228191890,1
+2026-11-23T15:47:32.713000+00:00,dial,YouTube: testYWRkaXR=c0ef1ca&brand=LG&model=43UA75006LA.AEUF6JP&yumi=<128 chars omitted>&oisi=<92 chars omitted>&oisiTimestamp=1795448852713&passiveSessionId=f113c14f-2fee-420b-aed6-b70fc2c5f10d),high,0,0,in-URL timestamp,1291584869,1
+2026-11-23T15:47:32.713000+00:00,http_host,10.0.0.11,medium,763,779,epoch_ms,1342469343,1
+2026-11-23T15:47:32.713000+00:00,web_url,http://crl.securetrust.com/STCA.crl0,medium,989,-1002,epoch_ms,1495321623,1
+2026-11-23T15:47:40+00:00,app_id,org.webosbrew.hbchannel.service,medium,613,-623,epoch_s,581109398,1
+2026-11-23T15:47:55+00:00,ssdp_device,Video Stats Server,medium,168,-197,http_date,997877581,1
+2026-11-23T15:47:56+00:00,app_id,com.webos.app.homeconnect,medium,998,-1008,epoch_s,696687801,1
+2026-11-23T15:47:57+00:00,http_origin,https://www.youtube.com,medium,158,-187,http_date,687742699,1
+2026-11-23T15:47:57+00:00,ssdp_device,Video Stats Server,medium,258,-287,http_date,687742799,1
+2026-11-23T15:48:04+00:00,web_url,http://crl.r2m04.amazontrust.com/r2m04.crl,low,1400,-1429,http_date,1406696898,1
+2026-11-23T15:49:59+00:00,web_url,https://csp.withgoogle.com/csp/report-to/youtube,high,115,163,http_date,1611418941,1
+2026-11-23T15:50:42+00:00,ssid,SNElab,low,1214,1229,epoch_s,1399575239,1
+2026-11-23T15:51:16.465369+00:00,web_url,https://github.githubassets.com/,medium,728,760,iso_naive(tz unknown),554111904,1
+2026-11-23T15:51:57+00:00,web_url,https://csp.withgoogle.com/csp/report-to/youtube,high,115,163,http_date,1340187605,1
+2026-11-23T15:52:19+00:00,web_url,http://10.0.0.10:8080/index.html?script=autoroot.sh&files=package.json;main.js;payload.py&fake-service-path=/usr/palm/services/com.palm.service.devmode,low,1502,1653,http_date,592781944,1
+2026-11-23T15:52:19+00:00,web_url,https://10.0.0.11:3001,low,1274,1296,http_date,592782301,1
+2026-11-23T15:52:19+00:00,ssdp_device,production,low,1684,-1713,http_date,1411534374,1
+2026-11-23T15:52:19+00:00,web_url,https://eic-ngfts.tv.wiselg.com/gfts/v1/gftsDownload.lge?biz_code=SPORT&func_code=SPORT_GN_IMG&file_path=/sport/gn/gn_img/GSGZZTM000033ZM.png,low,2002,-2031,http_date,1411534692,1
+2026-11-23T15:53:05+00:00,web_url,https://10.0.0.11:3001,low,1910,1932,http_date,966199353,1
+2026-11-23T15:53:09+00:00,ssdp_device,uuid:2fe9ec60-8b4e-4eab-bccf-44702181e663::upnp:rootdevice,high,29,92,http_date,1341407426,2
+2026-11-23T15:53:09+00:00,ssdp_device,http://192.168.1.242:1135/,high,31,-60,http_date,1386353769,2
+2026-11-23T15:53:09+00:00,ssdp_device,WebOS/4.1.0 UPnP/1.0,high,98,-127,http_date,1386353836,2
+2026-11-23T15:53:09+00:00,ssdp_device,uuid:6d29079e-b03b-357d-2635-3,high,55,92,http_date,1386353353,1
+2026-11-23T15:53:09+00:00,ssdp_device,WebOS/4.A,high,106,-135,http_date,1386353580,1
+2026-11-23T15:53:09+00:00,ssdp_device,uuid:6d29079e-b03b-357d-2635-32b489ebcbfc::upnp:rootdevice,high,29,92,http_date,1386353617,2
+2026-11-23T15:53:09+00:00,web_url,http://10.0.0.10:8080/index.html?script=autoroot.sh&files=package.json;main.js;payload.py&fake-service-path=/usr/palm/services/com.palm.service.devm,high,77,225,http_date,1344300860,1
+2026-11-23T15:53:09+00:00,web_url,http://192.168.1.242:1135/,high,41,-70,http_date,1386353779,2
+2026-11-23T15:53:09+00:00,ssdp_device,http://192.168.1.242:1801/,high,54,-83,http_date,1788851224,1
+2026-11-23T15:53:09+00:00,web_url,http://192.168.1.242:1801/,high,64,-93,http_date,1788851234,1
+2026-11-23T15:53:11+00:00,ssdp_device,"Linux/i686 UPnP/1,0 DLNADOC/1.50 LGE WebOS TV/Version 0.9",high,101,166,http_date,1788851291,1
+2026-11-23T15:53:11+00:00,ssdp_device,uuid:10bcff35-b468-b0ba-4675-01426be3e54f::upnp:rootdevice,high,29,92,http_date,1788851365,1
+2026-11-23T15:53:12+00:00,ssdp_device,WebOS/4.0.0 UPnP/1.0,medium,330,358,http_date,1078104092,1
+2026-11-23T15:53:12+00:00,ssdp_device,uuid:2fe9ec60-8b4e-4eab-bccf-44702`,medium,281,321,http_date,1078104129,1
+2026-11-23T15:53:12+00:00,ssdp_device,http://145.100.102.89:1801/,medium,197,234,http_date,1078104216,1
+2026-11-23T15:53:12+00:00,ssdp_device,"Linux/i686 UPnP/1,0 DLNADOC/1.50 LGE WebOS TV/Version 0.9",high,101,166,http_date,1078104284,1
+2026-11-23T15:53:12+00:00,ssdp_device,uuid:10bcff35-b468-b0ba-4675-01426be3e54f::upnp:rootdevice,high,29,92,http_date,1078104358,1
+2026-11-23T15:53:12+00:00,web_url,http://145.100.102.89:1801/,medium,197,224,http_date,1078104226,1
+2026-11-23T15:53:12+00:00,http_agent,Chromium/156.0.8078.80 Mac OS X,medium,276,319,http_date,1326145779,1
+2026-11-23T15:53:12+00:00,ssdp_device,uuid:df5f98d4-0aa4-4ffb-8917-e914444615bc::urn:dial-multiscreen-org:service:dial:1,medium,171,-200,http_date,1341407896,2
+2026-11-23T15:53:12+00:00,ssdp_device,uuid:LGTV20254=41012404826::urn:schemas-upnp-org:device:mdxdevice:1,medium,157,-186,http_date,1326146284,1
+2026-11-23T15:53:12+00:00,ssdp_device,uuid:10bcff35-b468-b0ba-4675-01426be3e54f,medium,438,-467,http_date,1341408163,1
+2026-11-23T15:53:12+00:00,http_host,239.255.255.250,medium,400,422,http_date,1326145676,1
+2026-11-23T15:53:12+00:00,ssdp_device,WebOS/1.5 UPnP/1.0 webOSTV/1.0,high,101,139,http_date,1511305443,1
+2026-11-23T15:53:12+00:00,ssdp_device,uuid:df5f98d4-0aa4-4ffb-8917-e914444615bc::upnp:rootdevice,high,29,92,http_date,1511305490,1
+2026-11-23T15:53:12+00:00,web_url,http://192.168.1.242:1368/,high,111,-140,http_date,1511305722,1
+2026-11-23T15:53:12+00:00,web_url,http://145.100.102.89:1135/,medium,397,424,http_date,1571188136,1
+2026-11-23T15:53:12+00:00,ssdp_device,uuid:2fe9ec60-8b4e-4eab-bccf-44702181e663::upnp:rootdevice,high,29,92,http_date,1788850808,1
+2026-11-23T15:53:15+00:00,app_id,com.webos.app.home,medium,372,-382,epoch_s,1573174111,4
+2026-11-23T15:53:15+00:00,app_id,com.palm.app.settings,medium,478,-488,epoch_s,1573174217,3
+2026-11-23T15:53:15+00:00,app_id,com.webos.app.firstuse-overlay,medium,792,832,epoch_s,1573172897,1
+2026-11-23T15:53:16+00:00,web_url,https://10.0.0.11:3001,medium,578,-607,http_date,1693425564,1
+2026-11-23T15:53:21+00:00,web_url,https://play.itunes.apple.com/WebObjects/MZPlay.woa/wa/fpsRequest,low,1822,-1851,http_date,837490000,1
+2026-11-23T15:53:48+00:00,ssdp_device,gvs 1.0,high,130,-159,http_date,687619317,8
+2026-11-23T15:53:51.358428+00:00,web_url,https://images-0.rakuten.tv/storage/global-movie/translation/artwork/05b7f521-8bfd-494f-90b4-8be117a44dde/variants/daedc15b81fef7ac8960e3430b6b1d787fc39d3e6ef2514517eb0bad391452f0-width386-height540.jpeg,low,1539,-1566,iso,736695780,1
+2026-11-23T15:53:51.434060+00:00,hdmi_device,Ml9TKpcIxvs,medium,336,-363,iso,842039510,1
+2026-11-23T15:53:51.444835+00:00,ssid,SNElab,low,1337,-1364,iso,557315299,1
+2026-11-23T15:53:54+00:00,yt_video,5bdWsDvo3Rw,low,1652,-1662,epoch_s,684084846,1
+2026-11-23T15:53:55+00:00,ssdp_device,":SetupResponse GET request from 192.168.1.229:58229 for ""http://192.168.1.242:1368/""",medium,244,335,http_date,1175940512,1
+2026-11-23T15:53:55+00:00,web_url,http://192.168.1.242:1368/,medium,245,271,http_date,1175940576,1
+2026-11-23T15:53:55+00:00,web_url,http://192.168.1.242:36866/apps,high,68,-97,http_date,1175940944,1
+2026-11-23T15:54:01.905000+00:00,yt_video,5bdWsDvo3Rw,high,22,-35,epoch_ms,591274978,6
+2026-11-23T15:54:02+00:00,ssdp_device,Video Stats Server,medium,168,-197,http_date,728253285,1
+2026-11-23T15:54:03+00:00,ssdp_device,gvs 1.0,low,1251,-1280,http_date,748578909,1
+2026-11-23T15:54:03+00:00,web_url,http://oauth.net/grant_type/device/1.0,low,1253,1291,http_date,823116514,1
+2026-11-23T15:54:04+00:00,web_url,https://csp.withgoogle.com/csp/report-to/youtube,high,53,101,http_date,1056725101,2
+2026-11-23T15:54:05+00:00,ssdp_device,scaffolding on HTTPServer2,high,1,-30,http_date,913692864,1
+2026-11-23T15:54:06+00:00,ssdp_device,scaffolding on HTTPServer2,medium,221,-250,http_date,1770454442,1
+2026-11-23T15:54:11+00:00,http_origin,https://www.youtube.com,medium,158,-187,http_date,1777785163,1
+2026-11-23T15:54:11+00:00,ssdp_device,Video Stats Server,medium,258,-287,http_date,1777785263,1
+2026-11-23T15:54:13+00:00,ssid,SNElab,medium,698,-727,http_date,1480199389,1
+2026-11-23T15:54:13+00:00,http_origin,https://www.youtube.com,high,133,163,http_date,1480198499,1
+2026-11-23T15:54:13+00:00,ssdp_device,gvs 1.0,high,98,-127,http_date,1480198789,1
+2026-11-23T15:54:26+00:00,ssdp_device,scaffolding on HTTPServer2,high,123,-152,http_date,1052589701,1
+2026-11-23T15:54:26+00:00,ssdp_device,gvs 1.0,high,108,-137,http_date,1177026122,4
+2026-11-23T15:54:26+00:00,http_origin,https://www.youtube.com,medium,262,-291,http_date,1318153192,2
+2026-11-23T15:54:27+00:00,ssdp_device,WebOS/1.5 UPnP/1.0 webOSTV/1.0,high,149,187,http_date,1511305779,3
+2026-11-23T15:54:27+00:00,ssdp_device,uuid:df5f98d4-0aa4-4ffb-8917-e914444615bc::urn:dial-multiscreen-org:service:dial:1,high,53,140,http_date,1511305826,3
+2026-11-23T15:54:27+00:00,http_agent,"Spotify/131002586 OSX/0 (MacBookPro16,1)",low,1284,-1313,http_date,1766095936,1
+2026-11-23T15:54:27+00:00,ssdp_device,http://192.168.1.242:1368/,medium,218,254,http_date,1766093849,2
+2026-11-23T15:54:27+00:00,web_url,http://192.168.1.242:1368/,medium,218,244,http_date,1766093859,2
+2026-11-23T15:54:27+00:00,web_url,http://10.0.0.11:1801/,medium,972,-1001,http_date,1766095624,1
+2026-11-23T15:54:28+00:00,ssdp_device,http://192.168.1.242:1368/,medium,226,262,http_date,1223991865,3
+2026-11-23T15:54:28+00:00,ssdp_device,WebOS/1.5 UPnP/1.0 webOSTV/1.0,high,2,-31,http_date,1223992158,4
+2026-11-23T15:54:28+00:00,web_url,http://192.168.1.242:1368/,high,28,-57,http_date,1438021752,5
+2026-11-23T15:54:28+00:00,web_url,http://192.168.1.242:36866/apps,high,122,-151,http_date,1223992414,2
+2026-11-23T15:54:28+00:00,ssdp_device,":SetupResponse GET request from 192.168.1.229:58237 for ""http://192.168.1.242:1368/""",medium,292,383,http_date,1438021312,1
+2026-11-23T15:54:28+00:00,web_url,http://192.168.1.242,high,20,40,http_date,1438022624,1
+2026-11-23T15:54:29+00:00,ssdp_device,http://192.168.1.242:1368/,medium,218,254,http_date,1223993384,3
+2026-11-23T15:54:29+00:00,ssdp_device,WebOS/1.5 UPnP/1.0 webOSTV/1.0,high,149,187,http_date,1223993451,3
+2026-11-23T15:54:29+00:00,ssdp_device,uuid:df5f98d4-0aa4-4ffb-8917-e914444615bc::urn:dial-multiscreen-org:service:dial:1,high,53,140,http_date,1223993498,4
+2026-11-23T15:54:29+00:00,ssdp_device,http://10.0.0.11:1646/,low,1557,-1586,http_date,1223995224,1
+2026-11-23T15:54:29+00:00,ssdp_device,WebOS/4.0ø,low,1620,-1649,http_date,1223995287,1
+2026-11-23T15:54:29+00:00,ssdp_device,http://145.100.102.89:1646/,low,1685,-1714,http_date,1223995352,1
+2026-11-23T15:54:29+00:00,web_url,http://192.168.1.242:1368/,medium,218,244,http_date,1223993394,3
+2026-11-23T15:54:29+00:00,web_url,http://10.0.0.11:1646/,low,1567,-1596,http_date,1223995234,1
+2026-11-23T15:54:29+00:00,web_url,http://145.100.102.89:1646/,low,1695,-1724,http_date,1223995362,1
+2026-11-23T15:54:29+00:00,ssdp_device,:54:,high,73,87,http_date,1376963825,1
+2026-11-23T15:54:29+00:00,web_url,http://192.168.1.242:36866/apps,high,41,72,http_date,1376963648,1
+2026-11-23T15:54:29+00:00,app_id,com.webos.app.homeconnect,low,1151,-1180,http_date,1438024627,1
+2026-11-23T15:54:30+00:00,app_id,com.webos.app.livetv,low,1028,1058,http_date,541441318,1
+2026-11-23T15:54:30+00:00,http_origin,https://www.youtube.com,medium,262,-291,http_date,1123941808,2
+2026-11-23T15:54:30+00:00,ssdp_device,gvs 1.0,high,108,-137,http_date,1758482778,11
+2026-11-23T15:54:31+00:00,ssdp_device,scaffolding on HTTPServer2,medium,206,-235,http_date,711769037,2
+2026-11-23T15:54:35+00:00,ssdp_device,cloudflare,high,49,-78,http_date,1047317561,1
+2026-11-23T15:54:36+00:00,ssdp_device,scaffolding on HTTPServer2,medium,177,211,http_date,662388474,3
+2026-11-23T15:54:36+00:00,http_origin,https://www.youtube.com,medium,262,-291,http_date,1367118984,2
+2026-11-23T15:54:36+00:00,ssdp_device,gvs 1.0,high,108,-137,http_date,1370448946,11
+2026-11-23T15:54:36+00:00,http_host,rr2---sn-u15hn5-5h.googlevideo.com,low,1918,-1947,http_date,1370450756,1
+2026-11-23T15:54:36.261000+00:00,yt_video,5bdWsDvo3Rw,medium,151,-164,epoch_ms,728637877,4
+2026-11-23T15:54:36.261000+00:00,web_url,http://i.pki.goog/we2.crt0,low,1938,-1951,epoch_ms,1365704008,1
+2026-11-23T15:54:37+00:00,ssdp_device,gvs 1.0,high,7,22,http_date,586982910,2
+2026-11-23T15:54:37+00:00,http_origin,https://www.youtube.com,medium,158,-187,http_date,1210715275,7
+2026-11-23T15:54:37+00:00,ssdp_device,Video Stats Server,medium,187,213,http_date,1020454972,7
+2026-11-23T15:54:37.204000+00:00,app_install,"appInstallData"":""CJXAkdgGEMn2gBMQyvuAExCW_dIcEMGP0BwQ3orTHBC2pNEcEL22rgUQm9nRHBCc5dIcEPHG0hwQ3K3SHBCN5NEcEKuW0xwQ6YzTHBDkt9EcELjkzhwQ2vfOHBCHrM4cEKak0xwQ04rTHBCfz4ATEMzfrgUQnaHTHBDxntMcEN68zhwQr_DSHBDw3tEcEIHNzh",low,1908,2119,epoch_ms,1601527814,1
+2026-11-23T15:54:38+00:00,ssdp_device,scaffolding on HTTPServer2,high,1,-30,http_date,584417232,6
+2026-11-23T15:54:40+00:00,web_url,https://nl.ad.lgsmartad.com/rest/http/v1.0/clk?an=LGE&lgt=CLK&dp=1&rt=0&asi=27053&cai=7449&coi=149&ih=2&ali=2513,low,1859,1971,http_date,735597456,1
+2026-11-23T15:54:40+00:00,web_url,https://he-eu-ai.lgthinq.com:443,medium,771,-800,http_date,1618033876,1
+2026-11-23T15:54:52+00:00,http_origin,https://www.youtube.com,high,7,38,http_date,530366778,4
+2026-11-23T15:54:52+00:00,ssdp_device,gvs 1.0,medium,850,865,http_date,1040781631,7
+2026-11-23T15:55:08+00:00,web_url,http://10.0.0.11:1801/,medium,972,-1001,http_date,920732664,1
+2026-11-23T15:55:08+00:00,ssdp_device,http://192.168.1.242:1801/,high,133,-162,http_date,1739476649,1
+2026-11-23T15:55:08+00:00,web_url,http://192.168.1.242:1801/,high,143,-172,http_date,1739476659,1
+2026-11-23T15:55:15+00:00,app_id,com.webos.app.home,medium,549,577,epoch_s,581107849,1
+2026-11-23T15:55:55+00:00,ssdp_device,.xÐ,high,2,-31,http_date,1175593030,1
+2026-11-23T15:55:55+00:00,web_url,http://192.168.1.242,high,20,40,http_date,1435997488,1
+2026-11-23T15:55:55+00:00,web_url,http://192.168.1.242:36866/apps,high,115,-144,http_date,1435997672,1
+2026-11-23T15:55:55+00:00,http_agent,"Spotify/131002586 OSX/0 (MacBookPro16,1)",medium,163,-192,http_date,1483698056,1
+2026-11-23T15:55:55+00:00,ssdp_device,WebOS/1.5 UPnP/1.0 webOSTV/1.0,high,2,-31,http_date,1569337278,4
+2026-11-23T15:55:55+00:00,ssdp_device,uuid:df5f98d4-0aa4-4ffb-8917-e914444615bc::urn:dial-multiscreen-org:service:dial:1,high,53,140,http_date,1483695243,2
+2026-11-23T15:55:55+00:00,ssdp_device,http://192.168.1.242:1368/,high,93,-122,http_date,1483695505,2
+2026-11-23T15:55:55+00:00,ssdp_device,uuida,medium,207,-236,http_date,1483695619,1
+2026-11-23T15:55:55+00:00,http_host,192.168.1.242,high,136,-165,http_date,1483698029,1
+2026-11-23T15:55:55+00:00,web_url,http://192.168.1.242:1368/,high,103,-132,http_date,1483695515,2
+2026-11-23T15:55:55+00:00,http_agent,aa4-4ffb-8917-e914444615bc/control.xml</contr ,medium,622,681,http_date,1569333439,1
+2026-11-23T15:55:55+00:00,http_agent,Linux/5.4.268-294.15.paparoa.4 UPnP/1.0 LGE WebOS TV LGE_DLNA_SDK/1.6.0/33.22.65 DLNADOC/1.50,medium,176,281,http_date,1569333839,2
+2026-11-23T15:55:55+00:00,http_host,239.255.255.250,high,75,97,http_date,1569334023,1
+2026-11-23T15:55:55+00:00,web_url,http://192.168.1.242:1801/,medium,766,792,http_date,1569333328,1
+2026-11-23T15:55:55+00:00,web_url,http://192.168.1.242:1135/,medium,157,-186,http_date,1569334306,1
+2026-11-23T15:56:13+00:00,ssdp_device,istio-envoy,high,113,132,http_date,1038424898,6
+2026-11-23T15:56:13+00:00,web_url,http://crl.comodoca.com/COMODOCertificationAuthority.c,medium,375,-404,http_date,1038425434,1
+2026-11-23T15:56:13+00:00,web_url,http://www.cert.fnmt.es/dpcs/,medium,975,-1004,http_date,1038426034,1
+2026-11-23T15:56:13+00:00,web_url,http://crl.xrampsecurity.com/XGCA.crl0,low,1762,-1791,http_date,1762612013,1
+2026-11-23T15:56:13.541000+00:00,web_url,https://ngfts.tv.wiselg.com/gfts/v1/gftsDownload.lge?biz_code=SVCSH&func_code=SVCSH_ASSET&file_path=/svcsh/svcsh_asset/54564_8ballpool.png,high,120,-133,epoch_ms,1635316420,2
+2026-11-23T15:56:13.541000+00:00,web_url,https://ngfts.tv.wiselg.com/gfts/v1/gftsDownload.lge?biz_code=SVCSH&func_code=SVCSH_ASSET&file_path=/appstore/app/icon/20261006/39352331.png,medium,520,-533,epoch_ms,1635316820,1
+2026-11-23T15:56:13.541000+00:00,web_url,https://ngfts.tv.wiselg.com/gfts/v1/gftsDownload.lge?biz_code=SVCSH&func_code=SVCSH_ASSET&file_path=/svcsh/svcsh_asset/nl_life,medium,776,-789,epoch_ms,1635317076,2
+2026-11-23T15:56:13.541000+00:00,web_url,https://ngfts.tv.wiselg.com/gfts/v1/gftsDownload.lge?biz_code=SVCSH&func_code=SVCSH_ASSET&file_path=/svcsh/svcsh_asset/54564_lg,low,1245,-1258,epoch_ms,1635317545,2
+2026-11-23T15:56:13.541000+00:00,web_url,https://ngfts.tv.wiselg.com/gfts/v1/gftsDownload.lge?biz_code=SVCSH&func_code=SVCSH_ASSET&file_path=/appstore/app/icon/20251219/38716577.png,low,1659,-1672,epoch_ms,1635317959,1
+2026-11-23T15:56:13.541000+00:00,web_url,https://ngfts.tv.wiselg.com/gfts/v1/gftsDownload.lge?biz_code=SVCSH&func_code=SVCSH_ASSET&file_path=/svcsh/svcsh_asset/54564_pacman.png,low,1919,-1932,epoch_ms,1635318219,1
+2026-11-23T15:56:14+00:00,http_host,mediaservices.cdn-apple.com,medium,445,-474,http_date,648089714,1
+2026-11-23T15:56:15+00:00,web_url,http://crl.tivuon.tv/crls/arl.crl,medium,538,-567,http_date,1052960338,1
+2026-11-23T15:56:20.148377+00:00,app_launch,com.webos.app.livemenu,high,46,-73,iso,125743177,1
+2026-11-23T15:56:30+00:00,ssdp_device,WebOS/1.5 UPnP/1.0 webOSTV/1.0,high,149,187,http_date,1435997171,3
+2026-11-23T15:56:30+00:00,ssdp_device,uuid:df5f98d4-0aa4-4ffb-8917-e914444615bc::urn:dial-multiscreen-org:service:d»,high,55,140,http_date,1435997218,1
+2026-11-23T15:56:30+00:00,web_url,http://192.168.1.242:1368/,medium,218,244,http_date,1435997114,3
+2026-11-23T15:56:30+00:00,ssdp_device,http://192.168.1.242:1368/,medium,218,254,http_date,1569334745,2
+2026-11-23T15:56:30+00:00,ssdp_device,uuid:df5f98d4-0aa4-4ffb-8917-e914444615bc::urn:dial-multiscreen-org:service:dial:1,high,53,140,http_date,1569334859,2
+2026-11-23T15:56:39.147610+00:00,app_launch,com.webos.app.livemenu,high,46,-73,iso,125743363,1
+2026-11-23T15:56:58.146987+00:00,app_launch,com.webos.app.livemenu,high,46,-73,iso,125743549,1
+2026-11-23T15:57:15.359944+00:00,app_launch,com.palm.app.settings,high,46,-73,iso,125744109,1
+2026-11-23T15:57:23.996258+00:00,app_launch,com.webos.app.firstuse-overlay,high,46,-73,iso,125745968,1
+2026-11-23T15:57:29.155738+00:00,app_launch,com.webos.app.livemenu,high,46,-73,iso,125747056,1
+2026-11-23T15:57:48.160672+00:00,app_launch,com.webos.app.livemenu,high,46,-73,iso,190878089,1
+2026-11-23T15:57:55+00:00,ssdp_device,WebOS/4.0.0 UPnP/1.0,high,58,-87,http_date,1341407389,1
+2026-11-23T15:58:07.148823+00:00,app_launch,com.webos.app.livemenu,high,46,-73,iso,190879364,1
+2026-11-23T15:58:16+00:00,ssdp_device,http://192.168.1.242:1801/,medium,197,233,http_date,1048175025,3
+2026-11-23T15:58:16+00:00,ssdp_device,"Linux/i686 UPnP/1,0 DLNADOC/1.50 LGE WebOS TV/Version 0.9",high,101,166,http_date,1048175092,3
+2026-11-23T15:58:16+00:00,ssdp_device,uuid:10bcff35-b468-b0ba-4675-01426be3e54f::upnp:rootdevice,high,29,92,http_date,1048175166,3
+2026-11-23T15:58:16+00:00,web_url,http://192.168.1.242:1801/,high,94,120,http_date,1581685672,4
+2026-11-23T15:58:17+00:00,ssdp_device,http://10.0.0.11:1368/,high,33,-62,http_date,1234078273,4
+2026-11-23T15:58:17+00:00,ssdp_device,WebOS/1.5 UPnP/1.0 webOSTV/1.0,high,96,-125,http_date,1234078336,4
+2026-11-23T15:58:17+00:00,ssdp_device,uuid:df5f98d4-0aa4-4ffb-8917-e914444615bc::upnp:rootdevice,high,29,92,http_date,1234078119,3
+2026-11-23T15:58:17+00:00,web_url,http://10.0.0.11:1368/,high,43,-72,http_date,1234078283,4
+2026-11-23T15:58:17+00:00,web_url,http://192.168.1.242:36866/apps,medium,613,-642,http_date,1234079117,1
+2026-11-23T15:58:17+00:00,ssdp_device,http://10.0.0.11:1135/,medium,160,192,http_date,1398781665,1
+2026-11-23T15:58:17+00:00,ssdp_device,WebOS/4.1.0 UPnP/1.0,high,101,129,http_date,1398781728,1
+2026-11-23T15:58:17+00:00,ssdp_device,uuid:6d29079e-b03b-357d-2635-32b489ebcbfc::upnp:rootdevice,high,29,92,http_date,1398781765,1
+2026-11-23T15:58:17+00:00,web_url,http://10.0.0.11:1646/,low,1331,1353,http_date,1398780504,1
+2026-11-23T15:58:17+00:00,web_url,http://10.0.0.11:1135/,medium,160,182,http_date,1398781675,1
+2026-11-23T15:58:17+00:00,ssdp_device,http://145.100.102.89:1646/,high,90,-119,http_date,1488796863,4
+2026-11-23T15:58:17+00:00,ssdp_device,WebOS/4.0.0 UPnP/1.0,medium,279,-308,http_date,1488797052,3
+2026-11-23T15:58:17+00:00,ssdp_device,uuid:2fe9ec60-8b4e-4eab-bccf-44702181e663::urn:lge:service:virtualSvc:1,medium,509,-538,http_date,1488797282,1
+2026-11-23T15:58:17+00:00,ssdp_device,uuid:2fe9ec60-8b4,medium,901,-930,http_date,1488797674,1
+2026-11-23T15:58:17+00:00,http_host,239.255.255.250,high,61,-90,http_date,1488796834,4
+2026-11-23T15:58:17+00:00,web_url,http://145.100.102.89:1646/,high,100,-129,http_date,1488796873,4
+2026-11-23T15:58:18+00:00,ssdp_device,http://10.0.0.11:1801/,medium,197,229,http_date,617762137,3
+2026-11-23T15:58:18+00:00,ssdp_device,"Linux/i686 UPnP/1,0 ñ",medium,248,278,http_date,617762088,1
+2026-11-23T15:58:18+00:00,ssdp_device,"Linux/i686 UPnP/1,0 DLNADOC/1.50 LGE WebOS TV/Version 0.9",high,101,166,http_date,617762200,2
+2026-11-23T15:58:18+00:00,ssdp_device,uuid:10bcff35-b468-b0ba-4675-01426be3e54f::upnp:rootdevice,high,29,92,http_date,617762274,4
+2026-11-23T15:58:18+00:00,web_url,http://10.0.0.11:1801/,medium,197,219,http_date,617762147,3
+2026-11-23T15:58:18+00:00,ssdp_device,http://10.0.0.11:1368/,medium,167,-196,http_date,1234077873,1
+2026-11-23T15:58:18+00:00,ssdp_device,WebOS/1.5 UPnP/1.0 webOSTV/1.0,high,130,-159,http_date,1766093652,2
+2026-11-23T15:58:18+00:00,web_url,http://10.0.0.11:1368/,medium,177,-206,http_date,1234077883,2
+2026-11-23T15:58:18+00:00,ssdp_device,:58:,high,150,-179,http_date,1488795305,1
+2026-11-23T15:58:18+00:00,ssdp_device,http://192.168.1.242:1368/,high,63,-92,http_date,1766093585,1
+2026-11-23T15:58:18+00:00,ssdp_device,uuid:df5f98d4-0aa4-4ffb-8917-e914444615bc::urn:dial-multiscreen-org:service:dial:1,medium,177,-206,http_date,1766093699,1
+2026-11-23T15:58:18+00:00,web_url,http://192.168.1.242:1368/,high,73,-102,http_date,1766093595,1
+2026-11-23T15:58:19+00:00,ssdp_device,uuid:10bcff35-b468-b0ba-4675-01426be3e54f::upnp:rootdevice,high,29,92,http_date,966244469,4
+2026-11-23T15:58:19+00:00,ssdp_device,http://192.168.1.242:1368/,medium,170,206,http_date,1581684329,2
+2026-11-23T15:58:19+00:00,ssdp_device,WebOS/1.5 UPnP/1.0 webOSTV/1.0,high,101,139,http_date,1581684396,2
+2026-11-23T15:58:19+00:00,ssdp_device,uuid:df5f98d4-0aa4-4ffb-8917-e914444615bc::upnp:rootdevice,high,29,92,http_date,1581684443,2
+2026-11-23T15:58:19+00:00,ssdp_device,:58:,medium,381,-410,http_date,1581684945,1
+2026-11-23T15:58:19+00:00,ssdp_device,http://192.168.1.242:1801/,medium,493,-522,http_date,1581685057,1
+2026-11-23T15:58:19+00:00,web_url,http://192.168.1.242:1368/,medium,170,196,http_date,1581684339,2
+2026-11-23T15:58:19+00:00,web_url,http://192.168.1.242:1801/,medium,503,-532,http_date,1581685067,1
+2026-11-23T15:58:19+00:00,ssdp_device,"Linux/i686 UPnP/1,0 DLNADOC/1.50 LGE WebOS TV/Version 0.9",high,101,166,http_date,1739476716,1
+2026-11-23T15:58:20+00:00,ssdp_device,http://10.0.0.11:1646/,high,43,-72,http_date,1488794665,7
+2026-11-23T15:58:20+00:00,ssdp_device,WebOS/4.0.0 UPnP/1.0,high,101,129,http_date,557060648,12
+2026-11-23T15:58:20+00:00,ssdp_device,uuid:2fe9ec60-8b4e-4eab-bccf-44702181e663::upnp:rootdevice,high,29,92,http_date,557060685,10
+2026-11-23T15:58:20+00:00,ssdp_device,http://192.168.1.242:1135/,medium,160,196,http_date,578757681,2
+2026-11-23T15:58:20+00:00,ssdp_device,WebOS/4.1.0 UPnP/1.0,high,101,129,http_date,578757748,4
+2026-11-23T15:58:20+00:00,ssdp_device,uuid:6d29079e-b03b-357d-2635-32b489ebcbfc::upnp:rootdevice,high,29,92,http_date,578757785,4
+2026-11-23T15:58:20+00:00,web_url,http://10.0.0.11:1646/,high,53,-82,http_date,1488794675,11
+2026-11-23T15:58:20+00:00,web_url,http://192.168.1.242:1135/,medium,160,186,http_date,578757691,2
+2026-11-23T15:58:20+00:00,ssdp_device,http://10.0.0.11:1135/,medium,284,316,http_date,646879032,1
+2026-11-23T15:58:20+00:00,web_url,http://10.0.0.11:1135/,medium,284,306,http_date,646879042,2
+2026-11-23T15:58:20+00:00,http_agent,Linux/5.4.268-294.15.paparoa.4 UPnP/1.0 LGE WebOS TV LGE_DLNA_SDK/1.6.0/33.22ñJH,low,2042,-2071,http_date,817647527,1
+2026-11-23T15:58:20+00:00,ssdp_device,http://145.100.102.89:1646/,medium,988,1025,http_date,1234076615,2
+2026-11-23T15:58:20+00:00,ssdp_device,uuid:2fe9ec60-8b4e-4eab-bccf-44702181e663::urn:lge:device:tv:1,low,1579,1646,http_date,1234075994,1
+2026-11-23T15:58:20+00:00,ssdp_device,uuid:2fe9ec60-8b4e-4eab-bccf-44702181e663::urn:lge:service:virtualSvc:1,medium,834,910,http_date,1234076730,1
+2026-11-23T15:58:20+00:00,http_host,239.255.255.250,medium,443,465,http_date,1483694439,5
+2026-11-23T15:58:20+00:00,web_url,http://145.100.102.89:1646/,medium,988,1015,http_date,1234076625,2
+2026-11-23T15:58:20+00:00,ssdp_device,"Linux/i686 UPnP/1,0 DLNADOC/1.50 LGE WebOS TV/Version 0.9",high,24,-53,http_date,1571187347,4
+2026-11-23T15:58:20+00:00,http_agent,Linux/5.4.268-294.15.paparoa.4 UPnP/1.0 LGE WebOS TV LGE_DLNA_SDK/1.6.0/33.22.65 DLNADOC/1.50,medium,543,648,http_date,1739475191,4
+2026-11-23T15:58:20+00:00,ssdp_device,http://192.168.1.242:1368/,high,29,-58,http_date,1739475897,7
+2026-11-23T15:58:20+00:00,ssdp_device,/ô&ÇÐ,medium,216,228,http_date,1488794365,1
+2026-11-23T15:58:20+00:00,web_url,http://10.0.0.11:1801/,medium,370,392,http_date,1483694512,2
+2026-11-23T15:58:20+00:00,web_url,http://192.168.1.242:1368/,high,39,-68,http_date,1739475907,9
+2026-11-23T15:58:20+00:00,ssdp_device,WebOS/1.5 UPnP/1.0 webOSTV/1.0,high,96,-125,http_date,1739475964,5
+2026-11-23T15:58:20+00:00,ssdp_device,uuid:df5f98d4-0aa4-4ffb-8917-e914444615bc::upnp:rootdevice,high,29,92,http_date,1571187202,3
+2026-11-23T15:58:21+00:00,ssdp_device,WebOS/4.1.0 UPnP/1.0,high,101,129,http_date,588068004,3
+2026-11-23T15:58:21+00:00,ssdp_device,uuid:6d29079e-b03b-357d-2635-32b489ebcbfc::upnp:rootdevice,high,29,92,http_date,588068041,3
+2026-11-23T15:58:21+00:00,web_url,http://192.168.1.242:1135/,medium,160,186,http_date,588069946,3
+2026-11-23T15:58:21+00:00,ssdp_device,http://192.168.1.242:1135/,medium,154,-183,http_date,1386356511,2
+2026-11-23T15:58:21+00:00,ssdp_device,"Linux/i686 UPnP/1,0 DLNADOC/1.50 LGE WebOS TV/Version 0.9",high,34,-63,http_date,966244395,1
+2026-11-23T15:58:21+00:00,http_host,239.255.255.250,high,125,-154,http_date,1386356482,1
+2026-11-23T15:58:26.150007+00:00,app_launch,com.webos.app.livemenu,high,46,-73,iso,190879913,1
+2026-11-23T15:58:30+00:00,ssdp_device,:58:,high,28,-57,http_date,731772129,1
+2026-11-23T15:58:30+00:00,ssdp_device,http://192.168.1.242:1135/,medium,164,-193,http_date,731772769,2
+2026-11-23T15:58:30+00:00,ssdp_device,WebOS/4.1.0 UPnP/1.0,medium,231,-260,http_date,731772836,1
+2026-11-23T15:58:30+00:00,ssdp_device,http://192.168.1.242:1368/,medium,218,254,http_date,966246056,3
+2026-11-23T15:58:30+00:00,ssdp_device,WebOS/1.5 UPnP/1.0 webOSTV/1.0,high,149,187,http_date,966246123,2
+2026-11-23T15:58:30+00:00,web_url,http://192.168.1.242:1368/,medium,218,244,http_date,966246066,4
+2026-11-23T15:58:30+00:00,web_url,http://192.168.1.242:1135/,medium,174,-203,http_date,731772779,2
+2026-11-23T15:58:30+00:00,ssdp_device,uuid:df5f98d4-0aa4-4ffb-8917-e914444615bc::urn:dial-multiscreen-org:service:dial:1,high,53,140,http_date,966246170,1
+2026-11-23T15:58:30.223000+00:00,ssid,SNElab,medium,260,-284,iso,1710181460,1
+2026-11-23T15:58:30.264000+00:00,ssid,SNElab,medium,593,608,iso,824066648,1
+2026-11-23T15:58:30.271000+00:00,ssid,SNElab,medium,250,-274,iso,824068634,2
+2026-11-23T15:58:32.283000+00:00,ssdp_device,production,high,121,-145,iso,824070113,1
+2026-11-23T15:58:32.284000+00:00,web_url,https://nl.ad.lgsmartad.com/rest/http/v1.0/imp?an=LGE&lgt=IMP&dp=1&rt=0&asi=27053&cai=7449&coi=149&ih=2&ali=251319&avi=62144&afi=12&ci=128403&wt=1770&ht=221&api=com.webos.app.home&si=1431eafd81ad4a17a39f4354ae840b32&adseq=1&ut=Y&cpe=1798729199&ale=1798729140&isih=true&tz=GMT%2B01%3A00&ifa=a8d098ee-df5e-b25c,low,1411,1719,iso,1215396297,1
+2026-11-23T15:58:32.284000+00:00,web_url,https://nl.ad.lgsmartad.com/rest/http/v1.0/imp?an=LGE&lgt=HOV&dp=1&rt=0&asi=27053&cai=7449&coi=149&ih=2&ali=251319&avi=62144&afi=12&ci=128403&wt=1770&ht=221&api=com.webos.app.home&si=1431eafd81ad4a17,low,1140,1339,iso,1215396677,1
+2026-11-23T15:58:32.284000+00:00,web_url,https://nl.ad.lgsmartad.com/rest/http/v1.0/clk?an=LGE&lgt=CLS&dp=1&rt=0&asi=27053&cai=7449&coi=149&ih=2&ali=251319&avi=62144&afi=12&ci=128403&wt=1770&ht=221&api=com.webos.app.home&si=1431eafd81ad4a17a39f4354ae840b32&adseq=1&ut=Y&cpe=1798729199&ale=1798729140&isih=true&tz=GMT%2B01%3A00&ifa=a8d098ee-df5e-b25c,medium,654,962,iso,1215397054,1
+2026-11-23T15:58:32.284000+00:00,web_url,https://nl.ad.lgsmartad.com/rest/http/v1.0/clk?an=LGE&lgt=RUN&dp=1&rt=0&asi=27053&cai=7449&coi=149&ih=2&ali=251319&avi=62144&afi=12&ci=128403&wt=1770&ht=221&api=com.webos.app.home&si=1431eafd81ad4a17a39f4354ae840b32&adseq=1&ut=Y&cpe=1798729199&ale=1798729140&isih=true&tz=GMT%2B01%3A00&ifa=a8d098ee-df5e-b25c,medium,279,587,iso,1215397429,1
+2026-11-23T15:58:32.284000+00:00,web_url,https://nl.ad.lgsmartad.com/rest/http/v1.23T15:58:32.284Z,high,112,169,iso,1215397847,1
+2026-11-23T15:58:45.149013+00:00,app_launch,com.webos.app.livemenu,high,46,-73,iso,190881064,1
+2026-11-23T15:58:52.295000+00:00,ssdp_device,production,high,5,23,iso,1215398457,1
+2026-11-23T15:59:04.146965+00:00,app_launch,com.webos.app.livemenu,high,46,-73,iso,190881250,1
+2026-11-23T15:59:12.315000+00:00,ssdp_device,production,high,5,23,iso,1215399057,1
+2026-11-23T15:59:23.148515+00:00,app_launch,com.webos.app.livemenu,high,46,-73,iso,190881436,1
+2026-11-23T15:59:25+00:00,web_url,https://www.catcert.net/verarrel,low,1533,-1562,http_date,1660624006,1
+2026-11-23T15:59:32.335000+00:00,ssdp_device,production,high,5,23,iso,1215399657,1
+2026-11-23T15:59:39.236000+00:00,hdmi_device,Ml9TKpcIxvs,low,1275,-1288,epoch_ms,1626025815,1
+2026-11-23T15:59:40.617099+00:00,app_launch,com.webos.app.voiceweb,high,46,-73,iso,181166302,1
+2026-11-23T15:59:42+00:00,ssdp_device,SimpleHTTP/0.6 Python/3.13.5,high,8,44,http_date,338952275,3
+2026-11-23T15:59:43.148097+00:00,app_launch,com.webos.app.livemenu,high,46,-73,iso,181167027,1
+2026-11-23T15:59:55+00:00,ssdp_device,":SetupResponse GET request from 192.168.1.229:58341 for ""http://192.168.1.242:1368/""",medium,244,335,http_date,602120232,1
+2026-11-23T15:59:55+00:00,ssdp_device,WebOS/4.0.0 UPnP`,medium,316,-345,http_date,602120912,1
+2026-11-23T15:59:55+00:00,web_url,http://192.168.1.242:1368/,medium,245,271,http_date,602120296,1
+2026-11-23T15:59:55+00:00,web_url,http://192.168.1.242:36866/apps,high,68,-97,http_date,602120664,3
+2026-11-23T15:59:55+00:00,ssdp_device,WebOS/1.5 UPnP/1.0 webOSTV/1.0,high,2,-31,http_date,726338758,2
+2026-11-23T15:59:55+00:00,web_url,http://192.168.1.242,low,1139,-1168,http_date,726337352,1
+2026-11-23T16:00:00+00:00,web_url,http://ocsp.pki.goog/gsr10),medium,826,853,epoch_ms,968259941,1
+2026-11-23T16:00:00+00:00,web_url,http://pki.goog/gsr1/gsr1.crt02,medium,783,814,epoch_ms,968259980,1
+2026-11-23T16:00:00+00:00,web_url,http://crl.pki.goog/gsr1/gsr1.crl0;,medium,731,766,epoch_ms,968260028,1
+2026-11-23T16:00:00.715999+00:00,app_launch,com.palm.app.settings,high,46,-73,iso,181168060,1
+2026-11-23T16:00:13.092861+00:00,app_launch,com.webos.app.firstuse-overlay,high,46,-73,iso,102621349,1
+2026-11-23T16:00:15.194111+00:00,app_launch,com.webos.app.livemenu,high,46,-73,iso,102621889,1
+2026-11-23T16:00:26.230000+00:00,ssdp_device,WebOS/1.5 UPnP/1.0 webOSTV/1.0,low,1440,1478,epoch_ms,533924995,3
+2026-11-23T16:00:26.230000+00:00,ssdp_device,uuid:df5f98d4-0aa4-4ffb-8917-e914444615bc::upnp:rootdevice,low,1919,1982,epoch_ms,533924491,1
+2026-11-23T16:00:26.230000+00:00,ssdp_device,http://145.100.102.89:1368/,low,1805,1842,epoch_ms,533924631,1
+2026-11-23T16:00:26.230000+00:00,ssdp_device,uuid:df5f98d4-0aa4-4ffb-8917-e914444615bc,low,1671,1717,epoch_ms,533924756,1
+2026-11-23T16:00:26.230000+00:00,ssdp_device,http://192.168.1.242:1368/,low,1526,1562,epoch_ms,533924911,1
+2026-11-23T16:00:26.230000+00:00,ssdp_device,uuid:df5f98d4-0aa4-4ffb-8917-e914444615bc::urn:dial-multiscreen-org:service:dial:1,low,1351,1438,epoch_ms,533925035,1
+2026-11-23T16:00:26.230000+00:00,http_host,239.255.255.250,low,1569,1591,epoch_ms,533924882,2
+2026-11-23T16:00:26.230000+00:00,web_url,http://145.100.102.89:1368/,low,1805,1832,epoch_ms,533924641,1
+2026-11-23T16:00:26.230000+00:00,web_url,http://192.168.1.242:1368/,low,1526,1552,epoch_ms,533924921,1
+2026-11-23T16:00:26.230000+00:00,web_url,http://10.0.0.11:1368/,medium,651,673,epoch_ms,533925800,2
+2026-11-23T16:00:26.230000+00:00,app_id,com.webos.app.home,low,1093,1122,epoch_ms,575110011,1
+2026-11-23T16:00:26.230000+00:00,app_id,com.webos.app.voiceweb,medium,973,1006,epoch_ms,575110127,2
+2026-11-23T16:00:26.230000+00:00,app_id,com.webos.app.toast,medium,853,883,epoch_ms,575110250,1
+2026-11-23T16:00:26.230000+00:00,hdmi_device,Ml9TKpcIxvs,medium,220,-233,epoch_ms,556046431,1
+2026-11-23T16:00:26.230000+00:00,web_url,http://crl.r2m04.amazontrust.com/r2m04.crl0u,medium,709,-722,epoch_ms,857451751,1
+2026-11-23T16:00:26.230000+00:00,web_url,http://ocsp.r2m04.amazontrust.com06,medium,781,-794,epoch_ms,857451823,1
+2026-11-23T16:00:26.230000+00:00,web_url,http://crt.r2m04.amazontrust.com/r2m04.cer0,medium,828,-841,epoch_ms,857451870,1
+2026-11-23T16:00:26.409690+00:00,app_launch,com.webos.app.voiceweb,high,46,-73,iso,102623143,1
+2026-11-23T16:00:27+00:00,ssdp_device,SimpleHTTP/0.6 Python/3.13.5,high,7,43,http_date,653841360,9
+2026-11-23T16:00:28+00:00,ssdp_device,SimpleHTTP/0.6 Python/3.13.5,high,8,44,http_date,322060371,4
+2026-11-23T16:00:31.146467+00:00,app_launch,com.webos.app.livemenu,high,46,-73,iso,102624394,1
+2026-11-23T16:23:00+00:00,web_url,https://stream.ads.ottera.tv/playlist.m3u8?network_id=16156&avod=1&coppa=0&td=6&is_lat=,medium,287,-316,http_date,982338100,1
+2026-11-23T16:23:02.422000+00:00,app_id,com.webos.app.inputcommon,high,92,-116,iso,361794687,1
+2026-11-23T16:23:02.422000+00:00,app_launch,com.webos.app.inputcommon,high,68,-92,iso,361794663,1
+2026-11-23T16:23:03.307000+00:00,app_id,com.webos.app.inputcommon,high,108,-132,iso,337072514,1
+2026-11-23T16:23:03.307000+00:00,app_launch,com.webos.app.inputcommon,high,84,-108,iso,337072490,1
+2026-11-23T16:23:03.447000+00:00,app_id,com.webos.app.livetv,high,32,62,iso,337206895,2
+2026-11-23T16:23:03.453000+00:00,app_id,com.webos.app.livetv,high,31,61,iso,337244292,1
+2026-11-23T16:23:03.831000+00:00,app_id,com.webos.app.livetv,high,56,-80,iso,300526169,2
+2026-11-23T16:23:03.862000+00:00,app_id,com.webos.app.livetv,high,16,46,iso,335688306,2
+2026-11-23T16:23:04.464000+00:00,app_id,com.webos.app.livetv,high,16,46,iso,332128956,1
+2026-11-23T16:23:04.496000+00:00,app_id,com.webos.app.livetv,high,31,61,iso,332129566,1
+2026-11-23T16:23:04.549000+00:00,app_id,com.webos.app.livetv,high,3,33,iso,332130732,1
+2026-11-23T16:23:06.781000+00:00,app_id,com.webos.app.livetv,high,3,33,iso,292512743,1
+2026-11-23T16:23:07.655000+00:00,app_id,com.webos.app.livetv,high,86,-110,iso,292513695,1
+2026-11-23T16:23:08.320000+00:00,app_id,com.webos.app.bootpopup,high,49,82,iso,292513767,1
+2026-11-23T16:23:15.350000+00:00,app_id,com.webos.app.livetv,high,33,63,iso,196314591,1
+2026-11-23T16:23:15.838000+00:00,app_id,com.webos.app.livetv,high,44,74,iso,175888026,1
+2026-11-23T16:23:15.841000+00:00,app_id,com.webos.app.home,high,44,72,iso,175888403,1
+2026-11-23T16:26:20+00:00,web_url,https://he-eu-ai.lgthinq.com:443,medium,978,-997,iso_naive(tz unknown),522681957,1
+2026-11-23T16:26:21+00:00,web_url,https://he-eu-ai.lgthinq.com:443,medium,978,-997,iso_naive(tz unknown),528967349,4
+2026-11-23T16:26:21+00:00,web_url,https://eic.lab.lgtvcommon.com/lab,low,1653,1687,iso_naive(tz unknown),566514297,1
+2026-11-23T16:26:38.753000+00:00,app_id,com.webos.app.home,high,44,72,iso,205926462,1
+2026-11-23T16:26:45+00:00,app_id,com.webos.app.discovery,medium,570,603,iso_naive(tz unknown),1036412505,1
+2026-11-23T16:31:29.541000+00:00,app_id,com.webos.app.home,high,44,72,iso,136732734,1
+2026-11-23T16:36:06+00:00,app_id,com.webos.app.home,medium,423,451,iso_naive(tz unknown),1114923457,3
+2026-11-23T16:36:06+00:00,ssid,SNElab,medium,500,-519,iso_naive(tz unknown),1761245275,2
+2026-11-23T16:36:06+00:00,app_id,com.webos.chromecast-settings,medium,990,1029,iso_naive(tz unknown),1761243727,1
+2026-11-23T16:39:08.815000+00:00,app_id,com.webos.app.home,high,44,72,iso,218764187,1
+2026-11-23T16:41:55.375000+00:00,app_id,com.webos.app.home,high,44,72,iso,223154017,1
+2026-11-23T16:41:56+00:00,web_url,https://he-eu-ai.lgthinq.co!+,medium,978,-997,iso_naive(tz unknown),614044873,1
+2026-11-23T16:41:56+00:00,app_id,com.webos.app.hdmi1,medium,286,315,iso_naive(tz unknown),1036417021,1
+2026-11-23T16:41:56+00:00,app_id,com.webos.app.hdmi2,medium,210,239,iso_naive(tz unknown),1036417097,1
+2026-11-23T16:41:56+00:00,app_id,com.webos.app.hdmi3,high,134,163,iso_naive(tz unknown),1036417173,1
+2026-11-23T16:41:56+00:00,web_url,https://he-eu-ai.lgthinq.com:443,medium,978,-997,iso_naive(tz unknown),1578834903,1
+2026-11-23T16:44:18.848000+00:00,app_id,com.webos.app.home,high,44,72,iso,1652147844,1
+2026-11-23T16:44:39.952000+00:00,app_id,com.webos.app.home,high,44,72,iso,1652149078,1
+2026-11-23T16:45:18.728000+00:00,app_id,com.webos.app.livetv,high,39,69,iso,341485677,2
+2026-11-23T16:45:18.728000+00:00,app_launch,com.webos.app.livetv,high,58,-82,iso,341485828,1
+2026-11-23T16:45:19.237000+00:00,app_id,com.webos.app.livetv,high,56,86,iso,336516494,1
+2026-11-23T16:45:19.333000+00:00,app_id,com.webos.app.livetv,high,21,51,iso,336517315,1
+2026-11-23T16:52:38.687000+00:00,app_id,com.webos.app.livemenu,high,39,71,iso,364095497,2
+2026-11-23T16:52:38.691000+00:00,app_id,com.webos.app.livemenu,high,39,71,iso,364096971,1
+2026-11-23T16:52:57.793000+00:00,app_id,com.webos.app.livemenu,high,39,71,iso,263071037,2
+2026-11-23T16:52:57.799000+00:00,app_id,com.webos.app.livemenu,high,39,71,iso,263072511,1
+2026-11-23T16:53:21.678000+00:00,app_id,com.webos.app.livemenu,high,39,71,iso,267838167,1
+2026-11-23T16:53:21.679000+00:00,app_id,com.webos.app.livemenu,high,40,72,iso,267838510,1
+2026-11-23T16:53:21.683000+00:00,app_id,com.webos.app.livemenu,high,39,71,iso,267839641,1
+2026-11-23T16:53:41.024000+00:00,app_id,com.webos.app.livemenu,high,39,71,iso,106144005,2
+2026-11-23T16:53:41.027000+00:00,app_id,com.webos.app.livemenu,high,39,71,iso,106145479,1
+2026-11-23T16:53:55.934000+00:00,app_id,com.webos.app.livemenu,high,39,71,iso,188880134,2
+2026-11-23T16:53:55.937000+00:00,app_id,com.webos.app.livemenu,high,39,71,iso,188881608,1
+2026-11-23T16:56:12+00:00,web_url,"https://cdn-aas-campaigns.alphonso.tv/campaigns/images/116215/2650947.png?env=production,",high,52,141,iso,107890808,1
+2026-11-23T16:56:13+00:00,web_url,https://cdn-aas-campaigns.alphonso.tv/campaigns/images/116215/2650947.png?env=production,high,3,91,iso,253432682,1
+2026-11-23T16:56:20.688000+00:00,app_id,com.webos.app.livemenu,high,39,71,iso,69890868,2
+2026-11-23T16:56:20.692000+00:00,app_id,com.webos.app.livemenu,high,39,71,iso,69892342,1
+2026-11-23T16:56:39.662000+00:00,app_id,com.webos.app.livemenu,high,39,71,iso,273178731,2
+2026-11-23T16:56:39.665000+00:00,app_id,com.webos.app.livemenu,high,39,71,iso,273180205,1
+2026-11-23T16:56:58.636000+00:00,app_id,com.webos.app.livemenu,high,39,71,iso,196418978,2
+2026-11-23T16:56:58.640000+00:00,app_id,com.webos.app.livemenu,high,39,71,iso,166581092,1
+2026-11-23T16:57:15+00:00,app_id,com.webos.app.homeconnect,high,120,-140,iso,63938402,1
+2026-11-23T16:57:15+00:00,app_id,com.webos.app.membership,low,1901,1935,iso,425231186,1
+2026-11-23T16:57:15+00:00,app_id,com.webos.app.discovery,low,1651,1684,iso,425231437,1
+2026-11-23T16:57:15+00:00,app_id,org.webosbrew.hbchannel,low,1413,1446,iso,425231675,1
+2026-11-23T16:57:15+00:00,app_id,org.webosbrew.custom-screensaver,low,1153,1195,iso,425231926,1
+2026-11-23T16:57:15+00:00,app_id,com.webos.app.browser,medium,985,1016,iso,425232105,1
+2026-11-23T16:57:15+00:00,app_id,com.webos.app.livetv,medium,433,463,iso,425232658,1
+2026-11-23T16:57:15+00:00,app_id,com.webos.app.lifeonscreen,medium,221,257,iso,425232864,1
+2026-11-23T16:57:24+00:00,app_id,com.webos.app.homeconnect,high,120,-140,iso,190633866,1
+2026-11-23T16:57:24+00:00,app_id,com.webos.app.membership,low,1128,-1148,iso,190634874,1
+2026-11-23T16:57:24+00:00,app_id,com.webos.app.discovery,low,1379,-1399,iso,190635125,1
+2026-11-23T16:57:24+00:00,app_id,org.webosbrew.hbchannel,low,1617,-1637,iso,190635363,1
+2026-11-23T16:57:24+00:00,app_id,org.webosbrew.custom-screensaver,low,1868,-1888,iso,190635614,1
+2026-11-23T16:57:24+00:00,app_id,com.webos.app.browser,low,2047,-2067,iso,190635793,1
+2026-11-23T16:57:24+00:00,app_id,com.webos.app.livetv,medium,433,463,iso,278950202,1
+2026-11-23T16:57:24+00:00,app_id,com.webos.app.lifeonscreen,medium,221,257,iso,278950408,1
+2026-11-23T16:57:29.930000+00:00,app_id,com.webos.app.livemenu,high,39,71,iso,126237401,2
+2026-11-23T16:57:29.933000+00:00,app_id,com.webos.app.livemenu,high,39,71,iso,200683675,1
+2026-11-23T16:57:48.687000+00:00,app_id,com.webos.app.livemenu,high,39,71,iso,143058960,2
+2026-11-23T16:57:48.693000+00:00,app_id,com.webos.app.livemenu,high,39,71,iso,143060434,1
+2026-11-23T16:58:07.639000+00:00,app_id,com.webos.app.livemenu,high,39,71,iso,124630445,2
+2026-11-23T16:58:07.642000+00:00,app_id,com.webos.app.livemenu,high,39,71,iso,124631919,1
+2026-11-23T16:58:26.669000+00:00,app_id,com.webos.app.livemenu,high,39,71,iso,164475732,1
+2026-11-23T16:58:26.670000+00:00,app_id,com.webos.app.livemenu,high,40,72,iso,164476075,1
+2026-11-23T16:58:26.674000+00:00,app_id,com.webos.app.livemenu,high,39,71,iso,164477206,1
+2026-11-23T16:58:27+00:00,app_id,com.webos.app.membership,low,1901,1935,iso,124113216,1
+2026-11-23T16:58:27+00:00,app_id,com.webos.app.discovery,low,1651,1684,iso,124113467,1
+2026-11-23T16:58:27+00:00,app_id,org.webosbrew.hbchannel,low,1413,1446,iso,124113705,1
+2026-11-23T16:58:27+00:00,app_id,org.webosbrew.custom-screensaver,low,1153,1195,iso,124113956,1
+2026-11-23T16:58:27+00:00,app_id,com.webos.app.browser,medium,985,1016,iso,124114135,1
+2026-11-23T16:58:27+00:00,app_id,com.webos.app.livetv,medium,433,463,iso,124114688,1
+2026-11-23T16:58:27+00:00,app_id,com.webos.app.lifeonscreen,medium,221,257,iso,124114894,1
+2026-11-23T16:58:27+00:00,app_id,com.webos.app.homeconnect,high,120,-140,iso,146382160,1
+2026-11-23T16:58:45.669000+00:00,app_id,com.webos.app.livemenu,high,39,71,iso,199881093,4
+2026-11-23T16:58:45.685000+00:00,app_id,com.webos.app.livemenu,high,39,71,iso,199882567,2
+2026-11-23T16:59:04.663000+00:00,app_id,com.webos.app.livemenu,high,39,71,iso,482541237,2
+2026-11-23T16:59:04.667000+00:00,app_id,com.webos.app.livemenu,high,39,71,iso,365003895,1
+2026-11-23T16:59:23.665000+00:00,app_id,com.webos.app.livemenu,high,39,71,iso,167115756,2
+2026-11-23T16:59:23.669000+00:00,app_id,com.webos.app.livemenu,high,39,71,iso,66707886,1
+2026-11-23T16:59:43.712000+00:00,app_id,com.webos.app.livemenu,high,39,71,iso,191473955,2
+2026-11-23T16:59:43.716000+00:00,app_id,com.webos.app.livemenu,high,39,71,iso,191475429,1
+2026-11-23T16:59:57+00:00,app_id,com.webos.app.membership,low,1901,1935,iso,150945880,1
+2026-11-23T16:59:57+00:00,app_id,com.webos.app.discovery,low,1651,1684,iso,150946131,1
+2026-11-23T16:59:57+00:00,app_id,org.webosbrew.hbchannel,low,1413,1446,iso,150946369,1
+2026-11-23T16:59:57+00:00,app_id,org.webosbrew.custom-screensaver,low,1153,1195,iso,150946620,1
+2026-11-23T16:59:57+00:00,app_id,com.webos.app.browser,medium,985,1016,iso,150946799,1
+2026-11-23T16:59:57+00:00,app_id,com.webos.app.livetv,medium,433,463,iso,150947352,1
+2026-11-23T16:59:57+00:00,app_id,com.webos.app.lifeonscreen,medium,221,257,iso,150947558,1
+2026-11-23T16:59:57+00:00,app_id,com.webos.app.homeconnect,high,120,-140,iso,166100072,1
+2026-11-23T17:00:01+00:00,app_id,com.webos.app.membership,low,1901,1935,iso,66990662,1
+2026-11-23T17:00:01+00:00,app_id,com.webos.app.discovery,low,1651,1684,iso,66990913,1
+2026-11-23T17:00:01+00:00,app_id,org.webosbrew.hbchannel,low,1413,1446,iso,66991151,1
+2026-11-23T17:00:01+00:00,app_id,org.webosbrew.custom-screensaver,low,1153,1195,iso,66991402,1
+2026-11-23T17:00:01+00:00,app_id,com.webos.app.browser,medium,985,1016,iso,66991581,1
+2026-11-23T17:00:01+00:00,app_id,com.webos.app.livetv,medium,433,463,iso,66992134,1
+2026-11-23T17:00:01+00:00,app_id,com.webos.app.lifeonscreen,medium,221,257,iso,66992340,1
+2026-11-23T17:00:01+00:00,app_id,com.webos.app.homeconnect,high,120,-140,iso,230678102,1
+2026-11-23T17:00:13+00:00,app_id,com.webos.app.homeconnect,high,120,-140,iso,68758331,1
+2026-11-23T17:00:13+00:00,app_id,com.webos.app.membership,low,1128,-1148,iso,68759339,1
+2026-11-23T17:00:13+00:00,app_id,com.webos.app.discovery,low,1651,1684,iso,163639334,1
+2026-11-23T17:00:13+00:00,app_id,org.webosbrew.hbchannel,low,1413,1446,iso,163639572,1
+2026-11-23T17:00:13+00:00,app_id,org.webosbrew.custom-screensaver,low,1153,1195,iso,163639823,1
+2026-11-23T17:00:13+00:00,app_id,com.webos.app.browser,medium,985,1016,iso,163640002,1
+2026-11-23T17:00:13+00:00,app_id,com.webos.app.livetv,medium,433,463,iso,163640555,1
+2026-11-23T17:00:13+00:00,app_id,com.webos.app.lifeonscreen,medium,221,257,iso,163640761,1
+2026-11-23T17:00:15.808000+00:00,app_id,com.webos.app.livemenu,high,39,71,iso,166528669,1
+2026-11-23T17:00:15.809000+00:00,app_id,com.webos.app.livemenu,high,40,72,iso,166529012,1
+2026-11-23T17:00:15.814000+00:00,app_id,com.webos.app.livemenu,high,39,71,iso,166530143,1
+2026-11-23T17:00:24+00:00,app_id,com.webos.app.homeconnect,high,120,-140,iso,65251211,1
+2026-11-23T17:00:24+00:00,app_id,com.webos.app.membership,low,1128,-1148,iso,65252219,1
+2026-11-23T17:00:24+00:00,app_id,com.webos.app.discovery,low,1379,-1399,iso,65252470,1
+2026-11-23T17:00:24+00:00,app_id,org.webosbrew.hbchannel,low,1617,-1637,iso,65252708,1
+2026-11-23T17:00:24+00:00,app_id,org.webosbrew.custom-screensaver,low,1868,-1888,iso,65252959,1
+2026-11-23T17:00:24+00:00,app_id,com.webos.app.browser,low,2047,-2067,iso,65253138,1
+2026-11-23T17:00:24+00:00,app_id,com.webos.app.livetv,medium,433,463,iso,128397627,1
+2026-11-23T17:00:24+00:00,app_id,com.webos.app.lifeonscreen,medium,221,257,iso,128397833,1
+2026-11-23T17:00:31.708000+00:00,app_id,com.webos.app.livemenu,high,39,71,iso,308991390,2
+2026-11-23T17:00:31.711000+00:00,app_id,com.webos.app.livemenu,high,39,71,iso,308992864,1
+2026-11-23T17:00:36+00:00,app_id,com.webos.app.membership,low,1128,-1148,iso,1041283157,1
+2026-11-23T17:00:36+00:00,app_id,com.webos.app.discovery,low,1379,-1399,iso,1041283408,1
+2026-11-23T17:00:36+00:00,app_id,org.webosbrew.hbchannel,low,1617,-1637,iso,1041283646,1
+2026-11-23T17:00:36+00:00,app_id,org.webosbrew.custom-screensaver,low,1868,-1888,iso,1041283897,1
+2026-11-23T17:00:36+00:00,app_id,com.webos.app.browser,low,2047,-2067,iso,1041284076,1
+2026-11-23T17:02:06.927000+00:00,app_id,com.webos.app.livemenu,medium,1014,1046,iso,1288743482,1
+2026-11-23T17:47:41+00:00,web_url,http://i.pki.goog/wr2.crt0,low,2029,-2058,http_date,1128020944,1
+2026-11-23T17:51:57+00:00,dial,YouTube: ,low,1196,-1225,http_date,1040784999,1
+2026-11-23T20:33:37+00:00,ssdp_device,Video Stats Server,medium,472,-501,http_date,1064461623,1
+2026-11-23T22:54:01+00:00,yt_video_param,5bdWsDvo3Rw,high,101,115,epoch_s,577714313,1
+2026-11-24T13:11:55+00:00,web_url,http://ocsp.pki.goog/gsr10),medium,825,852,http_date,951882877,1
+2026-11-24T13:11:55+00:00,web_url,http://pki.goog/gsr1/gsr1.crt02,medium,782,813,http_date,951882916,1
+2026-11-24T13:11:55+00:00,web_url,http://crl.pki.goog/gsr1/gsr1.crl0;,medium,730,765,http_date,951882964,1
+2026-11-24T15:54:01+00:00,ssdp_device,gvs 1.0,high,107,-136,http_date,976106897,10
+2026-11-24T15:54:01+00:00,web_url,https://tools.google.com,medium,949,-978,http_date,976107739,1
+2026-12-23T15:21:51+00:00,app_id,com.webos.app.livetv,medium,515,545,epoch_s,633208710,1
+2026-12-23T15:21:51+00:00,app_id,com.webos.app.home,medium,251,279,epoch_s,1401237648,1
+2026-12-23T15:21:51+00:00,app_launch,com.webos.applicationManager,medium,189,246,epoch_s,1342921567,1
+2026-12-23T15:27:03+00:00,app_id,com.webos.app.home,medium,590,-600,epoch_s,580261813,1

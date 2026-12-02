@@ -1,0 +1,11 @@
+# BANNER FILE NOT PROVIDED (-b option)
+# BULK_EXTRACTOR-Version: 2.1.1
+# Feature-Recorder: windirs
+# Filename: mem.dd
+# Feature-File-Version: 1.1
+909312	EMC_FREE.RUN	<fileobject src='fat'><atime>1980-00-00T00:00:00</atime><attrib>46</attrib><ctime>1980-00-00T00:00:00</ctime><ctimeten>0</ctimeten><filename>EMC_FREE.RUN</filename><filesize>594000000</filesize><mtime>1981-02-14T00:18:24</mtime><startcluster>809631804</startcluster></fileobject>
+694915584	ISO-2022.-JP	<fileobject src='fat'><atime>1980-00-00T00:00:00</atime><attrib>46</attrib><ctime>1980-00-00T00:00:00</ctime><ctimeten>111</ctimeten><filename>ISO-2022.-JP</filename><filesize>3751416385</filesize><mtime>1989-01-24T00:00:00</mtime><startcluster>6676378</startcluster></fileobject>
+1321481216	5463535.144	<fileobject src='fat'><atime>2006-09-20T00:00:00</atime><attrib>32</attrib><ctime>2005-09-20T06:49:24</ctime><ctimeten>32</ctimeten><filename>5463535.144</filename><filesize>1273</filesize><mtime>1981-05-04T00:00:00</mtime><startcluster>718000</startcluster></fileobject>
+1404341760	SHIFT_ST.ONE	<fileobject src='fat'><atime>2018-10-21T00:00:00</atime><attrib>0</attrib><ctime>2019-02-05T11:59:18</ctime><ctimeten>100</ctimeten><filename>SHIFT_ST.ONE</filename><filesize>4279877</filesize><mtime>2021-02-05T10:50:05</mtime><startcluster>1381982018</startcluster></fileobject>
+1623059456	2147483.647	<fileobject src='fat'><atime>2030-11-12T00:00:00</atime><attrib>32</attrib><ctime>2014-11-20T14:26:07</ctime><ctimeten>0</ctimeten><filename>2147483.647</filename><filesize>7959151</filesize><mtime>2028-10-06T14:35:14</mtime><startcluster>1701672035</startcluster></fileobject>
+1769877504	2846378).)	<fileobject src='fat'><atime>1980-03-20T00:00:00</atime><attrib>32</attrib><ctime>1980-03-15T00:03:14</ctime><ctimeten>0</ctimeten><filename>2846378).)</filename><filesize>193</filesize><mtime>1980-03-21T00:03:06</mtime><startcluster>6226028</startcluster></fileobject>

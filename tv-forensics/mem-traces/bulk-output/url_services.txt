@@ -1,0 +1,1556 @@
+# BANNER FILE NOT PROVIDED (-b option)
+# BULK_EXTRACTOR-Version: 2.1.1
+# Feature-Recorder: url
+# Filename: mem.dd
+# Histogram-File-Version: 1.1
+n=1250	://eic-ngfts.tv.wiselg.com
+n=1114	://ngfts.lge.com	(utf16=163)
+n=977	://10.0.0.11:3001	(utf16=329)
+n=764	://ngfts.tv.wiselg.com
+n=701	://10.0.0.10:8080	(utf16=4)
+n=501	://i.ytimg.com	(utf16=10)
+n=388	://www.w3.org	(utf16=1)
+n=306	://www.youtube.com	(utf16=9)
+n=261	://eic-ngfts.lge.com	(utf16=13)
+n=243	://disney.images.edge.bamgrid.com	(utf16=6)
+n=242	://eic.imagesvc.lgtvcommon.com
+n=229	://www.gstatic.com	(utf16=2)
+n=213	://kic-ngfts.lge.com	(utf16=213)
+n=210	://github.com	(utf16=15)
+n=200	://i-viaplay-com.akamaized.net
+n=194	://m.media-amazon.com	(utf16=11)
+n=176	://fonts.gstatic.com
+n=169	://ns.adobe.com
+n=140	://www.bing.com	(utf16=1)
+n=133	://www.catcert.net
+n=106	://content.viaplay.com
+n=96	://www.accv.es
+n=93	://crbug.com
+n=81	://image2.pip.cjenm.com	(utf16=81)
+n=80	://www.apache.org	(utf16=18)
+n=78	://www.google.com
+n=78	://www.verisign.com
+n=75	://images-3.rakuten.tv
+n=75	://qt2-ngfts.lge.com	(utf16=75)
+n=69	://nl.ad.lgsmartad.com
+n=67	://yt3.ggpht.com	(utf16=4)
+n=66	://img.pooq.co.kr	(utf16=66)
+n=66	://localhost
+n=66	://www.facebook.com
+n=63	://www.betrusted.com
+n=62	://images-0.rakuten.tv
+n=60	://crl.comodoca.com
+n=59	://www.d-trust.net
+n=57	://www.haystack.tv
+n=56	://lgtvonline.lge.com
+n=55	://repository.swisssign.com
+n=55	://wam.lge.com
+n=55	://www.usertrust.com
+n=54	://crl.echostar.com:8080
+n=54	://dokdo.lge.com
+n=54	://images-2.rakuten.tv
+n=54	://www.amazon.com
+n=53	://certs.godaddy.com
+n=53	://eic-gfts.tv.wiselg.com
+n=53	://www.lge.com
+n=51	://192.168.1.242:1368
+n=50	://certificates.godaddy.com
+n=50	://csp.withgoogle.com
+n=48	://crl.securetrust.com
+n=47	://crl.comodo.net
+n=45	://anglebug.com
+n=44	://occ-0-3996-2219.1.nflxso.net	(utf16=44)
+n=44	://www.accv.e	(utf16=44)
+n=44	://www.firmaprofesional.com
+n=43	://www.chambersign.org
+n=42	://lg.tv.twitch.tv	(utf16=2)
+n=42	://logo.verisign.com
+n=40	://client.wvd.microsoft.com
+n=40	://windows365.microsoft.com
+n=38	://images-1.rakuten.tv
+n=38	://registry.npmjs.org
+n=38	://rr2---sn-u15hn5-5h.googlevideo.com	(utf16=2)
+n=38	://www	(utf16=1)
+n=36	://www.googleapis.com
+n=34	://ocsp.godaddy.com
+n=34	://www.marktplaats.nl
+n=34	://www.quovadisglobal.com
+n=33	://crl.xrampsecurity.com
+n=33	://i.pki.goog
+n=33	://repository.echostar.com
+n=32	://c.pki.goog
+n=32	://clients2.google.com
+n=32	://ocsp.echostar.com:8080
+n=32	://purl.org
+n=30	://go.microsoft.com
+n=30	://www.freedesktop.org
+n=29	://eic.ads.lgtvcommon.com
+n=28	://www.cert.fnmt.es
+n=27	://en.wikipedia.org	(utf16=10)
+n=27	://localhost:18181
+n=27	://nl.app.lgwebostv.com	(utf16=3)
+n=26	://cdn-aas-campaigns.alphonso.tv
+n=26	://eic.lab.lgtvcommon.com
+n=26	://he-eu-ai.lgthinq.com
+n=26	://studiostaticassetsprod.azureedge.net
+n=25	://rr1---sn-u15hn5-51.googlevideo.com
+n=25	://url
+n=25	://www.unicode.org
+n=24	://cdn.ebayclassifieds.net
+n=24	://crl.usertrust.com
+n=24	://crt.rootca1.amazontrust.com
+n=24	://fonts.googleapis.com	(utf16=2)
+n=24	://ocsp.rootca1.amazontrust.com
+n=24	://policy.camerfirma.com
+n=23	://localhost:8008	(utf16=14)
+n=22	://crl.godaddy.com
+n=22	://crl.verisign.com
+n=22	://rr3---sn-u15hn5-5m.googlevideo.com	(utf16=2)
+n=22	://www.lg.com
+n=21	://beacons3.gvt2.com
+n=21	://beacons4.gvt2.com
+n=21	://beacons5.gvt2.com
+n=21	://beacons5.gvt3.com
+n=21	://crl.netsolssl.com
+n=21	://crl.rootca1.amazontrust.com
+n=21	://crt.rootg2.amazontrust.com
+n=21	://d1bl6tskrpq9ze.cloudfront.net	(utf16=1)
+n=21	://eic.cdplauncher.lgtvcommon.com
+n=21	://ocsp.accv.es
+n=21	://ocsp.rootg2.amazontrust.com
+n=21	://www.octopus-drm.com
+n=20	://beacons.gcp.gvt2.com
+n=20	://beacons.gvt2.com
+n=20	://beacons2.gvt2.com
+n=20	://crl.r2m04.amazontrust.com
+n=20	://crt.r2m04.amazontrust.com
+n=20	://nodejs.org
+n=20	://ocsp.r2m04.amazontrust.com
+n=20	://ocsp.verisign.com
+n=20	://www.chromestatus.com
+n=20	://www.e-szigno.hu	(utf16=5)
+n=19	://192.168.1.242:1801
+n=19	://crl.rootg2.amazontrust.com
+n=19	://www.a
+n=18	://crl.dhimyotis.com
+n=18	://html.spec.whatwg.org
+n=18	://rr2---sn-u15hn5-c5.googlevideo.com
+n=18	://wiki.ecmascript.org	(utf16=16)
+n=18	://wwww.certigna.fr
+n=17	://crl.certigna.fr
+n=17	://crl.chambersign.org
+n=17	://nemo.intertrust.com
+n=17	://static.xx.fbcdn.net
+n=16	://10.0.0.11:1646
+n=16	://ca.dev.bbc.co.uk
+n=16	://crl3.digicert.com
+n=16	://eic.ads.lgtvcommon.com:9020
+n=16	://www.entrust.net
+n=16	://www.messenger.com
+n=15	://192.168.1.242:1135
+n=15	://bugs.python.org
+n=15	://gitlab.freedesktop.org
+n=15	://heycam.github.io
+n=15	://kic-qt2-ngfts.lge.com	(utf16=10)
+n=15	://s.youtube.com	(utf16=10)
+n=15	://www.accuweather.com
+n=15	://www.trustcenter.de
+n=14	://goo.gl
+n=14	://schemas.xmlsoap.org
+n=14	://tv.lgerp.ru
+n=14	://www.webrtc.org
+n=13	://10.0.0.11:1801
+n=13	://cacerts.digicert.com
+n=13	://cdn-uw2-prod.tsv2.amagi.tv
+n=13	://cps.chambersign.org
+n=13	://crl.globalsign.net
+n=13	://mediaservices.cdn-apple.com
+n=13	://rr5---sn-u15hn5-cc.googlevideo.com
+n=13	://xiph.org
+n=12	://10.0.0.11:1135
+n=12	://acedicom.edicomgroup.com
+n=12	://ads.its-newid.net
+n=12	://eic-connect-client.lgthinq.com
+n=12	://go.mail.ru
+n=12	://json.org
+n=12	://prod-webos-ui40-app.rakuten.tv
+n=12	://repository.luxtrust.lu
+n=12	://rr2---sn-oj5hn5-5g.googlevideo.com
+n=12	://schemas.microsoft.com
+n=12	://tools.ietf.org
+n=12	://underscorejs.org	(utf16=3)
+n=12	://www.realtek.com
+n=12	://www.sk.ee
+n=12	://www.suscerte.gob.ve
+n=12	://www2.public-trust.com
+n=11	://145.100.102.89:1135
+n=11	://192.168.1.242:36866
+n=11	://nl.membership.lgwebostv.com	(utf16=2)
+n=11	://wiki.lgsvl.com	(utf16=11)
+n=11	://www.ecma-international.org	(utf16=8)
+n=11	://www.nullbyte.nl
+n=10	://10.0.0.11:1368
+n=10	://crl.tivuon.tv
+n=10	://crl4.digicert.com
+n=10	://developer.mozilla.org	(utf16=7)
+n=10	://nel.twitch.tv
+n=10	://nl.nextlgsdp.com
+n=10	://rr3---sn-oj5hn5-59.googlevideo.com
+n=10	://rr3---sn-u15hn5-5a.googlevideo.com
+n=10	://url.spec.whatwg.org
+n=10	://www.apple.com	(utf16=4)
+n=10	://www.neti.ee
+n=10	://www.pkioverheid.nl
+n=9	://145.100.102.89:1646
+n=9	://145.100.102.89:1801
+n=9	://a.nel.cloudflare.com
+n=9	://accounts.google.com
+n=9	://consent.google.com
+n=9	://crl.geotrust.com
+n=9	://crl.thawte.com
+n=9	://home.google.com
+n=9	://rr1---sn-oj5hn5-5a.googlevideo.com
+n=9	://search.daum.net
+n=9	://stream.ads.ottera.tv	(utf16=1)
+n=9	://support.google.com
+n=9	://www.baidu.com
+n=9	://www.digicert.com
+n=9	://www.php.net
+n=8	://%s
+n=8	://crl.pki.goog
+n=8	://curl.se
+n=8	://docs.oasis-open.org
+n=8	://domenicdenicola.com
+n=8	://example.org
+n=8	://jeditoolkit.com
+n=8	://json-schema.org
+n=8	://oauth.net
+n=8	://ocsp.digicert.com0Q
+n=8	://ocsp.pki.goog
+n=8	://pki.goog
+n=8	://rr2---sn-u15hn5-cc.googlevideo.com
+n=8	://rr3---sn-u15hn5-5t.googlevideo.com
+n=8	://rr4---sn-5hne6nsy.googlevideo.com
+n=8	://rr4---sn-u15hn5-51.googlevideo.com
+n=8	://rr4---sn-u15hn5-58.googlevideo.com
+n=8	://snu.lge.com
+n=8	://www.certplus.com
+n=8	://www.lg.co.krhttp:	(utf16=7)
+n=8	://www.pki.gva.es	(utf16=4)
+n=8	://www.u
+n=7	://10.0.0.10
+n=7	://10.0.0.10:33661
+n=7	://10.0.0.10:44695
+n=7	://accounts.sandbox.google.com
+n=7	://chromium.googlesource.com
+n=7	://console.spec.whatwg.org
+n=7	://crl.marlin-tmo.com
+n=7	://crl.r2m01.amazontrust.com
+n=7	://docs.python.org	(utf16=5)
+n=7	://fr.security.lgtvsdp.com
+n=7	://ocsp.geotrust.com
+n=7	://ocsp.godaddy.com0F
+n=7	://reactjs.org	(utf16=1)
+n=7	://rr2---sn-5hne6nsy.googlevideo.com
+n=7	://rr5---sn-5hne6nsd.googlevideo.com
+n=7	://rr5---sn-oj5hn5-59.googlevideo.com
+n=7	://static.doubleclick.net
+n=7	://w
+n=7	://www.googletagmanager.com
+n=7	://www.ueiwsp.com
+n=7	://www.yandex.com
+n=7	://yandex.by
+n=6	://156.147.69.32:8080
+n=6	://NL.nextlgsdp.com
+n=6	://bit.ly
+n=6	://crt.r2m01.amazontrust.com
+n=6	://eic-common.lgthinq.com
+n=6	://fedir.comsign.co.il
+n=6	://geforcenow-partner.nvidia.com
+n=6	://gstreamer.freedesktop.org
+n=6	://nl.search.yahoo.com
+n=6	://ocsp.apple.com
+n=6	://ocsp.r2m01.amazontrust.com
+n=6	://ocsp.thawte.com
+n=6	://policies.google.com	(utf16=4)
+n=6	://qc.page
+n=6	://rr2---sn-5hne6nsk.googlevideo.com
+n=6	://rr2---sn-5hnekn7l.googlevideo.com
+n=6	://rr2---sn-u15hn5-5v.googlevideo.com
+n=6	://rr3---sn-oj5hn5-5m.googlevideo.com
+n=6	://rr3---sn-u15hn5-5h.googlevideo.com
+n=6	://rr4---sn-u15hn5-5o.googlevideo.com
+n=6	://rr5---sn-u15hn5-c5.googlevideo.com
+n=6	://snu-dev.lge.com
+n=6	://www.gnu.org
+n=6	://www.google.com.tw
+n=6	://www.iana.org
+n=6	://www.instagram.com
+n=6	://www.mozilla.org
+n=6	://www.python.org
+n=6	://www.trustdst.com
+n=6	://yandex.kz
+n=6	://zoznam.sk
+n=5	://.css
+n=5	://145.100.102.89:1368
+n=5	://ator
+n=5	://code.google.com	(utf16=2)
+n=5	://crl.d-trust.net
+n=5	://discovery.meethue.com
+n=5	://eu-imp-pix.adstk.io
+n=5	://jspec.info	(utf16=4)
+n=5	://lge.com
+n=5	://momentjs.com
+n=5	://mozilla.org
+n=5	://nl.elastic.lgwebostv.com
+n=5	://ocsp.digicert.com
+n=5	://ocsp.quovadisoffshore.com
+n=5	://ocsp.suscerte.gob.ve
+n=5	://option
+n=5	://payments.google.com
+n=5	://people.mozilla.org	(utf16=3)
+n=5	://play.itunes.apple.com
+n=5	://quicksetcloud.com	(utf16=2)
+n=5	://rca.e-szigno.hu
+n=5	://rr1---sn-oj5hn5-5g.googlevideo.com
+n=5	://rr2---sn-5hne6nz6.googlevideo.com
+n=5	://rr3---sn-oj5hn5-5g.googlevideo.com
+n=5	://rr4---sn-5hne6nsd.googlevideo.com
+n=5	://schemas.upnp.org
+n=5	://search.goo.ne.jp
+n=5	://search.naver.com
+n=5	://search.yahoo.com
+n=5	://testcrl.marlin-tmo.com
+n=5	://tw.search.yahoo.com
+n=5	://uk.search.yahoo.com
+n=5	://wikipedia.org
+n=5	://www-
+n=5	://www.certicamara.com
+n=5	://www.css
+n=5	://www.ietf.org
+n=5	://www.intertrust.com
+n=5	://www.language
+n=5	://www.ms-studio.com	(utf16=2)
+n=5	://www.neptun.al
+n=5	://www.style
+n=5	://x1.c.lencr.org
+n=5	://x1.i.lencr.org
+n=5	://zarebin.ir
+n=4	://192.168.1.242:1646
+n=4	://UA-Compatible
+n=4	://auth.freeviewplay.net
+n=4	://blog.izs.me
+n=4	://bugs.chromium.org
+n=4	://certs.apple.com
+n=4	://clients3.google.com
+n=4	://clientservices.googleapis.com
+n=4	://developer.chrome.com
+n=4	://developers.google.com
+n=4	://duckduckgo.com
+n=4	://fb.me
+n=4	://font
+n=4	://googleads.g.doubleclick.net
+n=4	://hk.search.yahoo.com
+n=4	://httpbin.org
+n=4	://id.search.yahoo.com
+n=4	://img.platform.wurl.dev
+n=4	://iparticipation
+n=4	://issuetracker.google.com
+n=4	://it.search.yahoo.com
+n=4	://jsperf.com	(utf16=4)
+n=4	://lge-static.ottera.tv
+n=4	://link
+n=4	://local
+n=4	://marlin-drm.com
+n=4	://n8.io
+n=4	://no.search.yahoo.com
+n=4	://nova.rambler.ru
+n=4	://ocsp.accv.ex
+n=4	://ocsp.pki.gva.es
+n=4	://payments.youtube.com
+n=4	://play.google.com
+n=4	://redirect.lgsmartplatform.com
+n=4	://redux.js.org
+n=4	://rr1---sn-5hnekn7s.googlevideo.com
+n=4	://rr1---sn-oj5hn5-5u.googlevideo.com
+n=4	://rr3---sn-oj5hn5-5a.googlevideo.com
+n=4	://rr3---sn-oj5hn5-5v.googlevideo.com
+n=4	://se.search.yahoo.com
+n=4	://search.iminent.com
+n=4	://sourceforge.net
+n=4	://tc39.github.io
+n=4	://thinq.link
+n=4	://uytfe.sandbox.google.com
+n=4	://www.C
+n=4	://www.ask.com
+n=4	://www.google.co.id
+n=4	://www.kernel.org
+n=4	://www.libero.it
+n=4	://www.nonblocking.io	(utf16=4)
+n=4	://www.phys.uu.nl
+n=4	://www.qt.io
+n=4	://www.quovadis.bm
+n=4	://www.text-decoration:underthe
+n=4	://www.yandex.com.tr
+n=4	://xhr.spec.whatwg.org
+n=4	://xt
+n=4	://yandex.ru
+n=4	://yoondesign.comhttps:	(utf16=2)
+n=3	://.jpg
+n=3	://10.0.0.11:30010e
+n=3	://10.1.2.3:3000
+n=3	://An
+n=3	://Descriptionrelatively
+n=3	://aIn
+n=3	://according
+n=3	://addEventListenerresponsible
+n=3	://amg
+n=3	://amg00426-amg00426c31-amgplt0036.playout.now3.amagi.tv
+n=3	://amg02873-amg02873c1-lg-nl-10570.playouts.now.amagi.tv
+n=3	://applicationslink
+n=3	://appnameresource.blob.core.windows.net
+n=3	://at.search.yahoo.com
+n=3	://buscador.terra.es
+n=3	://caolan.github.io
+n=3	://ch.search.yahoo.com
+n=3	://chromestatus.com
+n=3	://clients1.google.com
+n=3	://clients5.google.com
+n=3	://connect-client.lgthinq.com
+n=3	://crl.pki.wellsfargo.com
+n=3	://crrev.com
+n=3	://crt.r2s19.amazontrust.com
+n=3	://docs.google.com
+n=3	://doh.cleanbrowsing.org
+n=3	://downloads.palm.com
+n=3	://e
+n=3	://eic.ads.lgtvcommon.com:9010
+n=3	://eligibility-panelresearch.googlevideo.com
+n=3	://encoding
+n=3	://encoding.spec.whatwg.org
+n=3	://familiar
+n=3	://familylink.google.com
+n=3	://feedback-pa.clients6.google.com
+n=3	://freedesktop.org
+n=3	://gist.github.com
+n=3	://gstatic.com
+n=3	://html4
+n=3	://i
+n=3	://imEnglish
+n=3	://infra.spec.whatwg.org
+n=3	://inputtools.google.com
+n=3	://interested
+n=3	://iptc.org
+n=3	://jnn-pa.googleapis.com
+n=3	://lg.com
+n=3	://lh3.googleusercontent.com
+n=3	://linear-1006.frequency.stream
+n=3	://linear-252.frequency.stream	(utf16=1)
+n=3	://mathematicsmargin-top:eventually
+n=3	://mobile-data.onetrust.io
+n=3	://n	(utf16=2)
+n=3	://navigation
+n=3	://nl.rdx2.nextlgsdp.com
+n=3	://ocsp.accv.e
+n=3	://ocsp.r2s19.amazontrust.com
+n=3	://pubs.opengroup.org
+n=3	://px
+n=3	://qc.search.yahoo.com
+n=3	://qt2-ngfts	(utf16=3)
+n=3	://rr1---sn-u15hn5-58.googlevideo.com
+n=3	://rr3---sn-oj5hn5-5t.googlevideo.com
+n=3	://rr3---sn-u15hn5-51.googlevideo.com
+n=3	://rr4---sn-5hne6nz6.googlevideo.com	(utf16=2)
+n=3	://rr4---sn-oj5hn5-5g.googlevideo.com
+n=3	://rr4---sn-u15hn5-5h.googlevideo.com	(utf16=2)
+n=3	://rr5---sn-oj5hn5-5f.googlevideo.com
+n=3	://s;text-align:centerfont-weight
+n=3	://scone-pa.clients6.google.com
+n=3	://search.incredibar.com
+n=3	://search.seznam.cz
+n=3	://search.softonic.com
+n=3	://site_name
+n=3	://start.sweetpacks.com
+n=3	://staticsuggested
+n=3	://style
+n=3	://tools.google.com
+n=3	://translate-pa.googleapis.com
+n=3	://translate.google.com
+n=3	://w3c.github.io
+n=3	://whether
+n=3	://wiki
+n=3	://wpad
+n=3	://www.World
+n=3	://www.albeu.com
+n=3	://www.balkanweb.com
+n=3	://www.cl.cam.ac.uk
+n=3	://www.elobservador.com.uy
+n=3	://www.givero.com
+n=3	://www.google.co.jp
+n=3	://www.google.com.hk
+n=3	://www.google.com.tr
+n=3	://www.googleadservices.com
+n=3	://www.hortcut
+n=3	://www.icon
+n=3	://www.interpretation
+n=3	://www.national-lottery.co.uk	(utf16=1)
+n=3	://www.nona.de
+n=3	://www.opensource.org	(utf16=3)
+n=3	://www.openssl.org
+n=3	://www.sapo.pt
+n=3	://www.seznam.cz
+n=3	://www.softonic.com	(utf16=1)
+n=3	://www.walla.co.il
+n=3	://www.years
+n=3	://www.zoznam.sk
+n=3	://y
+n=3	://yandex.st
+n=3	://youtube.com
+n=3	://yr1.c.lencr.org
+n=3	://yr1.i.lencr.org
+n=3	://yr2.c.lencr.org
+n=2	://%s%s
+n=2	://0pointer.de
+n=2	://10.0.0.11:3001D
+n=2	://127.0.0.1
+n=2	://172.21.15.130
+n=2	://1b271ebc0d4549309b7b320880c28327.mediatailor.us-west-2.amazonaws.com
+n=2	://2520d692e15e4e329e855d785bc5f938.mediatailor.us-east-1.amazonaws.com
+n=2	://2x.io
+n=2	://4b435944.wurl.com
+n=2	://53455f64.wurl.com
+n=2	://67d8b4bd.wurl.com
+n=2	://6bedc76f.wurl.com
+n=2	://6cfd7bbd.wurl.com
+n=2	://76657c9c.wurl.com	(utf16=1)
+n=2	://::ffff:192.168.111.8:3000
+n=2	://EVIntl-ccrt.gwww.gicert.com
+n=2	://In
+n=2	://action-rakuten-tv-nl.fast.rakuten.tv	(utf16=1)
+n=2	://ads.google.com
+n=2	://ajax.googleapis.com
+n=2	://amg00218-amg00218c1-lg-nl-2760.playouts.now.amagi.tv
+n=2	://amg00654-itv-amg00654c24-lg-nl-11435.playouts.now.amagi.tv
+n=2	://amg00672-amg00672c7-amgplt0036.playout.now3.amagi.tv
+n=2	://amg01076-lightning-amg01076c12-lg-nl-8581.playouts.now.amagi.tv
+n=2	://amg01444-amg01444c13-lg-us-8299.playouts.now.amagi.tv
+n=2	://amg01470-atpmedia-amg01470c1-lg-gb-11535.playouts.now.amagi.tv
+n=2	://amg01715-amg01715c2-amgplt0036.playout.now3.amagi.tv
+n=2	://amg01715-amg01715c3-amgplt0036.playout.now3.amagi.tv
+n=2	://amg01715-amg01715c4-amgplt0036.playout.now3.amagi.tv
+n=2	://amg01796-fastmedia-amg01796c19-lg-gb-7456.playouts.now.amagi.tv
+n=2	://amg01821-amg01821c92-amgplt0036.playout.now3.amagi.tv
+n=2	://amg02703-amg02703c47-amgplt0036.playout.now3.amagi.tv
+n=2	://amg02784-amg02784c2-amgplt0036.playout.now3.amagi.tv	(utf16=1)
+n=2	://amg12058-c15studio-amg12058c9-lg-nl-8415.playouts.now.amagi.tv
+n=2	://amg24244-amg24244c1-amgplt0036.playout.now3.amagi.tv
+n=2	://amg27847-amg27847c1-amgplt0036.playout.now3.amagi.tv
+n=2	://analytics.google.com
+n=2	://api.flutter.dev
+n=2	://apis.google.com
+n=2	://apserverbag.cdn-apple.com
+n=2	://autoblog-tv-nl-nl.fast.rakuten.tv
+n=2	://buscador.softonic.com
+n=2	://buscar.terra.com.ar
+n=2	://c
+n=2	://c.gle
+n=2	://cairographics.org
+n=2	://chromecast-staging.sandbox.google.com
+n=2	://chromewebstore.google.com
+n=2	://coccoc.com
+n=2	://connect.sbcsvl.com
+n=2	://connectivitycheck.gstatic.com
+n=2	://crbug
+n=2	://cript
+n=2	://crl.apple.com
+n=2	://crl.globalsign.com
+n=2	://crl.r2s19.amazontrust.com
+n=2	://csr.dtv.fi
+n=2	://d31l2nn7dlh4li.cloudfront.net
+n=2	://d3bd0tgyk368z1.cloudfront.net
+n=2	://daiconnect.com
+n=2	://datatracker.ietf.org
+n=2	://de.search.yahoo.com
+n=2	://dejavu-fonts.github.io
+n=2	://dev.w3.org
+n=2	://dictionaryperceptionrevolutionfoundationpx;height:successfulsupportersmillenniumhis
+n=2	://dk.search.yahoo.com
+n=2	://e4c354f5.wurl.com	(utf16=2)
+n=2	://ead27e3e.wurl.com
+n=2	://eic
+n=2	://en.softonic.com
+n=2	://es.search.yahoo.com
+n=2	://f10.pmo.ee
+n=2	://families.google.com
+n=2	://fi.search.yahoo.com
+n=2	://find.in.gr
+n=2	://forms.gle
+n=2	://fr.search.yahoo.com
+n=2	://fullscreen.spec.whatwg.org
+n=2	://fundingchoices.google.com
+n=2	://futuretv.dtgtesting.com
+n=2	://g
+n=2	://g.co
+n=2	://gitlab.gnome.org
+n=2	://go
+n=2	://google.com
+n=2	://gql.twitch.tv
+n=2	://gvt6.com
+n=2	://hlm.lge.com	(utf16=2)
+n=2	://imgs.sapo.pt
+n=2	://interpreted
+n=2	://karmasearch.org
+n=2	://kic.cdpsvc.lgtvcommon.com	(utf16=2)
+n=2	://kr.lgappstv.com
+n=2	://kstatic.googleusercontent.com
+n=2	://lh3.ggpht.com
+n=2	://lh4.ggpht.com
+n=2	://lh4.googleusercontent.com
+n=2	://lh5.ggpht.com
+n=2	://lh5.googleusercontent.com
+n=2	://lh6.ggpht.com
+n=2	://lh6.googleusercontent.com
+n=2	://linear-1224.frequency.stream
+n=2	://linear-1279.frequency.stream
+n=2	://m
+n=2	://messages.google.com
+n=2	://meta.ua
+n=2	://metager.de
+n=2	://msdn.microsoft.com
+n=2	://msolookup.quicksetcloud.com
+n=2	://myaccount.google.com
+n=2	://myactivity.google.com
+n=2	://myadcenter.google.com
+n=2	://ngfts
+n=2	://ngfts.tv
+n=2	://ngfts.tv.wis
+n=2	://nigma.ru
+n=2	://nl.softonic.com
+n=2	://ns.ad
+n=2	://ns.apple.com
+n=2	://ns.google.com
+n=2	://oceanhero.today
+n=2	://ocsp.suscerte.gob.ve0A
+n=2	://ok.hu
+n=2	://one.google.com
+n=2	://optee.readthedocs.io
+n=2	://p
+n=2	://panda-search.org
+n=2	://pesquisa.sapo.pt
+n=2	://play-lh.googleusercontent.com
+n=2	://public.dns.iij.jp
+n=2	://publickeyservice.msmt.aws.privacysandboxservices.com
+n=2	://publickeyservice.msmt.gcp.privacysandboxservices.com
+n=2	://qt2-kic.cdpsvc.lgtvcommon.com	(utf16=2)
+n=2	://relaxng.org
+n=2	://rr1---sn-5hne6nsk.googlevideo.com
+n=2	://rr1---sn-5hne6nsy.googlevideo.com
+n=2	://rr1---sn-5hne6nsz.googlevideo.com
+n=2	://rr1---sn-5hne6nz6.googlevideo.com
+n=2	://rr1---sn-oj5hn5-50.googlevideo.com
+n=2	://rr1---sn-oj5hn5-5f.googlevideo.com
+n=2	://rr1---sn-u15hn5-5a.googlevideo.com
+n=2	://rr1---sn-u15hn5-5n.googlevideo.com
+n=2	://rr2---sn-5hnekn7s.googlevideo.com
+n=2	://rr2---sn-oj5hn5-5f.googlevideo.com
+n=2	://rr2---sn-oj5hn5-5t.googlevideo.com
+n=2	://rr2---sn-u15hn5-51.googlevideo.com
+n=2	://rr2---sn-u15hn5-58.googlevideo.com
+n=2	://rr2---sn-u15hn5-5m.googlevideo.com
+n=2	://rr2---sn-u15hn5-5n.googlevideo.com
+n=2	://rr3---sn-u15hn5-5n.googlevideo.com
+n=2	://rr3---sn-u15hn5-c5.googlevideo.com
+n=2	://rr3---sn-u15hn5-cc.googlevideo.com
+n=2	://rr4---sn-u15hn5-59.googlevideo.com
+n=2	://rr4---sn-u15hn5-5n.googlevideo.com
+n=2	://rr4---sn-u15hn5-cc.googlevideo.com
+n=2	://rr5---sn-5hnekn76.googlevideo.com
+n=2	://rr5---sn-5hnekn7d.googlevideo.com
+n=2	://rr5---sn-5hnekn7l.googlevideo.com
+n=2	://rr5---sn-5hnekn7z.googlevideo.com
+n=2	://rr5---sn-oj5hn5-55.googlevideo.com
+n=2	://rr5---sn-u15hn5-5n.googlevideo.com
+n=2	://rr5---sn-u15hn5-5o.googlevideo.com
+n=2	://rr5---sn-u15hn5-5t.googlevideo.com
+n=2	://s
+n=2	://s.yimg.com
+n=2	://s2.googleusercontent.com
+n=2	://schema.omg.org
+n=2	://scripts.sil.org	(utf16=1)
+n=2	://search.brave.com
+n=2	://search.imesh.net
+n=2	://search.lilo.org
+n=2	://search.sweetim.com
+n=2	://search.tut.by
+n=2	://search.walla.co.il
+n=2	://searchfunmoods.com
+n=2	://sec.ifuser.jp
+n=2	://secure.travis-ci.org
+n=2	://sites.google.com
+n=2	://smarttv.lge.ua
+n=2	://stackoverflow.com
+n=2	://start.iminent.com
+n=2	://svgwg.org
+n=2	://tagmanager.marktplaats.nl
+n=2	://tootallnate.net
+n=2	://top-movies-rakuten-tv-nl.fast.rakuten.tv
+n=2	://translate.googleapis.com
+n=2	://tw.iqiyi.com
+n=2	://tw.yahoo.com
+n=2	://unisolated.invalid
+n=2	://user:pass@host
+n=2	://vi-tv-nl-nl.fast.rakuten.tv
+n=2	://was
+n=2	://web-green-qa.youtube.com
+n=2	://web-integration-qa.youtube.com
+n=2	://web-release-qa.youtube.com
+n=2	://www.
+n=2	://www.163.com	(utf16=1)
+n=2	://www.337.com	(utf16=2)
+n=2	://www.3839.com	(utf16=2)
+n=2	://www.52pk.com	(utf16=2)
+n=2	://www.Z
+n=2	://www.accountonline.com
+n=2	://www.addictinggames.com
+n=2	://www.aiim.org
+n=2	://www.amazon.co.jp	(utf16=1)
+n=2	://www.americanas.com.br
+n=2	://www.apontador.com.br
+n=2	://www.att.net	(utf16=2)
+n=2	://www.bankofamerica.com
+n=2	://www.bbc.co.uk
+n=2	://www.bigfishgames.com
+n=2	://www.blogspot.com
+n=2	://www.dailymail.co.uk
+n=2	://www.dailymotion.com
+n=2	://www.disig.sk
+n=2	://www.echoroukonline.com
+n=2	://www.ecosia.org
+n=2	://www.exoplanetwar.com
+n=2	://www.girlsgogames.com
+n=2	://www.google-analytics.com
+n=2	://www.google.ad
+n=2	://www.google.ae
+n=2	://www.google.al
+n=2	://www.google.am
+n=2	://www.google.as
+n=2	://www.google.at
+n=2	://www.google.az
+n=2	://www.google.ba
+n=2	://www.google.be
+n=2	://www.google.bf
+n=2	://www.google.bg
+n=2	://www.google.bi
+n=2	://www.google.bj
+n=2	://www.google.bs
+n=2	://www.google.bt
+n=2	://www.google.by
+n=2	://www.google.ca
+n=2	://www.google.cd
+n=2	://www.google.cf
+n=2	://www.google.cg
+n=2	://www.google.ch
+n=2	://www.gry.pl	(utf16=2)
+n=2	://www.huffingtonpost.com
+n=2	://www.ifpi.org
+n=2	://www.info.com
+n=2	://www.iqiyipic.com
+n=2	://www.iwon.com	(utf16=2)
+n=2	://www.jedlsoft.com
+n=2	://www.king.com	(utf16=2)
+n=2	://www.lg.co.krwww.YoonDesign.comhttp:	(utf16=2)
+n=2	://www.live.com
+n=2	://www.mako.co.il
+n=2	://www.me.com	(utf16=2)
+n=2	://www.mojeek.com
+n=2	://www.moshimonsters.com
+n=2	://www.ms-studio.comCopyright	(utf16=1)
+n=2	://www.msn.com
+n=2	://www.mt.co.kr	(utf16=2)
+n=2	://www.mywebsearch.com
+n=2	://www.nrk.no
+n=2	://www.odnoklassniki.ru
+n=2	://www.opengis.net
+n=2	://www.partycasino.com
+n=2	://www.pconline.com.cn
+n=2	://www.photobucket.com
+n=2	://www.plentyoffish.com
+n=2	://www.privacywall.org
+n=2	://www.qqtn.com	(utf16=2)
+n=2	://www.recent
+n=2	://www.righthealth.com
+n=2	://www.softonic.com.br
+n=2	://www.topografix.com
+n=2	://www.translationcircle.com
+n=2	://www.tripadvisor.com
+n=2	://www.vagalume.com.br
+n=2	://www.verizonwireless.com
+n=2	://www.wencodeURIComponent
+n=2	://www.wikipedia.org
+n=2	://www.wp.pl
+n=2	://www.xbox.com	(utf16=2)
+n=2	://www.yahoo.com
+n=2	://www.youtube.com%y
+n=2	://www.youtubeeducation.com
+n=2	://www.zhcw.com	(utf16=2)
+n=2	://wwwP
+n=2	://xmlsoft.org
+n=2	://youtube.googleapis.com
+n=2	://youtubei.googleapis.com
+n=2	://yr.c.lencr.org
+n=2	://yr.i.lencr.org
+n=2	://yr2.i.lencr.org
+n=2	://yt-web-green.corp.youtube.com
+n=2	://yt3.googleusercontent.com
+n=2	://yt4.ggpht.com
+n=2	://yt4.googleusercontent.com
+n=1	://%s.%s
+n=1	://%s:%d
+n=1	://%s:%d%s
+n=1	://&Eo.~2.w
+n=1	://.dng
+n=1	://0d6b4aeaec7f42e4bbba9f604be99552.mediatailor
+n=1	://10	(utf16=1)
+n=1	://10.0.0.10:8	(utf16=1)
+n=1	://10.0.0.10:8080D0942189B70F913526511B970AFD3C1B
+n=1	://10.0.0.11:1133
+n=1	://10.0.0.11:300	(utf16=1)
+n=1	://10.0.0.11:3001R
+n=1	://10.0.0.11:300i
+n=1	://10.0g
+n=1	://11f6c61dfe284cbaa0e7f408877f324c.mediatailor.us-east-1.amazonaws.com
+n=1	://127.0E
+n=1	://192.168.1.1:808r
+n=1	://1gr.cz
+n=1	://22Detail%22%2C%20%22chId%22%3A%20%22rtv_nl_6054%22%2C%20%22caller%22%3A%20%22LGChannelsShelf%22%7D
+n=1	://22cbc86c.wurl.com
+n=1	://24d6249c.wurl.com
+n=1	://2df34f7ed3de431f958ea09cc15503dd.mediatailor.us-east-1.amazonaws.com
+n=1	://313450c6bc9745ff9a26036dd13dafea.mediatailor.us-east-1.amazonaws.com
+n=1	://322f8eb3.wurl.com
+n=1	://3355af96.wurl.com
+n=1	://59c16c21a36e404587d3568017bb5e43.mediatailor.us-east-1.amazonaws.com
+n=1	://62d74caf.wurl.com
+n=1	://6658266d.wurl.com
+n=1	://71e79566a0c24745ae0a1bf113abf999.mediatailor.us-east-1.amazonaws.com
+n=1	://76e635fd.wurl.com
+n=1	://7tv.app
+n=1	://7tv.io
+n=1	://8a28eb77.wurl.com
+n=1	://9bfa2a98.wurl.com
+n=1	://9dea2bda.wurl.com
+n=1	://9f9eb569.wurl.com
+n=1	://BPns
+n=1	://C
+n=1	://EIC.tv.wiselg.com
+n=1	://L
+n=1	://N
+n=1	://NL.info.lgsmartad.com:443
+n=1	://NL.rdx2.nextlgsdp.com
+n=1	://P
+n=1	://X
+n=1	://a5.mzstatic.com
+n=1	://a@b?@c
+n=1	://a@b@c
+n=1	://ac.ecosia.org
+n=1	://ac.search.naver.com
+n=1	://acba8c89b6ee44369f3c7b1b26ce84a0.mediatailor.us-east-1.amazonaws.com
+n=1	://accountcapabilities-pa.googleapis.com
+n=1	://accounts
+n=1	://admin.youtube.com
+n=1	://ads.lgtvcommon.com:9010
+n=1	://ads.lgtvcommon.com:9020
+n=1	://aftershock-real-crime-nl.fast.rakuten.tv
+n=1	://aic-qt2-ngfts.lge.com
+n=1	://ak.apnstatic.com
+n=1	://albeu.com
+n=1	://alekberg.net
+n=1	://alphonso.tv
+n=1	://amg00090-blueantcanada-amg00090c4-lg-nl-814.playo
+n=1	://amg00276-aenetwork-amg00276c15-lg-nl-3757.playouts.now.amagi.tv
+n=1	://amg00276-aenetwork-amg00276c16-lg-nl-3789.playouts.now.amagi.tv
+n=1	://amg00276-aenetwork-amg00276c18-lg-nl-3918.playouts.now.amagi.tv
+n=1	://amg00426-lds-amg00426c17-lg-nl-10264.playouts.now.amagi.tv
+n=1	://amg00627-banijay-amg00627c28-lg-nl-4252.playouts.now.amagi.tv
+n=1	://amg00654-itv-amg00654c2-lg-nl-11436.playouts.now.amagi.tv
+n=1	://amg00672-amg00672c6-amgplt0036.playout.now3.amagi.tv
+n=1	://amg00672-amg00672c8-amgplt0036.playout.now3.amagi.tv
+n=1	://amg00672-amg00672c9-amgplt0036.playout.now3.amagi.tv
+n=1	://amg00735-amg00735c25-lg-nl-3632.playouts.now.amagi.tv
+n=1	://amg00771-amg00771c20-amgplt0036.playout.now3.amagi.tv
+n=1	://amg00861-terncloud-amg00861c22-lg-nl-9058.playouts.now.amagi.tv
+n=1	://amg00861-terncloud-amg00861c7-lg-nl-9005.playouts.now.amagi.tv
+n=1	://amg01076-amg01076c19-lg-nl-10333.playouts.now.amagi.tv
+n=1	://amg01076-lightning-amg01076c1-lg-nl-3978.playouts.now.amagi.tv
+n=1	://amg01076-lightning-amg01076c3-lg-nl-10361.playouts.now.amagi.tv
+n=1	://amg01076-lightning-amg01076c7-lg-nl-3964.playouts.now.amagi.tv
+n=1	://amg01079-nbcuuk-amg01079c1-lg-nl-2036.playouts.now.amagi.tv
+n=1	://amg01082-amg01082c1-amgplt0036.playout.now3.amagi.tv
+n=1	://amg01243-xite-amg01243c27-lg-nl-10593.playouts.now.amagi.tv
+n=1	://amg01243-xite-amg01243c28-lg-nl-10588.playouts.now.amagi.tv
+n=1	://amg01243-xite-amg01243c29-lg-nl-10589.playouts.now.amagi.tv
+n=1	://amg01243-xite-amg01243c30-lg-nl-10592.playouts.now.amagi.tv
+n=1	://amg01243-xite-amg01243c31-lg-nl-10594.playouts.now.amagi.tv
+n=1	://amg01243-xite-amg01243c33-lg-nl-10590.playouts.now.amagi.tv
+n=1	://amg01546-fashiontv-amg01546c1-lg-nl-9572.playouts.now.amagi.tv
+n=1	://amg01639-youlook-amg01639c2-lg-nl-10651.playouts.now.amagi.tv	(utf16=1)
+n=1	://amg01639-youlook-amg01639c7-lg-nl-10831.playouts.now.amagi.tv
+n=1	://amg01639-youlook-amg01639c9-lg-nl-10837.playouts.now.amagi.tv
+n=1	://amg01775-amg01775c2-amgplt0036.playout.now3.amagi.tv
+n=1	://amg01821-lovetv-amg01821c5-l	(utf16=1)
+n=1	://amg01821-lovetv-amg01821c8-lg-nl-733.playouts.now.amagi.tv
+n=1	://amg01823-amg01823c1-lg-nl-10090.playouts.now.amagi.tv
+n=1	://amg02134-amg02134c1-amgplt0036.playout
+n=1	://amg02703-amg02703c48-amgplt0036.playout.now3.amagi.tv
+n=1	://amg17560-fcb-amg17560c1-lg-nl-7352.playouts.now.amagi.tv
+n=1	://amg22077-amg22077c20-amgplt0036.playout.now3.amagi.tv
+n=1	://amg22077-amg22077c55-amgplt0036.playout.now3.amagi.tv
+n=1	://amg27604-amg27604c1-amgplt0036.playout.now3.amagi.tv
+n=1	://amg30656-amg30656c1-amgplt0036.playout.now3.amagi.tv
+n=1	://amg30656-amg30656c2-amgplt0036.playout.now3.amagi.tv
+n=1	://amg30656-amg30656c3-amgplt0036.playout.now3.amagi.tv
+n=1	://android.com
+n=1	://ao
+n=1	://aomedia.org
+n=1	://aomediacodec.github.io
+n=1	://api.betterttv.net
+n=1	://api.frankerfacez.com
+n=1	://api.karmasearch.org
+n=1	://api.oceanhero.today
+n=1	://app.blacknut.com
+n=1	://app.lgwebostv.com
+n=1	://appassets.androidplatform.net
+n=1	://arianna.libero.it
+n=1	://ars.ifuser.jp
+n=1	://assets.twitch.tv
+n=1	://autocomplete.nigma.ru
+n=1	://autopush-realtimemediaservices-pa.sandbox.googleapis.com
+n=1	://betterttv.net
+n=1	://blog.chromium.org
+n=1	://bright-tv-nl-nl.fast.rakuten.tv
+n=1	://buH
+n=1	://bugM
+n=1	://bugreports.qt.io
+n=1	://bugs.chY
+n=1	://bugs.p
+n=1	://bugs.py
+n=1	://bugs.webkit.org
+n=1	://buscador.terra.com.ar
+n=1	://c.android.clients.google.com
+n=1	://c.bigcache.googleapis.com
+n=1	://c.doc-0-0-sj.sj.googleusercontent.com
+n=1	://c.docs.google.com
+n=1	://c.drive.google.com
+n=1	://c.googlesyndication.com
+n=1	://c.pack.google.com
+n=1	://c.play.google.com
+n=1	://c.youtube.com
+n=1	://ca.disig.sk
+n=1	://cacert
+n=1	://cacerts.digicert
+n=1	://cbb007b04906.j.cloudfront.hls.ttvnw.net
+n=1	://cdn.7tv.app
+n=1	://cdn.betterttv.net
+n=1	://cdn.crhoy.com
+n=1	://cdn.ecosia.org
+n=1	://cdn.prod.website-files.com
+n=1	://cdn.search.brave.com
+n=1	://cdn8.cgixix.com
+n=1	://chrome-devtools-frontend.appspot.com
+n=1	://chrome.cloudflare-dns.com
+n=1	://chrome.google.com
+n=1	://chromium.dns.nextdns.io
+n=1	://cla.developers.google.com
+n=1	://classroom.googleapis.com
+n=1	://cleanbrowsing.org
+n=1	://clients4.google.com
+n=1	://cloudfront.hls.ttvnw.net
+n=1	://cobalt.googlesource.com
+n=1	://code.activestate.com
+n=1	://collab.lge.com
+n=1	://common.lgthinq.com
+n=1	://content.v
+n=1	://crB
+n=1	://creativecommons.org
+n=1	://criu.org
+n=1	://crl.netsolssl.co
+n=1	://crl.pkioverheid.nl
+n=1	://crl.tiv
+n=1	://cs.chromium.org
+n=1	://d
+n=1	://d1bl
+n=1	://d1bl6tskrpq
+n=1	://d3js.org
+n=1	://d92da564.wurl.com
+n=1	://dEzli
+n=1	://dartbug.com
+n=1	://debugsettings-pa.googleapis.com
+n=1	://ded4baab.wurl.com
+n=1	://dejavu
+n=1	://dev.chromium.org
+n=1	://developer.apple.com
+n=1	://developers.cloudflare.com
+n=1	://device-provisioning.googleapis.com
+n=1	://dictionaryperceptionrevolutionfoundationpx;heiY
+n=1	://discourse.libsdl.org
+n=1	://dl.gmx.com
+n=1	://dns.google
+n=1	://dns.levonet.sk
+n=1	://dns.quad9.net
+n=1	://dns.sb
+n=1	://dns10.quad9.net
+n=1	://dns11.quad9.net
+n=1	://dns64.dns.google
+n=1	://dnsnl.alekberg.net
+n=1	://docs.microsoft.com
+n=1	://docs.pyR
+n=1	://doh-01.spectrum.com
+n=1	://doh-02.spectrum.com
+n=1	://doh.cox.net
+n=1	://doh.dns.sb
+n=1	://doh.familyshield.opendns.com
+n=1	://doh.opendns.com
+n=1	://doh.quickline.ch
+n=1	://doh.xfinity.com
+n=1	://drafts.csswg.org
+n=1	://dts.search-results.com
+n=1	://e2d63c38.wurl.com
+n=1	://e7c5f6247c3a429fb27be861d47d29c7.mediatailor.us-east-1.amazonaws.com
+n=1	://e7e3b00592d54491bc8db7a057d6a3ed.mediatailor.us-west-2.amazonaws.com
+n=1	://ebimg.dk
+n=1	://eiY
+n=1	://eic-ngfts
+n=1	://eic-ngfts.l
+n=1	://eic-ngfts.tv.wiseA
+n=1	://eic-ngfts.tv.wiseline0withend
+n=1	://eic-ngfts.tv.wisthrow_length_errorPKc
+n=1	://eic-ngftscode=SPORT_GN_IMG&file_path=
+n=1	://eic.ads
+n=1	://eic.ads.lgtvc
+n=1	://eic.ads.lgtvcommon.com:90	(utf16=1)
+n=1	://eic.im
+n=1	://eic.imag
+n=1	://eic.imagesvc.lgtvcomm
+n=1	://eic.lab.lgtvcommon.cQ
+n=1	://eic.lgchhomeapp.lgtvcommon.com
+n=1	://eic1ne
+n=1	://einaros.github.com
+n=1	://elastic.lgwebostv.com
+n=1	://en.wikiB
+n=1	://esdiscuss.org
+n=1	://euc11.playlist.ttvnw.net
+n=1	://example.com
+n=1	://exslt.org
+n=1	://f677d2ce1d74470bafbcc82fb5d4b9d5.mediatailor.us-east-1.amazonaws.com
+n=1	://fcm.googleapis.com
+n=1	://feed
+n=1	://feed.snap.do
+n=1	://feed.snapdo.com
+n=1	://fetch.spec.whatwg.org
+n=1	://flutter.dev
+n=1	://frI
+n=1	://frankerfacez.com
+n=1	://fvp-auth.testing.digitaluk.co.uk
+n=1	://g2.delphi.lv
+n=1	://gJIub
+n=1	://gO
+n=1	://gRTubL
+n=1	://gcc.gnu.org
+n=1	://gcm-http.googleapis.com
+n=1	://gcp.gvt2.com
+n=1	://gcp.gvt6.com
+n=1	://gdata.youtube.com
+n=1	://gismeteo.by
+n=1	://git
+n=1	://github
+n=1	://github.githubassets.com
+n=1	://githubJ
+n=1	://github_;m
+n=1	://githubassets.com
+n=1	://gition
+n=1	://go.imgsmail.ru
+n=1	://goo.gle
+n=1	://google-analytics.com
+n=1	://googletagmanager.com
+n=1	://googlevideo.com
+n=1	://goto
+n=1	://gpuweb.github.io
+n=1	://gvt1.com
+n=1	://gvt2.com
+n=1	://hbbtv.rtegroup.ie
+n=1	://he-eu-ai.lgthinq.co
+n=1	://hlm.lge.H
+n=1	://hls.ttvnw.net
+n=1	://hobbycoding.posterous.com
+n=1	://home-devices.googleapis.com
+n=1	://i-viapla
+n=1	://i-viaplay
+n=1	://i-viaplay-c
+n=1	://i-viaplay-cop
+n=1	://i.rl0.ru
+n=1	://i.wp.pl
+n=1	://icl.com
+n=1	://imag
+n=1	://image.xumo.com
+n=1	://imgs.sap
+n=1	://imgs.sapm
+n=1	://ingest.sentry.io
+n=1	://invisible-island.net
+n=1	://ipv4.connman.net
+n=1	://ipv6.connman.net
+n=1	://j
+n=1	://j.cloudfront.hls.ttvnw.net
+n=1	://java.sun.com
+n=1	://joe:secret@www.host.com:123
+n=1	://json
+n=1	://jtvnw.net
+n=1	://kr+e
+n=1	://kr.lgeapi.com
+n=1	://learn.microsoft.com
+n=1	://lg.t
+n=1	://lgblog.kz
+n=1	://lgblog.uz
+n=1	://lgtvcommon.com:9010
+n=1	://lgtvcommon.com:9020
+n=1	://lgwebostv.com
+n=1	://lh5.ggp
+n=1	://linear-1006.fre
+n=1	://linear-1006.frequency.s
+n=1	://linear-1683.frequency.stream
+n=1	://linkurystoragenorthus.blob.core.windows.net
+n=1	://linux.die.net
+n=1	://lists.w3.org
+n=1	://logo.M
+n=1	://lss.sse-iacapps.com
+n=1	://luna.amazon.com
+n=1	://marca.com
+n=1	://mathiasbynens.be
+n=1	://mediaservices-dev.cdn-apple.com
+n=1	://membership.lgwebostv.com
+n=1	://metager.org
+n=1	://modp.com
+n=1	://monitoring.url.loader.factory.invalid
+n=1	://ms1.iol.it
+n=1	://msdn.microsoft.U
+n=1	://musicbrainz.org
+n=1	://myaccount.google.c
+n=1	://mysearch.sweetpacks.com
+n=1	://mystart.incredibar.com
+n=1	://narwhaljs.org
+n=1	://nextdns.io
+n=1	://nextlgsdp.com
+n=1	://ng
+n=1	://ngft
+n=1	://ngftason
+n=1	://ngfts.lge
+n=1	://ngfts.lge.c
+n=1	://ngfts.lgq
+n=1	://ngftsY
+n=1	://nightwatchregistration-pa.googleapis.com
+n=1	://nl.ad.lgsmartad
+n=1	://nl.membership.lgwebo
+n=1	://no-color.org
+n=1	://nohost.com
+n=1	://ns.adobe
+n=1	://nsu.lge.com:5100
+n=1	://o278969.ingest.sentry.io
+n=1	://oauth2.googleapis.com
+n=1	://oauthaccountmanager.googleapis.com
+n=1	://oauthdelegation-pa.googleapis.com
+n=1	://oauthwebapi.azurewebsites.net
+n=1	://ocsp.accv.eH
+n=1	://ocsp.echost
+n=1	://ocsp.echostarR
+n=1	://ocsp.quovadisoffshore.co
+n=1	://ocsp.sectigo.com
+n=1	://ocsp.usertrust.com
+n=1	://ocsp.verisign.comP
+n=1	://ocsp2.globalsign.com
+n=1	://odvr.nic.cz
+n=1	://ok.ru
+n=1	://omaha-qa.sandbox.google.com
+n=1	://onetrust.io
+n=1	://onliner.by
+n=1	://pay.google.com
+n=1	://payments.sandbox.google.com
+n=1	://payments.sandbox.youtube.com
+n=1	://perfetto.dev
+n=1	://perserv-test.seacert.com
+n=1	://petalsearch.com
+n=1	://pform.net
+n=1	://phosphor-pa.googleapis.com
+n=1	://play.geforcenow.com
+n=1	://playlist.ttvnw.net
+n=1	://policy.camerfirma.X
+n=1	://preprod-home-devices.sandbox.google.com
+n=1	://presearch.com
+n=1	://promisesaplus.com
+n=1	://proxy4.rte.net.ru
+n=1	://pub
+n=1	://pub.dev
+n=1	://publickeyservice.aws.privacysandboxservices.com
+n=1	://puls24.mk
+n=1	://purl.oclc.org
+n=1	://python.org
+n=1	://q
+n=1	://qt2-%s.%s
+n=1	://qt2-kic.service.lgtvcommon.com
+n=1	://qtsotware.com
+n=1	://qual-e.appspot.com
+n=1	://repo.webosbrew.org
+n=1	://report-example.test
+n=1	://rf
+n=1	://rr1---sn-u15hn5-5m.googlevideo.com
+n=1	://rr2---sn-u15hn5-5v.googlevideoA
+n=1	://rr2---sn-x
+n=1	://rr5---sn-5hnekn7A
+n=1	://rte.net.ru
+n=1	://s.mzstatic.com
+n=1	://s.ytimg.com
+n=1	://sECDSA
+n=1	://sQUIC
+n=1	://search-static-dre.dbankcdn.com
+n=1	://search.gmx.co.uk
+n=1	://search.gmx.com
+n=1	://search.gmx.es
+n=1	://search.gmx.fr
+n=1	://search.privacywall.org
+n=1	://search.snap.do
+n=1	://search.snapdo.com
+n=1	://sentry.io
+n=1	://server1.example
+n=1	://server2.example
+n=1	://sourcemaps.info
+n=1	://sourceware.org
+n=1	://spade.twitch.tv
+n=1	://src.chD
+n=1	://src.chromium.org
+n=1	://ssl.gstatic.com
+n=1	://ssl.pstatic.net
+n=1	://staging-home-devices.sandbox.google.com
+n=1	://stat
+n=1	://static-cdn.jtvnw.net
+n=1	://static.cdninstagram.com
+n=1	://static.d
+n=1	://stu
+n=1	://su-ssl.lgG
+n=1	://su-ssl.lge.com
+n=1	://su.lge.com
+n=1	://suche.gmx.at
+n=1	://suche.gmx.net
+n=1	://suggest.panda-search.org
+n=1	://suggest.search.daum.net
+n=1	://suggest.yandex.ru
+n=1	://suggestion.baidu.com
+n=1	://suggestplugin.gmx.at
+n=1	://suggestplugin.gmx.co.uk
+n=1	://suggestplugin.gmx.com
+n=1	://suggestplugin.gmx.es
+n=1	://suggestplugin.gmx.fr
+n=1	://suggestplugin.gmx.net
+n=1	://suggestqueries-clients6.youtube.com
+n=1	://suggests.go.mail.ru
+n=1	://systemd.io
+n=1	://szukaj.wp.pl
+n=1	://t
+n=1	://tasks.googleapis.com
+n=1	://tc39.es
+n=1	://telegraaftv-nl-nl.fast.rakuten.tv
+n=1	://tmf-nl-nl.fast.rakuten.tv
+n=1	://top-movies-raku
+n=1	://travis-ci.org
+n=1	://ttvnw.net
+n=1	://tv.apple.com
+n=1	://tv.apple.comE
+n=1	://tv.twitch.tv
+n=1	://tv.wiselg.com
+n=1	://twitch.tv
+n=1	://un
+n=1	://userguide.icu-project.org
+n=1	://v8.dev
+n=1	://vd2gposa1l.execute-api.eu-west-2.amazonaws.com
+n=1	://vi-tv-n
+n=1	://viacon.corp.google.com
+n=1	://vk.com
+n=1	://wB
+n=1	://wd
+n=1	://webosbrew.org
+n=1	://webrtc.googlesource.com
+n=1	://websocket.org
+n=1	://wicg.github.io
+n=1	://wiki.greasespot.net
+n=1	://wiki.squid-cache.org
+n=1	://wiselg.com
+n=1	://wwAddress
+n=1	://wwB%t
+n=1	://wwph.org
+n=1	://www+x
+n=1	://www.126.com	(utf16=1)
+n=1	://www.17173.com	(utf16=1)
+n=1	://www.27.cn	(utf16=1)
+n=1	://www.360buy.com	(utf16=1)
+n=1	://www.4399.com	(utf16=1)
+n=1	://www.49you.com	(utf16=1)
+n=1	://www.726.com	(utf16=1)
+n=1	://www.7k7k.com	(utf16=1)
+n=1	://www.abisource.com
+n=1	://www.abril.com.br	(utf16=1)
+n=1	://www.adobe.com
+n=1	://www.agame.com	(utf16=1)
+n=1	://www.aipai.com	(utf16=1)
+n=1	://www.amazon
+n=1	://www.amazon.com.br
+n=1	://www.amazon.com.mx
+n=1	://www.americanexpress.com
+n=1	://www.ascc.net
+n=1	://www.ascendercorp.com	(utf16=1)
+n=1	://www.autohome.com.cn
+n=1	://www.b92.net
+n=1	://www.badoo.com	(utf16=1)
+n=1	://www.bankmellat.ir
+n=1	://www.barbie.com	(utf16=1)
+n=1	://www.barnesandnoble.com
+n=1	://www.binge
+n=1	://www.bradesco.com.br	(utf16=1)
+n=1	://www.brothersoft.com
+n=1	://www.brynosaurus.com
+n=1	://www.bt.dk
+n=1	://www.c
+n=1	://www.ca
+n=1	://www.caixa.gov.br	(utf16=1)
+n=1	://www.cartoonnetwork.com
+n=1	://www.changyou.com	(utf16=1)
+n=1	://www.cisco.com
+n=1	://www.cocolog-nifty.com
+n=1	://www.color.org
+n=1	://www.commentcamarche.net
+n=1	://www.continental.com	(utf16=1)
+n=1	://www.credit-agricole.fr
+n=1	://www.cwi.nl
+n=1	://www.d-t
+n=1	://www.demo2s.com
+n=1	://www.denon.com
+n=1	://www.depositfiles.com
+n=1	://www.didigames.com	(utf16=1)
+n=1	://www.diginotar.nl
+n=1	://www.discovercard.com
+n=1	://www.dnes.bg
+n=1	://www.dns-sd.org
+n=1	://www.domaintools.com
+n=1	://www.dr.dk
+n=1	://www.dragonfable.com	(utf16=1)
+n=1	://www.dropbox.com	(utf16=1)
+n=1	://www.ea.com	(utf16=1)
+n=1	://www.ebuddy.com	(utf16=1)
+n=1	://www.elpais.com.uy
+n=1	://www.eltiempo.com
+n=1	://www.example.com
+n=1	://www.expedia.com	(utf16=1)
+n=1	://www.foodnetwork.com
+n=1	://www.free
+n=1	://www.freetype.org
+n=1	://www.friv.com	(utf16=1)
+n=1	://www.gamespot.com	(utf16=1)
+n=1	://www.geoplugin.net
+n=1	://www.globalsign.com
+n=1	://www.googT
+n=1	://www.google.ci
+n=1	://www.google.cl
+n=1	://www.google.cm
+n=1	://www.google.cn
+n=1	://www.google.co.ao
+n=1	://www.google.co.bw
+n=1	://www.google.co.ck
+n=1	://www.google.co.cr
+n=1	://www.google.co.il
+n=1	://www.google.co.im
+n=1	://www.google.co.in
+n=1	://www.google.co.je
+n=1	://www.google.co.ke
+n=1	://www.google.co.kr
+n=1	://www.google.co.ls
+n=1	://www.google.co.ma
+n=1	://www.google.co.mz
+n=1	://www.google.co.nz
+n=1	://www.google.co.th
+n=1	://www.google.co.tz
+n=1	://www.google.co.ug
+n=1	://www.google.co.uk
+n=1	://www.google.co.uz
+n=1	://www.google.co.ve
+n=1	://www.google.co.vi
+n=1	://www.google.co.za
+n=1	://www.google.co.zm
+n=1	://www.google.co.zw
+n=1	://www.google.com.af
+n=1	://www.google.com.ag
+n=1	://www.google.com.ai
+n=1	://www.google.com.ar
+n=1	://www.google.com.au
+n=1	://www.google.com.bd
+n=1	://www.google.com.bh
+n=1	://www.google.com.bn
+n=1	://www.google.com.bo
+n=1	://www.google.com.br
+n=1	://www.google.com.bz
+n=1	://www.google.com.cn
+n=1	://www.google.com.co
+n=1	://www.google.com.cu
+n=1	://www.google.com.cy
+n=1	://www.google.com.do
+n=1	://www.google.com.ec
+n=1	://www.google.com.eg
+n=1	://www.google.com.et
+n=1	://www.google.com.fj
+n=1	://www.gribuser.ru
+n=1	://www.gst
+n=1	://www.gsta
+n=1	://www.haystack.t
+n=1	://www.hln.be
+n=1	://www.hotmail.com	(utf16=1)
+n=1	://www.howstuffworks.com
+n=1	://www.hs.fi
+n=1	://www.hzcdn.io
+n=1	://www.ibm.com
+n=1	://www.ics.uci.edu
+n=1	://www.ifeng.com	(utf16=1)
+n=1	://www.itau.com.br	(utf16=1)
+n=1	://www.jclark.com
+n=1	://www.jd.com
+n=1	://www.jiayuan.com	(utf16=1)
+n=1	://www.joy.cn	(utf16=1)
+n=1	://www.juegosjuegos.com
+n=1	://www.kSOel.V
+n=1	://www.klix.ba
+n=1	://www.lapati
+n=1	://www.letv.com	(utf16=1)
+n=1	://www.lg.co.kr
+n=1	://www.lg.cz
+n=1	://www.lge.c
+n=1	://www.lilo.org
+n=1	://www.linternaute.com
+n=1	://www.liutilities.com
+n=1	://www.liveinternet.ru
+n=1	://www.livejournal.com
+n=1	://www.livingsocial.com
+n=1	://www.lysator.liu.se
+n=1	://www.mail.ru	(utf16=1)
+n=1	://www.marktplaats.n
+n=1	://www.mediafax.ro
+n=1	://www.medicinenet.com
+n=1	://www.mercadolibre.com.ve
+n=1	://www.mercadolivre.com.br
+n=1	://www.metalinker.org
+n=1	://www.microsoft.com
+n=1	://www.midnight-commander.org
+n=1	://www.miniclip.com	(utf16=1)
+n=1	://www.minijuegos.com	(utf16=1)
+n=1	://www.monografias.com
+n=1	://www.mop.com	(utf16=1)
+n=1	://www.mundodastribos.com
+n=1	://www.myplaycity.com	(utf16=1)
+n=1	://www.myspace.com	(utf16=1)
+n=1	://www.netscape.com
+n=1	://www.newgrounds.com	(utf16=1)
+n=1	://www.news24.com
+n=1	://www.nic.cz
+n=1	://www.nick.com	(utf16=1)
+n=1	://www.nikkansports.com
+n=1	://www.nzherald.co.nz
+n=1	://www.o2.pl
+n=1	://www.oasis-open.org
+n=1	://www.olx.com.br	(utf16=1)
+n=1	://www.onet.pl
+n=1	://www.orf.at
+n=1	://www.orkut.com.br	(utf16=1)
+n=1	://www.p
+n=1	://www.pandora.com	(utf16=1)
+n=1	://www.paramountplus.com
+n=1	://www.pho.to
+n=1	://www.phreedom.org
+n=1	://www.picnik.com	(utf16=1)
+n=1	://www.pingan.com	(utf16=1)
+n=1	://www.playpickle.com	(utf16=1)
+n=1	://www.playstation.com	(utf16=1)
+n=1	://www.plutinosoft.com
+n=1	://www.pogo.com	(utf16=1)
+n=1	://www.poptropica.com	(utf16=1)
+n=1	://www.postimees.ee
+n=1	://www.quad9.net
+n=1	://www.quova
+n=1	://www.quovadis.b
+n=1	://www.real.com
+n=1	://www.retailmenot.com	(utf16=1)
+n=1	://www.rfc-editor.org
+n=1	://www.rincondelvago.com
+n=1	://www.rte.ie
+n=1	://www.sdo.com	(utf16=1)
+n=1	://www.search-results.com
+n=1	://www.searchnu.com
+n=1	://www.shockwave.com	(utf16=1)
+n=1	://www.skai.gr
+n=1	://www.soundcloud.com	(utf16=1)
+n=1	://www.sourceforge.net
+n=1	://www.sp.gov.br	(utf16=1)
+n=1	://www.squid-cache.org
+n=1	://www.stardoll.com	(utf16=1)
+n=1	://www.suning.com	(utf16=1)
+n=1	://www.surveymonkey.com
+n=1	://www.sweetim.com	(utf16=1)
+n=1	://www.sympatico.ca	(utf16=1)
+n=1	://www.syyx.com	(utf16=1)
+n=1	://www.taleo.net	(utf16=1)
+n=1	://www.target.com	(utf16=1)
+n=1	://www.teamviewer.com	(utf16=1)
+n=1	://www.telegraph.co.uk
+n=1	://www.thefreedictionary.com
+n=1	://www.thepiratebay.org
+n=1	://www.thepostgame.com
+n=1	://www.tiancity.com	(utf16=1)
+n=1	://www.ticketmaster.com
+n=1	://www.time.mk
+n=1	://www.tmz.com	(utf16=1)
+n=1	://www.travelocity.com
+n=1	://www.tunisia-live.net
+n=1	://www.tvxs.gr
+n=1	://www.ultimahora.com
+n=1	://www.vevo.com	(utf16=1)
+n=1	://www.vg.no
+n=1	://www.videosurf.com	(utf16=1)
+n=1	://www.w3.N
+n=1	://www.w3.oru
+n=1	://www.washingtonpost.com
+n=1	://www.wordreference.com
+n=1	://www.wunderground.com
+n=1	://www.y8.com	(utf16=1)
+n=1	://www.yo
+n=1	://www.youm7.com
+n=1	://www.yout
+n=1	://www.youtu
+n=1	://www.youtube-nocookie.com
+n=1	://www.youtube.comD
+n=1	://www.youtube.comZy
+n=1	://www.youtubekids.com
+n=1	://www.youtuh
+n=1	://www.zdf.de
+n=1	://www.zhenai.com	(utf16=1)
+n=1	://www.zynga.com	(utf16=1)
+n=1	://wwwA
+n=1	://x2.c.lencr.org
+n=1	://x2.i.lencr.org
+n=1	://xi
+n=1	://xkcd
+n=1	://xkcd.@O
+n=1	://yande
+n=1	://yastatic.net
+n=1	://ye2.c.lencr.org
+n=1	://ye2.i.lencr.org
+n=1	://yoondesign.com4T
+n=1	://your-80-s-nl-nl.fast.rakuten.tv
+n=1	://youtu.be
+n=1	://youtubei-att.googleapis.com
+n=1	://youtubei.g
+n=1	://youtubetoken-pa.googleapis.com
+n=1	://ytkids.app.goo.gl
+n=1	://ytlr-cert.appspot.com
+n=1	://yurt.corp.google.com

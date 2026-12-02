@@ -1,0 +1,206 @@
+# BANNER FILE NOT PROVIDED (-b option)
+# BULK_EXTRACTOR-Version: 2.1.1
+# Feature-Recorder: email
+# Filename: mem.dd
+# Histogram-File-Version: 1.1
+n=433	@gmail.com	(utf16=5)
+n=184	@lge.com
+n=158	@centricular.com
+n=156	@collabora.co.uk
+n=103	@amagi.com	(utf16=29)
+n=88	@e-szigno.hu
+n=81	@thawte.com
+n=71	@fluendo.com
+n=70	@openssl.org
+n=65	@collabora.com
+n=52	@realtek.com
+n=47	@sk.ee
+n=39	@chambersign.org
+n=38	@ronald.bitfreak.net
+n=37	@cse.ogi.edu
+n=35	@uracle.co.kr
+n=34	@bilboed.com
+n=34	@cixar.com
+n=33	@yopmail.com	(utf16=6)
+n=28	@embedded.ufcg.edu.br
+n=28	@suscerte.gob.ve
+n=24	@accv.es
+n=24	@catcert.net
+n=22	@pexip.com
+n=21	@igalia.com
+n=18	@izenpe.com
+n=18	@nokia.com
+n=17	@domenicdenicola.com
+n=17	@lgepartner.com	(utf16=2)
+n=17	@lists.freedesktop.org
+n=16	@ericsson.com
+n=16	@gnome.org
+n=16	@miniclip.com	(utf16=2)
+n=16	@sky.uk	(utf16=2)
+n=15	@disney.com	(utf16=2)
+n=14	@bbc.co.uk
+n=14	@its-newid.com	(utf16=2)
+n=14	@linaro.org
+n=14	@users.sf.net
+n=13	@epoxy.ai	(utf16=3)
+n=13	@group.apple.com	(utf16=2)
+n=13	@intel.com
+n=13	@mail.rakuten.com	(utf16=3)
+n=13	@thuisbioscoop.nl	(utf16=3)
+n=12	@circular-chaos.org
+n=12	@m7group.eu	(utf16=3)
+n=12	@trustdst.com
+n=12	@xumo.com	(utf16=5)
+n=11	@mad.scientist.com
+n=10	@insight.tv	(utf16=6)
+n=10	@lemburg.com
+n=10	@lists.sourceforge.net
+n=10	@procert.net.ve
+n=9	@documentcloud.org
+n=9	@sgdn.pm.gouv.fr
+n=8	@songbirdnest.com
+n=8	@vision-media.ca	(utf16=8)
+n=7	@cryptsoft.com
+n=7	@example.com
+n=7	@osciak.com
+n=6	@apowertec.com
+n=6	@axis.com
+n=6	@barco.com
+n=6	@chello.be
+n=6	@d06a2999-35de-49a3-b3c2-fc3d96345e93.ee
+n=6	@luon.net
+n=6	@python.org
+n=6	@tootallnate.net
+n=6	@translationcircle.com
+n=6	@yahoo.com
+n=5	@nice.com
+n=5	@nnva.org
+n=5	@perex.cz
+n=5	@redhat.com
+n=5	@thawte.co
+n=5	@users.sourceforge.net
+n=4	@badgers-in-foil.co.uk
+n=4	@centricular.net
+n=4	@marksimonson.com	(utf16=2)
+n=4	@moutte.net
+n=4	@noraisin.net
+n=4	@openedhand.com
+n=4	@orange.com
+n=4	@pol.net
+n=4	@prettypeople.org
+n=4	@spacelabs.nl
+n=4	@ti.com
+n=4	@toolsonair.com
+n=4	@ucw.cz
+n=4	@vger.kernel.org
+n=4	@vipadia.com
+n=4	@yahoo.fr
+n=3	@brodo.de
+n=3	@ccollabora.co.uk
+n=3	@cisco.com
+n=3	@lge.ch
+n=3	@pitrou.net
+n=3	@pobox.com
+n=3	@realtek.com.tw
+n=3	@redivi.com
+n=3	@suse.cz
+n=3	@tk.uni-linz.ac.at
+n=3	@uracle.co
+n=3	@zen.co.uk
+n=2	@ao2.it
+n=2	@asymptotic.io
+n=2	@blue-gate.be
+n=2	@chromium.org
+n=2	@chronox.de
+n=2	@diginotar.nl
+n=2	@discobabe.net
+n=2	@eos.ncsu.edu
+n=2	@freebsd.org
+n=2	@garbage-coderz.net
+n=2	@github.com
+n=2	@gmx.net
+n=2	@gstip.com
+n=2	@inescporto.pt
+n=2	@jedlsoft.com
+n=2	@jonspencer.ca
+n=2	@kakaroto.homelinux.net
+n=2	@kernel.org
+n=2	@kvack.org
+n=2	@larsen.st
+n=2	@lcc.ufcg.edu.br
+n=2	@linux.intel.com
+n=2	@mail.com
+n=2	@mail.ru
+n=2	@mailbox.org
+n=2	@marand.si
+n=2	@microsoft.com
+n=2	@mind.be
+n=2	@miniclip.co
+n=2	@monad.swb.de
+n=2	@netflix.com
+n=2	@nongnu.org
+n=2	@opera.com
+n=2	@pengutronix.de
+n=2	@protonmail.com
+n=2	@public.uni-hamburg.de
+n=2	@realsil.com.cn
+n=2	@reatlek.com
+n=2	@smurf.noris.de
+n=2	@spiideo.com
+n=2	@suse.de
+n=2	@szeredi.hu
+n=2	@tandberg.com
+n=2	@topfrose.de
+n=2	@upb.de
+n=2	@vflare.org
+n=2	@williammanley.net
+n=2	@wwdcdemo.example.com
+n=2	@xiph.org
+n=2	@zx2c4.com
+n=1	@abc.com
+n=1	@alsa-project.org
+n=1	@arm.linux.org.uk
+n=1	@avionic-design.de
+n=1	@bmx-chemnitz.de
+n=1	@chrome.com
+n=1	@citi.umich.edu
+n=1	@dds.nl
+n=1	@dell.com
+n=1	@devoid-pointer.net
+n=1	@disig.sk
+n=1	@dkuug.dk
+n=1	@emily.st
+n=1	@ens-lyon.org
+n=1	@f2s.com
+n=1	@gmail.ch
+n=1	@gnu.org
+n=1	@holtmann.org
+n=1	@hotmail.com
+n=1	@ideasonboard.com
+n=1	@iki.fi
+n=1	@intercode.com.au
+n=1	@ioremap.net
+n=1	@it.uu.se
+n=1	@jgbs21.prod.google.com
+n=1	@krypto.org
+n=1	@ladisch.de
+n=1	@linuxfoundation.org
+n=1	@lists.one-eyed-alien.net
+n=1	@lysator.liu.se
+n=1	@mungewell.org
+n=1	@nvidia.com
+n=1	@one-eyed-alien.net
+n=1	@primarydata.com
+n=1	@pythonware.com
+n=1	@qualcomm.com
+n=1	@realtekc.com
+n=1	@samsung.com
+n=1	@secretlab.ca
+n=1	@soulik.info
+n=1	@speedy.org
+n=1	@squashfs.org.uk
+n=1	@suscerte.gob.vet.net
+n=1	@swapp-eng.it
+n=1	@tukaani.org
+n=1	@tuxera.com
+n=1	@us.ibm.com

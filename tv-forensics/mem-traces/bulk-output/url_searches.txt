@@ -1,0 +1,7 @@
+# BANNER FILE NOT PROVIDED (-b option)
+# BULK_EXTRACTOR-Version: 2.1.1
+# Feature-Recorder: url
+# Filename: mem.dd
+# Histogram-File-Version: 1.1
+n=18	search?q=nulbyte
+n=5	search?client=ms-palm-webOS&channel=bm&q=#

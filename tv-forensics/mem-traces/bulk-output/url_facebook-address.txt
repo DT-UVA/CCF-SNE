@@ -1,0 +1,7 @@
+# BANNER FILE NOT PROVIDED (-b option)
+# BULK_EXTRACTOR-Version: 2.1.1
+# Feature-Recorder: url
+# Filename: mem.dd
+# Histogram-File-Version: 1.1
+n=26	://www.facebook.com/favicon.ico
+n=1	://www.facebook.com/favicon.icox

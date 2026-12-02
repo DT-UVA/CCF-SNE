@@ -1,0 +1,9 @@
+# BANNER FILE NOT PROVIDED (-b option)
+# BULK_EXTRACTOR-Version: 2.1.1
+# Feature-Recorder: utmp_carved
+# Filename: mem.dd
+# Feature-File-Version: 1.1
+591425528	utmp_carved/000/591425528utmp	<fileobject><filename>utmp_carved/000/591425528utmp</filename><filesize>384</filesize><hashdigest type='sha1'>39cb54b94c7b37af5e046761157cd000f0062f97</hashdigest></fileobject>
+727703536	utmp_carved/000/727703536utmp	<fileobject><filename>utmp_carved/000/727703536utmp</filename><filesize>384</filesize><hashdigest type='sha1'>e52da1f5ad2fac401c718167547956c055fdfa66</hashdigest></fileobject>
+834077760	utmp_carved/000/834077760utmp	<fileobject><filename>utmp_carved/000/834077760utmp</filename><filesize>384</filesize><hashdigest type='sha1'>82ad695174c7df49034344eeb2dd7211aa40ce68</hashdigest></fileobject>
+1648246776	utmp_carved/000/1648246776utmp	<fileobject><filename>utmp_carved/000/1648246776utmp</filename><filesize>384</filesize><hashdigest type='sha1'>ec59701bc0a99bc8a43d85f9eb81d564c7980287</hashdigest></fileobject>
